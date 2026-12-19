@@ -1,0 +1,154 @@
+{
+  "tracks": [
+    {
+      "id": "delf",
+      "name": "DELF",
+      "subtitle": "A2 / B1 / B2 · Grammaire & Syntaxe",
+      "levels": ["A2", "B1", "B2"]
+    },
+    {
+      "id": "dalf",
+      "name": "DALF",
+      "subtitle": "C1 · Précision & Nuances",
+      "levels": ["C1"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "fr-q1",
+      "language": "FR",
+      "trackIds": ["delf"],
+      "level": "A2",
+      "category": "Passé Composé",
+      "type": "multiple-choice",
+      "prompt": "Выберите верную форму Passé Composé:",
+      "sentence": "Hier, Claire ___ au cinéma avec ses amis.",
+      "options": ["a allé", "est allé", "est allée", "a allée"],
+      "correctAnswer": "est allée",
+      "hint": "aller спрягается с être и согласуется в роде с Claire.",
+      "explanation": "С être причастие согласуется в женском роде: Claire est allée."
+    },
+    {
+      "id": "fr-q2",
+      "language": "FR",
+      "trackIds": ["delf"],
+      "level": "A2",
+      "category": "Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Заполните пропуск (привычка в прошлом):",
+      "sentence": "Quand j'___ petit, j'habitais à Lyon.",
+      "options": ["ai été", "étais", "suis", "serai"],
+      "correctAnswer": "étais",
+      "hint": "Состояние в детстве — это длительный фон.",
+      "explanation": "Для фона и привычек в прошлом используется Imparfait (étais)."
+    },
+    {
+      "id": "fr-q3",
+      "language": "FR",
+      "trackIds": ["delf", "dalf"],
+      "level": "B2",
+      "category": "Subjonctif",
+      "type": "fill-blank",
+      "prompt": "Поставьте глагол faire в Subjonctif Présent (tu):",
+      "sentence": "Il faut que tu ___ (faire) attention aux délais.",
+      "correctAnswer": "fasses",
+      "hint": "После il faut que обязателен Subjonctif от faire.",
+      "explanation": "Subjonctif Présent от faire: que je fasse, que tu fasses."
+    },
+    {
+      "id": "fr-q4",
+      "language": "FR",
+      "trackIds": ["delf"],
+      "level": "B1",
+      "category": "Conditionnel",
+      "type": "error-correction",
+      "prompt": "Исправьте неверную форму глагола в условии (si-clause):",
+      "sentence": "Si j'aurais le temps, je viendrais à Paris.",
+      "correctAnswer": "avais",
+      "acceptedAnswers": ["j'avais", "si j'avais le temps, je viendrais à paris"],
+      "hint": "После si никогда не ставится Conditionnel.",
+      "explanation": "Схема 2-го типа: Si + Imparfait (j'avais) → Conditionnel Présent."
+    },
+    {
+      "id": "fr-q5",
+      "language": "FR",
+      "trackIds": ["delf"],
+      "level": "A2",
+      "category": "La Négation",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный предлог/артикль после отрицания:",
+      "sentence": "Je n'ai pas ___ frères ni sœurs.",
+      "correctAnswer": "de",
+      "hint": "После отрицания артикль des меняется.",
+      "explanation": "Неопределенные артикли un/une/des после ne... pas переходят в de/d'."
+    },
+    {
+      "id": "fr-q6",
+      "language": "FR",
+      "trackIds": ["delf", "dalf"],
+      "level": "B1",
+      "category": "COD / COI",
+      "type": "multiple-choice",
+      "prompt": "Замените «ce film» правильным местоимением:",
+      "sentence": "Tu as vu ce film ? — Oui, je ___ ai vu hier.",
+      "options": ["lui", "l'", "le", "en"],
+      "correctAnswer": "l'",
+      "hint": "Прямое дополнение перед гласной.",
+      "explanation": "voir требует COD (le), который усекается до l' перед гласной: je l'ai vu."
+    },
+    {
+      "id": "fr-q7",
+      "language": "FR",
+      "trackIds": ["delf"],
+      "level": "B1",
+      "category": "Futur Simple",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму после quand (будущее время):",
+      "sentence": "Quand je ___ à la gare, je t'appellerai.",
+      "options": ["vais arriver", "arrive", "arriverai", "suis arrivé"],
+      "correctAnswer": "arriverai",
+      "hint": "Во французском после quand о будущем ставится не настоящее.",
+      "explanation": "После quand / dès que для будущего действия обязателен Futur Simple."
+    },
+    {
+      "id": "fr-q8",
+      "language": "FR",
+      "trackIds": ["delf"],
+      "level": "B1",
+      "category": "Syntaxe",
+      "type": "word-order",
+      "prompt": "Соберите отрицательное предложение в Passé Composé:",
+      "tokens": ["pas", "Je", "fini.", "ai", "n'"],
+      "correctAnswer": "Je n'ai pas fini.",
+      "hint": "ne ... pas обнимает вспомогательный глагол.",
+      "explanation": "В Passé Composé частицы n' и pas ставятся вокруг avoir/être."
+    },
+    {
+      "id": "fr-q9",
+      "language": "FR",
+      "trackIds": ["dalf"],
+      "level": "C1",
+      "category": "Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите корректный вариант после «bien que»:",
+      "sentence": "Bien qu'il ___ beaucoup de travail, il a accepté la mission.",
+      "options": ["a", "avait", "ait", "aura"],
+      "correctAnswer": "ait",
+      "hint": "bien que всегда управляет Subjonctif.",
+      "explanation": "Subjonctif Présent от avoir (il): qu'il ait."
+    },
+    {
+      "id": "fr-q10",
+      "language": "FR",
+      "trackIds": ["delf", "dalf"],
+      "level": "B2",
+      "category": "COD / COI",
+      "type": "word-order",
+      "prompt": "Соберите фразу с правильным порядком местоимений:",
+      "tokens": ["le", "Je", "envoie.", "lui"],
+      "correctAnswer": "Je le lui envoie.",
+      "hint": "Сначала прямое дополнение (COD), затем косвенное (COI).",
+      "explanation": "Порядок местоимений перед глаголом: le / la / les → lui / leur."
+    }
+  ]
+}

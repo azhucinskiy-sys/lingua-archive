@@ -1,0 +1,117 @@
+[
+  {
+    "id": "en-read-1",
+    "language": "EN",
+    "title": "Remote Work and Urban Migration",
+    "level": "B2",
+    "sourceTag": "IELTS Reading Style",
+    "paragraphs": [
+      "Over the past five years, flexible working arrangements have reshaped housing demand across major European cities. Rather than commuting daily to central offices, thousands of professionals have relocated to smaller regional towns where living costs are substantially lower.",
+      "Municipal governments face a delicate balance. While newcomers boost local retail and revitalize quiet neighborhoods, rising property prices can displace long-term residents. Analysts predict that hybrid schedules will remain standard, keeping regional mobility high for the foreseeable future."
+    ],
+    "glossary": {
+      "flexible": { "translation": "гибкий", "partOfSpeech": "adj" },
+      "arrangements": { "translation": "условия, договоренности", "partOfSpeech": "noun" },
+      "reshaped": { "translation": "перестроили, изменили", "partOfSpeech": "verb" },
+      "housing": { "translation": "жилищный, жилье", "partOfSpeech": "noun" },
+      "demand": { "translation": "спрос", "partOfSpeech": "noun" },
+      "commuting": { "translation": "ежедневные поездки на работу", "partOfSpeech": "verb" },
+      "relocated": { "translation": "переехали", "partOfSpeech": "verb" },
+      "substantially": { "translation": "значительно, существенно", "partOfSpeech": "adv" },
+      "municipal": { "translation": "муниципальный, городской", "partOfSpeech": "adj" },
+      "delicate": { "translation": "хрупкий, тонкий", "partOfSpeech": "adj" },
+      "revitalize": { "translation": "оживить, возродить", "partOfSpeech": "verb" },
+      "neighborhoods": { "translation": "районы, кварталы", "partOfSpeech": "noun" },
+      "displace": { "translation": "вытеснить", "partOfSpeech": "verb" },
+      "residents": { "translation": "жители", "partOfSpeech": "noun" },
+      "foreseeable": { "translation": "обозримый", "partOfSpeech": "adj" }
+    },
+    "questions": [
+      {
+        "id": "en-r1-q1",
+        "type": "tfng",
+        "prompt": "Professionals are moving to smaller towns mainly because living expenses are lower there.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "В первом абзаце прямо сказано: «smaller regional towns where living costs are substantially lower»."
+      },
+      {
+        "id": "en-r1-q2",
+        "type": "tfng",
+        "prompt": "Local governments have banned remote workers from buying property in regional towns.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "Not Given",
+        "explanation": "О запрете на покупку недвижимости в тексте нет никакой информации."
+      },
+      {
+        "id": "en-r1-q3",
+        "type": "multiple-choice",
+        "prompt": "What risk do long-term residents face according to the second paragraph?",
+        "options": [
+          "Higher commuting distances",
+          "Closure of local retail shops",
+          "Being pushed out by rising property prices",
+          "Mandatory return to full-time office work"
+        ],
+        "correctAnswer": "Being pushed out by rising property prices",
+        "explanation": "«rising property prices can displace long-term residents» — рост цен может вытеснить коренных жителей."
+      }
+    ]
+  },
+  {
+    "id": "en-read-2",
+    "language": "EN",
+    "title": "Why Sleep Strengthens Memory",
+    "level": "B1",
+    "sourceTag": "General Reading",
+    "paragraphs": [
+      "Learners often believe that studying late into the night guarantees better exam results. However, cognitive research shows that deep sleep plays a crucial role in consolidating new vocabulary and grammar structures.",
+      "During rest, the brain replays recent information and transfers it into long-term memory. Students who review flashcards for twenty minutes before sleeping typically retain significantly more material than those who stay awake reviewing for hours."
+    ],
+    "glossary": {
+      "guarantees": { "translation": "гарантирует", "partOfSpeech": "verb" },
+      "cognitive": { "translation": "когнитивный, познавательный", "partOfSpeech": "adj" },
+      "research": { "translation": "исследование", "partOfSpeech": "noun" },
+      "crucial": { "translation": "решающий, ключевой", "partOfSpeech": "adj" },
+      "consolidating": { "translation": "закрепление", "partOfSpeech": "verb" },
+      "structures": { "translation": "конструкции, структуры", "partOfSpeech": "noun" },
+      "replays": { "translation": "проигрывает заново", "partOfSpeech": "verb" },
+      "transfers": { "translation": "переносит", "partOfSpeech": "verb" },
+      "typically": { "translation": "обычно, как правило", "partOfSpeech": "adv" },
+      "retain": { "translation": "удерживать, запоминать", "partOfSpeech": "verb" },
+      "significantly": { "translation": "значительно", "partOfSpeech": "adv" },
+      "awake": { "translation": "бодрствующий", "partOfSpeech": "adj" }
+    },
+    "questions": [
+      {
+        "id": "en-r2-q1",
+        "type": "tfng",
+        "prompt": "Deep sleep helps convert newly learned words into long-term memory.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "Текст подтверждает, что мозг во сне переносит новую информацию в долговременную память."
+      },
+      {
+        "id": "en-r2-q2",
+        "type": "tfng",
+        "prompt": "Studying for several hours without sleep produces stronger retention than brief evening review.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Наоборот: 20 минут повторения перед сном дают лучший результат."
+      },
+      {
+        "id": "en-r2-q3",
+        "type": "multiple-choice",
+        "prompt": "Which study habit is supported by the text?",
+        "options": [
+          "Cramming all night before a test",
+          "Short flashcard review before bedtime",
+          "Listening to audio while running",
+          "Memorizing grammar only in the morning"
+        ],
+        "correctAnswer": "Short flashcard review before bedtime",
+        "explanation": "Рекомендованный пример — 20 минут работы с карточками перед сном."
+      }
+    ]
+  }
+]

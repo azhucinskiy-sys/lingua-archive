@@ -1,0 +1,117 @@
+[
+  {
+    "id": "fr-read-1",
+    "language": "FR",
+    "title": "Les tiers-lieux dans les villes moyennes",
+    "level": "B2",
+    "sourceTag": "DELF B2 Compréhension",
+    "paragraphs": [
+      "Depuis quelques années, les espaces de coworking et les cafés culturels se multiplient en dehors des grandes métropoles. Ces lieux hybrides offrent aux télétravailleurs un cadre professionnel sans imposer de longs trajets quotidiens.",
+      "Au-delà de l'aspect pratique, ils favorisent le lien social et dynamisent la vie locale. De nombreuses mairies soutiennent donc ces initiatives pour retenir les jeunes actifs dans leur région."
+    ],
+    "glossary": {
+      "espaces": { "translation": "пространства", "partOfSpeech": "noun" },
+      "multiplient": { "translation": "умножаются, множатся", "partOfSpeech": "verb" },
+      "métropoles": { "translation": "мегаполисы", "partOfSpeech": "noun" },
+      "hybrides": { "translation": "гибридные", "partOfSpeech": "adj" },
+      "télétravailleurs": { "translation": "удаленные сотрудники", "partOfSpeech": "noun" },
+      "cadre": { "translation": "среда, обстановка", "partOfSpeech": "noun" },
+      "imposer": { "translation": "навязывать", "partOfSpeech": "verb" },
+      "trajets": { "translation": "поездки, маршруты", "partOfSpeech": "noun" },
+      "quotidiens": { "translation": "ежедневные", "partOfSpeech": "adj" },
+      "favorisent": { "translation": "способствуют", "partOfSpeech": "verb" },
+      "dynamisent": { "translation": "оживляют", "partOfSpeech": "verb" },
+      "mairies": { "translation": "мэрии", "partOfSpeech": "noun" },
+      "soutiennent": { "translation": "поддерживают", "partOfSpeech": "verb" },
+      "retenir": { "translation": "удержать", "partOfSpeech": "verb" },
+      "actifs": { "translation": "работающие специалисты", "partOfSpeech": "noun" }
+    },
+    "questions": [
+      {
+        "id": "fr-r1-q1",
+        "type": "tfng",
+        "prompt": "Les espaces de coworking se développent aussi hors des grandes villes.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "«se multiplient en dehors des grandes métropoles» подтверждает это."
+      },
+      {
+        "id": "fr-r1-q2",
+        "type": "tfng",
+        "prompt": "Les mairies refusent de financer les cafés culturels.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Наоборот: многие мэрии поддерживают эти инициативы."
+      },
+      {
+        "id": "fr-r1-q3",
+        "type": "multiple-choice",
+        "prompt": "Pourquoi les collectivités soutiennent-elles ces lieux ?",
+        "options": [
+          "Pour fermer les bureaux traditionnels",
+          "Pour garder les jeunes travailleurs dans la région",
+          "Pour augmenter le prix des transports",
+          "Pour limiter le travail à distance"
+        ],
+        "correctAnswer": "Pour garder les jeunes travailleurs dans la région",
+        "explanation": "Цель: «pour retenir les jeunes actifs dans leur région»."
+      }
+    ]
+  },
+  {
+    "id": "fr-read-2",
+    "language": "FR",
+    "title": "Prendre le temps de lire",
+    "level": "B1",
+    "sourceTag": "DELF B1 Lecture",
+    "paragraphs": [
+      "Face aux notifications permanentes, lire un article complet devient parfois difficile. Pourtant, consacrer quinze minutes par jour à la lecture améliore nettement la concentration et enrichit le vocabulaire.",
+      "Les lecteurs réguliers comprennent plus facilement les nuances d'une langue étrangère. Il vaut mieux choisir un sujet passionnant que de forcer la lecture d'un texte ennuyeux."
+    ],
+    "glossary": {
+      "permanentes": { "translation": "постоянные", "partOfSpeech": "adj" },
+      "parfois": { "translation": "иногда", "partOfSpeech": "adv" },
+      "pourtant": { "translation": "однако, тем не менее", "partOfSpeech": "adv" },
+      "consacrer": { "translation": "посвящать, уделять", "partOfSpeech": "verb" },
+      "améliore": { "translation": "улучшает", "partOfSpeech": "verb" },
+      "nettement": { "translation": "заметно, существенно", "partOfSpeech": "adv" },
+      "enrichit": { "translation": "обогащает", "partOfSpeech": "verb" },
+      "réguliers": { "translation": "регулярные", "partOfSpeech": "adj" },
+      "nuances": { "translation": "оттенки, нюансы", "partOfSpeech": "noun" },
+      "étrangère": { "translation": "иностранный", "partOfSpeech": "adj" },
+      "passionnant": { "translation": "увлекательный", "partOfSpeech": "adj" },
+      "ennuyeux": { "translation": "скучный", "partOfSpeech": "adj" }
+    },
+    "questions": [
+      {
+        "id": "fr-r2-q1",
+        "type": "tfng",
+        "prompt": "Quinze minutes de lecture quotidienne peuvent aider à enrichir le vocabulaire.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "Прямо сказано в первом абзаце."
+      },
+      {
+        "id": "fr-r2-q2",
+        "type": "tfng",
+        "prompt": "Il est recommandé de lire uniquement des romans policiers.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "Not Given",
+        "explanation": "Детективные романы в тексте не упоминаются."
+      },
+      {
+        "id": "fr-r2-q3",
+        "type": "multiple-choice",
+        "prompt": "Quel conseil donne l'auteur ?",
+        "options": [
+          "Lire des textes difficiles même sans intérêt",
+          "Choisir un sujet qui intéresse vraiment",
+          "Arrêter d'utiliser des dictionnaires",
+          "Lire seulement le week-end"
+        ],
+        "correctAnswer": "Choisir un sujet qui intéresse vraiment",
+        "explanation": "«Il vaut mieux choisir un sujet passionnant»."
+      }
+    ]
+  }
+]

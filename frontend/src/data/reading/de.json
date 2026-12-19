@@ -1,0 +1,115 @@
+[
+  {
+    "id": "de-read-1",
+    "language": "DE",
+    "title": "Nachhaltige Mobilität in der Stadt",
+    "level": "B1",
+    "sourceTag": "Goethe B1 Lesen",
+    "paragraphs": [
+      "Viele deutsche Städte bauen derzeit ihre Radwege aus, um den Autoverkehr im Zentrum zu reduzieren. Gleichzeitig werden Busse und Straßenbahnen häufiger eingesetzt, damit Pendler eine zuverlässige Alternative haben.",
+      "Kritiker befürchten zwar, dass weniger Parkplätze dem Einzelhandel schaden könnten. Studien aus Kopenhagen und Wien zeigen jedoch, dass Geschäfte in ruhigen Straßen langfristig sogar mehr Kunden gewinnen."
+    ],
+    "glossary": {
+      "nachhaltige": { "translation": "устойчивая, экологичная", "partOfSpeech": "adj" },
+      "derzeit": { "translation": "в настоящее время", "partOfSpeech": "adv" },
+      "radwege": { "translation": "велодорожки", "partOfSpeech": "noun" },
+      "reduzieren": { "translation": "сокращать", "partOfSpeech": "verb" },
+      "gleichzeitig": { "translation": "одновременно", "partOfSpeech": "adv" },
+      "häufiger": { "translation": "чаще", "partOfSpeech": "adv" },
+      "pendler": { "translation": "люди, ездящие на работу", "partOfSpeech": "noun" },
+      "zuverlässige": { "translation": "надежная", "partOfSpeech": "adj" },
+      "befürchten": { "translation": "опасаются", "partOfSpeech": "verb" },
+      "einzelhandel": { "translation": "розничная торговля", "partOfSpeech": "noun" },
+      "schaden": { "translation": "вредить", "partOfSpeech": "verb" },
+      "langfristig": { "translation": "в долгосрочной перспективе", "partOfSpeech": "adv" },
+      "gewinnen": { "translation": "привлекать, выигрывать", "partOfSpeech": "verb" }
+    },
+    "questions": [
+      {
+        "id": "de-r1-q1",
+        "type": "tfng",
+        "prompt": "Städte erweitern Radwege, um weniger Autos in der Innenstadt zu haben.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "В первом предложении указана цель: «um den Autoverkehr im Zentrum zu reduzieren»."
+      },
+      {
+        "id": "de-r1-q2",
+        "type": "tfng",
+        "prompt": "Laut Studien verlieren Geschäfte in verkehrsberuhigten Straßen immer Kunden.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Исследования показывают обратное: в тихих улицах магазины привлекают больше клиентов."
+      },
+      {
+        "id": "de-r1-q3",
+        "type": "multiple-choice",
+        "prompt": "Was befürchten Kritiker?",
+        "options": [
+          "Zu viele neue Straßenbahnen",
+          "Nachteile für den Einzelhandel durch fehlende Parkplätze",
+          "Höhere Ticketpreise im Bus",
+          "Längere Arbeitszeiten für Pendler"
+        ],
+        "correctAnswer": "Nachteile für den Einzelhandel durch fehlende Parkplätze",
+        "explanation": "Критики опасаются, что сокращение парковок навредит розничной торговле."
+      }
+    ]
+  },
+  {
+    "id": "de-read-2",
+    "language": "DE",
+    "title": "Digitales Lernen im Alltag",
+    "level": "B2",
+    "sourceTag": "Telc B2 Lesen",
+    "paragraphs": [
+      "Kurze Lerneinheiten auf dem Smartphone erfreuen sich wachsender Beliebtheit, weil sie sich mühelos in den Berufsalltag integrieren lassen. Wer täglich zehn Minuten konzentriert übt, erreicht oft stabilere Fortschritte als bei seltenen Marathonsitzungen.",
+      "Dennoch betonen Sprachdozenten, dass Apps das aktive Sprechen nicht vollständig ersetzen können. Erst die Kombination aus digitaler Wiederholung und realer Kommunikation führt zu sicherer Sprachkompetenz."
+    ],
+    "glossary": {
+      "lerneinheiten": { "translation": "учебные блоки, сессии", "partOfSpeech": "noun" },
+      "wachsender": { "translation": "растущей", "partOfSpeech": "adj" },
+      "beliebtheit": { "translation": "популярность", "partOfSpeech": "noun" },
+      "mühelos": { "translation": "без труда, легко", "partOfSpeech": "adv" },
+      "berufsalltag": { "translation": "рабочие будни", "partOfSpeech": "noun" },
+      "konzentriert": { "translation": "сосредоточенно", "partOfSpeech": "adv" },
+      "fortschritte": { "translation": "прогресс, успехи", "partOfSpeech": "noun" },
+      "dennoch": { "translation": "тем не менее", "partOfSpeech": "adv" },
+      "sprachdozenten": { "translation": "преподаватели языка", "partOfSpeech": "noun" },
+      "vollständig": { "translation": "полностью", "partOfSpeech": "adv" },
+      "ersetzen": { "translation": "заменить", "partOfSpeech": "verb" },
+      "wiederholung": { "translation": "повторение", "partOfSpeech": "noun" }
+    },
+    "questions": [
+      {
+        "id": "de-r2-q1",
+        "type": "tfng",
+        "prompt": "Zehn Minuten tägliches Üben kann besser wirken als seltene lange Lernsitzungen.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "Текст прямо сравнивает регулярные 10 минут и редкие марафоны."
+      },
+      {
+        "id": "de-r2-q2",
+        "type": "tfng",
+        "prompt": "Apps können laut Dozenten echtes Sprechen komplett ersetzen.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Указано противоположное: «dass Apps das aktive Sprechen nicht vollständig ersetzen können»."
+      },
+      {
+        "id": "de-r2-q3",
+        "type": "multiple-choice",
+        "prompt": "Was führt zu sicherer Sprachkompetenz?",
+        "options": [
+          "Nur Grammatikregeln auswendig lernen",
+          "Die Kombination aus App-Wiederholung und echter Kommunikation",
+          "Ausschließlich lange Kurse am Wochenende",
+          "Verzicht auf digitale Hilfsmittel"
+        ],
+        "correctAnswer": "Die Kombination aus App-Wiederholung und echter Kommunikation",
+        "explanation": "Последнее предложение выделяет именно сочетание цифрового повторения и живой речи."
+      }
+    ]
+  }
+]

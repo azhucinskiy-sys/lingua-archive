@@ -1,0 +1,211 @@
+[
+  {
+    "id": "de-perfekt",
+    "language": "DE",
+    "title": "Perfekt",
+    "level": "A2",
+    "category": "tenses",
+    "formula": [
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "haben / sein", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Partizip II", "role": "verb" }
+    ],
+    "usage": [
+      "Основное прошедшее время для разговорной речи и личных писем (Goethe B1).",
+      "sein — для глаголов движения (gehen, fahren), смены состояния и sein/bleiben/werden.",
+      "Partizip II всегда закрывает рамочную конструкцию в конце предложения (Satzklammer)."
+    ],
+    "signalWords": ["gestern", "schon", "gerade", "noch nicht", "letzte Woche"],
+    "commonMistake": {
+      "wrong": "Ich habe nach Berlin gefahren.",
+      "right": "Ich bin nach Berlin gefahren.",
+      "explanation": "Глагол движения fahren требует вспомогательный sein, а не haben."
+    }
+  },
+  {
+    "id": "de-praeteritum",
+    "language": "DE",
+    "title": "Präteritum",
+    "level": "B1",
+    "category": "tenses",
+    "formula": [
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verb (Präteritum)", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" }
+    ],
+    "usage": [
+      "Письменное повествование: статьи, новости, резюме, отчеты.",
+      "В устной речи предпочтителен для sein, haben, werden и модальных глаголов.",
+      "В 1-м и 3-м лице ед. числа окончания совпадают (ich/er war, ich/er konnte)."
+    ],
+    "signalWords": ["damals", "früher", "plötzlich", "eines Tages", "als"],
+    "commonMistake": {
+      "wrong": "Ich kannte dir nicht helfen.",
+      "right": "Ich konnte dir nicht helfen.",
+      "explanation": "kannte — от kennen (знать); от können (мочь) форма Präteritum — konnte."
+    }
+  },
+  {
+    "id": "de-plusquamperfekt",
+    "language": "DE",
+    "title": "Plusquamperfekt",
+    "level": "B2",
+    "category": "tenses",
+    "formula": [
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "hatte / war", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Partizip II", "role": "verb" }
+    ],
+    "usage": [
+      "Действие, которое произошло раньше другого события в прошлом.",
+      "Часто используется в придаточных с союзом nachdem (после того как).",
+      "Выбор hatte или war подчиняется тем же правилам, что и Perfekt."
+    ],
+    "signalWords": ["nachdem", "bevor", "schon", "bereits", "als"],
+    "commonMistake": {
+      "wrong": "Nachdem ich aß, ging ich spazieren.",
+      "right": "Nachdem ich gegessen hatte, ging ich spazieren.",
+      "explanation": "С nachdem для предшествующего действия нужен Plusquamperfekt."
+    }
+  },
+  {
+    "id": "de-konjunktiv-2",
+    "language": "DE",
+    "title": "Konjunktiv II",
+    "level": "B2",
+    "category": "grammar",
+    "formula": [
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "würde / wäre / hätte / könnte", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Infinitiv", "role": "verb" }
+    ],
+    "usage": [
+      "Вежливые просьбы (Könnten Sie...?, Ich hätte gern...).",
+      "Нереальные условия и мечты в настоящем (Wenn ich Zeit hätte, ...).",
+      "Для sein, haben и модальных глаголов используют прямые формы, для остальных — würde + Inf."
+    ],
+    "signalWords": ["wenn", "würde", "gern", "am liebsten", "sonst", "eigentlich"],
+    "commonMistake": {
+      "wrong": "Wenn ich mehr Zeit würde haben, käme ich mit.",
+      "right": "Wenn ich mehr Zeit hätte, käme ich mit.",
+      "explanation": "С глаголом haben вместо würde haben всегда используется форма hätte."
+    }
+  },
+  {
+    "id": "de-vorgangspassiv",
+    "language": "DE",
+    "title": "Vorgangspassiv",
+    "level": "B1",
+    "category": "grammar",
+    "formula": [
+      { "text": "Objekt (Nom.)", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "werden", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "(von + Dat. / durch + Akk.)", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Partizip II", "role": "verb" }
+    ],
+    "usage": [
+      "Описывает процесс действия, где важен сам объект, а не исполнитель.",
+      "von + Dat. — живое лицо/организация; durch + Akk. — средство или причина.",
+      "В Perfekt Passiv используется конструкция sein + Partizip II + worden (без ge-)."
+    ],
+    "signalWords": ["von", "durch", "wird gebaut", "wurde gelöst", "worden"],
+    "commonMistake": {
+      "wrong": "Das Haus ist 2020 gebaut geworden.",
+      "right": "Das Haus ist 2020 gebaut worden.",
+      "explanation": "В Perfekt Passiv причастие от werden имеет краткую форму worden (без ge-)."
+    }
+  },
+  {
+    "id": "de-wechselpraepositionen",
+    "language": "DE",
+    "title": "Wechselpräpositionen (Akk / Dat)",
+    "level": "A2",
+    "category": "grammar",
+    "formula": [
+      { "text": "in / auf / an / unter / über / vor / hinter / neben / zwischen", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Wohin? (Akk) | Wo? (Dat)", "role": "object" }
+    ],
+    "usage": [
+      "Направление движения (Wohin?) — Akkusativ (stellen, legen, setzen, gehen).",
+      "Местонахождение или статика (Wo?) — Dativ (stehen, liegen, sitzen, sein).",
+      "Слияния: in + dem = im, in + das = ins, an + dem = am, an + das = ans."
+    ],
+    "signalWords": ["wohin?", "wo?", "stellen / stehen", "legen / liegen", "im / ins"],
+    "commonMistake": {
+      "wrong": "Das Buch liegt auf den Tisch.",
+      "right": "Das Buch liegt auf dem Tisch.",
+      "explanation": "liegen отвечает на вопрос Wo? (где?) и требует Dativ (dem Tisch)."
+    }
+  },
+  {
+    "id": "de-nebensatz",
+    "language": "DE",
+    "title": "Nebensatz (weil / dass / obwohl)",
+    "level": "B1",
+    "category": "syntax",
+    "formula": [
+      { "text": "Hauptsatz, ", "role": "text" },
+      { "text": "weil / dass / obwohl", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verb (konjugiert)", "role": "verb" }
+    ],
+    "usage": [
+      "После подчинительных союзов изменяемый глагол всегда уходит в конец.",
+      "Если придаточное стоит первым, главное начинается сразу с глагола (Verb-Verb).",
+      "Придаточное всегда отделяется запятой."
+    ],
+    "signalWords": ["weil", "dass", "obwohl", "wenn", "als", "damit", "ob"],
+    "commonMistake": {
+      "wrong": "Ich bleibe zu Hause, weil ich habe keine Zeit.",
+      "right": "Ich bleibe zu Hause, weil ich keine Zeit habe.",
+      "explanation": "Подчинительный союз weil отправляет спрягаемый глагол habe в конец."
+    }
+  },
+  {
+    "id": "de-tekamolo",
+    "language": "DE",
+    "title": "TeKaMoLo",
+    "level": "B1",
+    "category": "syntax",
+    "formula": [
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verb (Pos. 2)", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Temporal · Kausal · Modal · Lokal", "role": "object" }
+    ],
+    "usage": [
+      "Нейтральный порядок обстоятельств в немецком предложении.",
+      "Temporal (когда?) → Kausal (почему?) → Modal (как?) → Lokal (куда/где?).",
+      "Любой один блок можно вынести на позицию 1, тогда подлежащее уходит на позицию 3."
+    ],
+    "signalWords": ["Wann?", "Warum?", "Wie?", "Wo / Wohin?"],
+    "commonMistake": {
+      "wrong": "Ich fahre nach München morgen wegen der Arbeit.",
+      "right": "Ich fahre morgen wegen der Arbeit nach München.",
+      "explanation": "По правилу TeKaMoLo: время (morgen) → причина (wegen) → место (nach München)."
+    }
+  }
+]

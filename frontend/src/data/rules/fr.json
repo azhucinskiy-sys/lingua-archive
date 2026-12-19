@@ -1,0 +1,200 @@
+[
+  {
+    "id": "fr-passe-compose",
+    "language": "FR",
+    "title": "Passé Composé",
+    "level": "A2",
+    "category": "tenses",
+    "formula": [
+      { "text": "Sujet", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "avoir / être", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Participe Passé", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objet", "role": "object" }
+    ],
+    "usage": [
+      "Завершенное однократное действие или четкая цепочка событий в прошлом.",
+      "être — с возвратными глаголами и глаголами движения/состояния (aller, venir, naître).",
+      "С être причастие согласуется в роде и числе с подлежащим (+e, +s, +es)."
+    ],
+    "signalWords": ["hier", "déjà", "tout à coup", "la semaine dernière", "soudain"],
+    "commonMistake": {
+      "wrong": "Elle a allé au cinéma hier.",
+      "right": "Elle est allée au cinéma hier.",
+      "explanation": "aller спрягается с être и требует согласования (allée) в женском роде."
+    }
+  },
+  {
+    "id": "fr-imparfait",
+    "language": "FR",
+    "title": "Imparfait",
+    "level": "A2",
+    "category": "tenses",
+    "formula": [
+      { "text": "Radical (nous présent)", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "-ais / -ais / -ait / -ions / -iez / -aient", "role": "verb" }
+    ],
+    "usage": [
+      "Фон, описание обстановки, погоды, чувств и состояния в прошлом.",
+      "Повторяющиеся действия и привычки (раньше я всегда...).",
+      "Единственное исключение для основы — глагол être (ét-)."
+    ],
+    "signalWords": ["toujours", "souvent", "tous les jours", "pendant que", "autrefois"],
+    "commonMistake": {
+      "wrong": "Quand j'ai été petit, j'ai habité à Lyon.",
+      "right": "Quand j'étais petit, j'habitais à Lyon.",
+      "explanation": "Для длительного состояния и привычки в детстве нужен Imparfait."
+    }
+  },
+  {
+    "id": "fr-plus-que-parfait",
+    "language": "FR",
+    "title": "Plus-que-parfait",
+    "level": "B1",
+    "category": "tenses",
+    "formula": [
+      { "text": "Sujet", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "avais / étais (Imparfait)", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Participe Passé", "role": "verb" }
+    ],
+    "usage": [
+      "Предпрошедшее действие, случившееся раньше события в Passé Composé/Imparfait.",
+      "Используется в гипотезе о прошлом: Si + Plus-que-parfait → Conditionnel Passé.",
+      "Выбор avoir/être и согласование работают как в Passé Composé."
+    ],
+    "signalWords": ["déjà", "avant que", "dès que", "après que", "quand"],
+    "commonMistake": {
+      "wrong": "Il a dit qu'il a fini le projet.",
+      "right": "Il a dit qu'il avait fini le projet.",
+      "explanation": "По правилу согласования времен в прошлом нужен Plus-que-parfait."
+    }
+  },
+  {
+    "id": "fr-futur-simple",
+    "language": "FR",
+    "title": "Futur Simple",
+    "level": "B1",
+    "category": "tenses",
+    "formula": [
+      { "text": "Infinitif (или спец. основа)", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "-ai / -as / -a / -ons / -ez / -ont", "role": "aux" }
+    ],
+    "usage": [
+      "Прогнозы, обещания, официальные планы и отдаленное будущее.",
+      "Частые особые основы: être → ser-, avoir → aur-, aller → ir-, faire → fer-.",
+      "После quand / lorsque / dès que о будущем во французском обязателен Futur Simple."
+    ],
+    "signalWords": ["demain", "bientôt", "l'année prochaine", "quand", "dès que"],
+    "commonMistake": {
+      "wrong": "Quand je vais arriver, je t'appellerai.",
+      "right": "Quand j'arriverai, je t'appellerai.",
+      "explanation": "После quand в плане будущего нужен Futur Simple, а не Futur Proche."
+    }
+  },
+  {
+    "id": "fr-subjonctif-present",
+    "language": "FR",
+    "title": "Subjonctif Présent",
+    "level": "B2",
+    "category": "grammar",
+    "formula": [
+      { "text": "Expression + que", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Sujet", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Radical (ils présent) + -e/-es/-e/-ions/-iez/-ent", "role": "verb" }
+    ],
+    "usage": [
+      "Выражает необходимость, желание, сомнение, страх или субъективную оценку.",
+      "Обязателен после il faut que, bien que, avant que, vouloir que, pour que.",
+      "Если подлежащее в обеих частях одинаковое, заменяй que + Subjonctif на инфинитив."
+    ],
+    "signalWords": ["il faut que", "bien que", "pour que", "avant que", "je doute que"],
+    "commonMistake": {
+      "wrong": "Il faut que tu fais tes devoirs.",
+      "right": "Il faut que tu fasses tes devoirs.",
+      "explanation": "После il faut que обязателен Subjonctif Présent (от faire → fasses)."
+    }
+  },
+  {
+    "id": "fr-conditionnel-present",
+    "language": "FR",
+    "title": "Conditionnel Présent",
+    "level": "B1",
+    "category": "grammar",
+    "formula": [
+      { "text": "Radical (Futur Simple)", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "-ais / -ais / -ait / -ions / -iez / -aient", "role": "aux" }
+    ],
+    "usage": [
+      "Вежливая просьба или предложение (Je voudrais, Pourriez-vous...).",
+      "Гипотетический результат: Si + Imparfait → Conditionnel Présent.",
+      "Совет с глаголом devoir (Tu devrais...) или передача неподтвержденной новости."
+    ],
+    "signalWords": ["si", "je voudrais", "tu devrais", "selon", "à ta place"],
+    "commonMistake": {
+      "wrong": "Si j'aurais le temps, je viendrais.",
+      "right": "Si j'avais le temps, je viendrais.",
+      "explanation": "В части с si (условие) никогда не используется Conditionnel — ставь Imparfait."
+    }
+  },
+  {
+    "id": "fr-pronoms-cod-coi",
+    "language": "FR",
+    "title": "Pronoms COD / COI",
+    "level": "B1",
+    "category": "grammar",
+    "formula": [
+      { "text": "Sujet", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "me/te/nous/vous → le/la/les → lui/leur", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verb", "role": "verb" }
+    ],
+    "usage": [
+      "COD (le, la, les) заменяет прямое дополнение без предлога (voir quelqu'un).",
+      "COI (lui, leur) заменяет одушевленное дополнение с предлогом à (parler à quelqu'un).",
+      "Местоимение ставится строго перед глаголом (в Passé Composé — перед avoir/être)."
+    ],
+    "signalWords": ["le / la / les", "lui / leur", "à quelqu'un", "y / en"],
+    "commonMistake": {
+      "wrong": "Je lui vois souvent au bureau.",
+      "right": "Je le vois souvent au bureau.",
+      "explanation": "Глагол voir не требует предлога à (прямое дополнение → COD le/la)."
+    }
+  },
+  {
+    "id": "fr-negation",
+    "language": "FR",
+    "title": "La Négation",
+    "level": "A2",
+    "category": "syntax",
+    "formula": [
+      { "text": "Sujet", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "ne (n')", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verb / Aux", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "pas / jamais / plus / rien", "role": "aux" }
+    ],
+    "usage": [
+      "В простом времени отрицание обнимает сам глагол; в Passé Composé — вспомогательный.",
+      "Неопределенные артикли (un, une, des) и частичные (du, de la) переходят в de / d'.",
+      "С глаголом être артикль не меняется (Ce n'est pas un problème)."
+    ],
+    "signalWords": ["ne... pas", "ne... jamais", "ne... plus", "ne... rien", "ne... personne"],
+    "commonMistake": {
+      "wrong": "Je n'ai pas des frères.",
+      "right": "Je n'ai pas de frères.",
+      "explanation": "После отрицания неопределенный артикль des меняется на предлог de."
+    }
+  }
+]

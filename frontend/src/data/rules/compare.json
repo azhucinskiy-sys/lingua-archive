@@ -1,0 +1,162 @@
+[
+  {
+    "id": "compare-past-completed",
+    "topic": "Завершенное действие в прошлом",
+    "category": "tenses",
+    "summary": "В английском главное — связь с настоящим (Past Simple vs Present Perfect), в немецком — речь vs текст (Perfekt vs Präteritum), во французском — завершенность vs фон.",
+    "blocks": [
+      {
+        "language": "EN",
+        "title": "Past Simple",
+        "level": "A2",
+        "formula": "Subject + V2 / V-ed",
+        "example": "I bought the ticket yesterday.",
+        "note": "Точный момент в прошлом отрезает действие от настоящего."
+      },
+      {
+        "language": "DE",
+        "title": "Perfekt / Präteritum",
+        "level": "B1",
+        "formula": "Subjekt + haben/sein + ... + Partizip II",
+        "example": "Ich habe das Ticket gestern gekauft.",
+        "note": "Perfekt для устной речи и писем; Präteritum для статей и модальных."
+      },
+      {
+        "language": "FR",
+        "title": "Passé Composé",
+        "level": "A2",
+        "formula": "Sujet + avoir/être + Participe Passé",
+        "example": "J'ai acheté le billet hier.",
+        "note": "Конкретный завершенный факт; с être требуется согласование."
+      }
+    ]
+  },
+  {
+    "id": "compare-past-background",
+    "topic": "Фоновое / длительное действие в прошлом",
+    "category": "tenses",
+    "summary": "EN и FR имеют отдельные грамматические времена для процесса/фона в прошлом, тогда как DE обходится Präteritum и лексическими маркерами.",
+    "blocks": [
+      {
+        "language": "EN",
+        "title": "Past Continuous",
+        "level": "A2",
+        "formula": "Subject + was/were + V-ing",
+        "example": "It was raining when we arrived.",
+        "note": "Процесс в конкретную секунду прошлого, часто прерывается Past Simple."
+      },
+      {
+        "language": "DE",
+        "title": "Präteritum + gerade",
+        "level": "B1",
+        "formula": "Subjekt + Verb (Prät.) + gerade",
+        "example": "Es regnete gerade, als wir ankamen.",
+        "note": "Отдельной Continuous-формы нет — длительность задает контекст или gerade."
+      },
+      {
+        "language": "FR",
+        "title": "Imparfait",
+        "level": "A2",
+        "formula": "Radical (nous) + -ais/-ait/-ions/-aient",
+        "example": "Il pleuvait quand nous sommes arrivés.",
+        "note": "Отвечает и за фон/описание, и за регулярные привычки в прошлом."
+      }
+    ]
+  },
+  {
+    "id": "compare-hypothetical-polite",
+    "topic": "Вежливость и гипотетические ситуации",
+    "category": "grammar",
+    "summary": "Везде одна логика: условие в прошедшей форме + следствие с «условным» наклонением. Главное — не дублировать would / würde / conditionnel в части с «если».",
+    "blocks": [
+      {
+        "language": "EN",
+        "title": "Would + V1 (Conditional II)",
+        "level": "B2",
+        "formula": "If + V2, Subject + would + V1",
+        "example": "If I had more time, I would travel.",
+        "note": "В if-части никогда не ставится would; для вежливости — Could you...?"
+      },
+      {
+        "language": "DE",
+        "title": "Konjunktiv II",
+        "level": "B2",
+        "formula": "Wenn + ... + hätte/wäre, würde + Inf.",
+        "example": "Wenn ich mehr Zeit hätte, würde ich reisen.",
+        "note": "Для sein/haben/модальных используют прямые формы, не würde haben."
+      },
+      {
+        "language": "FR",
+        "title": "Conditionnel Présent",
+        "level": "B1",
+        "formula": "Si + Imparfait, Futur stem + -ais/-ait",
+        "example": "Si j'avais plus de temps, je voyagerais.",
+        "note": "После si всегда Imparfait (не Conditionnel); вежливость: Je voudrais."
+      }
+    ]
+  },
+  {
+    "id": "compare-passive-voice",
+    "topic": "Пассивный залог",
+    "category": "grammar",
+    "summary": "Структура везде одинаковая (вспомогательный + причастие), но DE жестко различает процесс (werden) и состояние (sein), тогда как EN и FR используют глагол «быть».",
+    "blocks": [
+      {
+        "language": "EN",
+        "title": "be + V3",
+        "level": "B1",
+        "formula": "Object + be + V3 (+ by Agent)",
+        "example": "The bridge was built in 2010.",
+        "note": "Время выражается только через be (is / was / has been / will be)."
+      },
+      {
+        "language": "DE",
+        "title": "werden + Partizip II",
+        "level": "B1",
+        "formula": "Objekt + werden + (von/durch) + Partizip II",
+        "example": "Die Brücke wurde 2010 gebaut.",
+        "note": "Vorgangspassiv через werden; агент — von + Dat. (лицо) или durch + Akk."
+      },
+      {
+        "language": "FR",
+        "title": "être + Participe Passé",
+        "level": "B1",
+        "formula": "Objet + être + Participe Passé (+ par)",
+        "example": "Le pont a été construit en 2010.",
+        "note": "Причастие обязательно согласуется в роде и числе с подлежащим."
+      }
+    ]
+  },
+  {
+    "id": "compare-subordinate-syntax",
+    "topic": "Порядок слов в придаточном предложении",
+    "category": "syntax",
+    "summary": "EN и FR сохраняют прямой порядок SVO после подчинительных союзов. DE — единственное исключение: спрягаемый глагол уходит в самый конец.",
+    "blocks": [
+      {
+        "language": "EN",
+        "title": "Subordinate SVO",
+        "level": "A2",
+        "formula": "because / that + Subject + Verb + Object",
+        "example": "I stay home because I have no time.",
+        "note": "Порядок слов не меняется, запятая перед because обычно не ставится."
+      },
+      {
+        "language": "DE",
+        "title": "Nebensatz (Verb-End)",
+        "level": "B1",
+        "formula": "weil / dass + Subjekt + Objekt + Verb",
+        "example": "Ich bleibe zu Hause, weil ich keine Zeit habe.",
+        "note": "Запятая обязательна, изменяемый глагол всегда стоит в самом конце."
+      },
+      {
+        "language": "FR",
+        "title": "Subordonnée SVO",
+        "level": "A2",
+        "formula": "parce que / que + Sujet + Verbe + Objet",
+        "example": "Je reste chez moi parce que je n'ai pas le temps.",
+        "note": "Прямой порядок слов; часть союзов (bien que) требует Subjonctif."
+      }
+    ]
+  }
+]

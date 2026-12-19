@@ -1,0 +1,159 @@
+{
+  "tracks": [
+    {
+      "id": "ielts",
+      "name": "IELTS Academic",
+      "subtitle": "Band 6.5–8.0+ · Grammar & Cohesion",
+      "levels": ["B2", "C1"]
+    },
+    {
+      "id": "cambridge",
+      "name": "Cambridge B2 / C1",
+      "subtitle": "Use of English · Accuracy",
+      "levels": ["B2", "C1"]
+    },
+    {
+      "id": "general",
+      "name": "General B1–C1",
+      "subtitle": "Core tenses, syntax & prepositions",
+      "levels": ["B1", "B2", "C1"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "en-q1",
+      "language": "EN",
+      "trackIds": ["ielts", "general"],
+      "level": "B1",
+      "category": "Tenses",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму глагола:",
+      "sentence": "By the time we reached the station, the train ___.",
+      "options": ["already left", "has already left", "had already left", "was leaving"],
+      "correctAnswer": "had already left",
+      "hint": "Поезд ушел раньше момента приезда в прошлом.",
+      "explanation": "Для предпрошедшего действия используется Past Perfect (had + V3)."
+    },
+    {
+      "id": "en-q2",
+      "language": "EN",
+      "trackIds": ["ielts", "cambridge", "general"],
+      "level": "B2",
+      "category": "Conditionals",
+      "type": "multiple-choice",
+      "prompt": "Заполните пропуск в условном предложении 2-го типа:",
+      "sentence": "If the company ___ more remote roles, it would attract stronger talent.",
+      "options": ["offers", "offered", "would offer", "has offered"],
+      "correctAnswer": "offered",
+      "hint": "В if-части Type 2 не ставится would.",
+      "explanation": "Type 2: If + Past Simple (offered), Subject + would + V1."
+    },
+    {
+      "id": "en-q3",
+      "language": "EN",
+      "trackIds": ["ielts", "general"],
+      "level": "B1",
+      "category": "Passive Voice",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму глагола в скобках (Passive Past Simple):",
+      "sentence": "The final report was ___ (write) by the research team in 2024.",
+      "correctAnswer": "written",
+      "hint": "Нужна 3-я форма (V3) неправильного глагола write.",
+      "explanation": "В пассиве всегда используется V3: write → wrote → written."
+    },
+    {
+      "id": "en-q4",
+      "language": "EN",
+      "trackIds": ["cambridge", "general"],
+      "level": "B2",
+      "category": "Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте подходящий предлог (since / for / during):",
+      "sentence": "She has been leading the engineering team ___ 2021.",
+      "correctAnswer": "since",
+      "hint": "Указана конкретная точка начала в прошлом.",
+      "explanation": "since употребляется с точкой старта (2021), а for — с длительностью."
+    },
+    {
+      "id": "en-q5",
+      "language": "EN",
+      "trackIds": ["ielts", "cambridge"],
+      "level": "C1",
+      "category": "Syntax · Inversion",
+      "type": "word-order",
+      "prompt": "Соберите предложение с отрицательной инверсией:",
+      "tokens": ["early.", "did", "he", "Not only", "finish", "the exam"],
+      "correctAnswer": "Not only did he finish the exam early.",
+      "hint": "Начните с «Not only», затем вспомогательный глагол.",
+      "explanation": "После отрицательного наречия в начале фразы порядок слов вопросительный (did + Subject + V1)."
+    },
+    {
+      "id": "en-q6",
+      "language": "EN",
+      "trackIds": ["general", "ielts"],
+      "level": "B1",
+      "category": "Tenses",
+      "type": "error-correction",
+      "prompt": "Исправьте неверную глагольную конструкцию (впишите только правильное сказуемое):",
+      "sentence": "I have seen him at the conference yesterday.",
+      "correctAnswer": "saw",
+      "acceptedAnswers": ["i saw him at the conference yesterday", "saw him"],
+      "hint": "Маркер yesterday отрезает действие от настоящего.",
+      "explanation": "С точным указанием времени в прошлом нужен Past Simple (saw), а не Present Perfect."
+    },
+    {
+      "id": "en-q7",
+      "language": "EN",
+      "trackIds": ["cambridge", "ielts"],
+      "level": "B2",
+      "category": "Modals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный модальный глагол предположения:",
+      "sentence": "The lights are off and the door is locked. They ___ be at home.",
+      "options": ["mustn't", "can't", "shouldn't", "needn't"],
+      "correctAnswer": "can't",
+      "hint": "mustn't означает запрет, а не уверенность в обратном.",
+      "explanation": "Для почти 100% отрицательного предположения используется can't."
+    },
+    {
+      "id": "en-q8",
+      "language": "EN",
+      "trackIds": ["cambridge", "general"],
+      "level": "B2",
+      "category": "Tenses",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку со stative verb (впишите верную форму вместо выделенной части «have been knowing»):",
+      "sentence": "I have been knowing Anna for more than ten years.",
+      "correctAnswer": "have known",
+      "acceptedAnswers": ["i have known anna for more than ten years", "known"],
+      "hint": "know — глагол состояния.",
+      "explanation": "Глаголы состояния (know, believe, own) не употребляются в Continuous."
+    },
+    {
+      "id": "en-q9",
+      "language": "EN",
+      "trackIds": ["ielts", "cambridge"],
+      "level": "C1",
+      "category": "Conditionals",
+      "type": "fill-blank",
+      "prompt": "Заполните пропуск в инвертированном 3-м типе условия:",
+      "sentence": "___ I known about the delay, I would have taken an earlier flight.",
+      "correctAnswer": "Had",
+      "hint": "Заменяет конструкцию «If I had known».",
+      "explanation": "В официальном стиле (C1) If I had known сокращается до инверсии Had I known."
+    },
+    {
+      "id": "en-q10",
+      "language": "EN",
+      "trackIds": ["general", "cambridge"],
+      "level": "B1",
+      "category": "Syntax",
+      "type": "word-order",
+      "prompt": "Расставьте слова в естественном порядке:",
+      "tokens": ["never", "to", "London.", "She", "been", "has"],
+      "correctAnswer": "She has never been to London.",
+      "hint": "Наречие never ставится между вспомогательным и смысловым глаголом.",
+      "explanation": "В Present Perfect частотное наречие стоит после have/has перед V3."
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "en-present-perfect",
+    "language": "EN",
+    "title": "Present Perfect",
+    "level": "B1",
+    "category": "tenses",
+    "formula": [
+      { "text": "Subject", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "have / has", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V3", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Object", "role": "object" }
+    ],
+    "usage": [
+      "Действие в прошлом с видимым результатом в настоящем.",
+      "Жизненный опыт без указания точной даты.",
+      "Ситуация началась в прошлом и продолжается до сих пор (с for / since)."
+    ],
+    "signalWords": ["already", "just", "yet", "ever", "never", "since", "for"],
+    "commonMistake": {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "explanation": "С точным маркером прошлого (yesterday, in 2012) нужен Past Simple."
+    }
+  },
+  {
+    "id": "en-past-simple",
+    "language": "EN",
+    "title": "Past Simple",
+    "level": "A2",
+    "category": "tenses",
+    "formula": [
+      { "text": "Subject", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V2 / V-ed", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Object", "role": "object" }
+    ],
+    "usage": [
+      "Завершенное действие в определенный момент прошлого.",
+      "Цепочка последовательных действий в рассказе или отчете.",
+      "В вопросах и отрицаниях используется вспомогательный did + V1."
+    ],
+    "signalWords": ["yesterday", "last week", "ago", "in 2020", "when"],
+    "commonMistake": {
+      "wrong": "Did you went to the meeting?",
+      "right": "Did you go to the meeting?",
+      "explanation": "После did основной глагол всегда ставится в начальную форму (V1)."
+    }
+  },
+  {
+    "id": "en-present-perfect-continuous",
+    "language": "EN",
+    "title": "Present Perfect Continuous",
+    "level": "B2",
+    "category": "tenses",
+    "formula": [
+      { "text": "Subject", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "have / has been", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V-ing", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "for / since", "role": "object" }
+    ],
+    "usage": [
+      "Длительное действие, которое началось в прошлом и все еще идет.",
+      "Акцент на процессе и длительности, а не на завершенном результате.",
+      "Не употребляется со stative verbs (know, believe, own) — бери Present Perfect."
+    ],
+    "signalWords": ["for two hours", "since morning", "lately", "all day", "how long"],
+    "commonMistake": {
+      "wrong": "I have been knowing her for five years.",
+      "right": "I have known her for five years.",
+      "explanation": "Глагол состояния know не используется в Continuous."
+    }
+  },
+  {
+    "id": "en-past-perfect",
+    "language": "EN",
+    "title": "Past Perfect",
+    "level": "B1",
+    "category": "tenses",
+    "formula": [
+      { "text": "Subject", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "had", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V3", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "before + Past Simple", "role": "object" }
+    ],
+    "usage": [
+      "Предпрошедшее действие, завершившееся до другого события в прошлом.",
+      "Обязателен, когда нарушен хронологический порядок событий в рассказе.",
+      "Используется в 3-м типе условных и в косвенной речи."
+    ],
+    "signalWords": ["by the time", "before", "after", "already", "just", "until"],
+    "commonMistake": {
+      "wrong": "When I arrived, the train already left.",
+      "right": "When I arrived, the train had already left.",
+      "explanation": "Поезд ушел раньше приезда — для более раннего действия нужен had + V3."
+    }
+  },
+  {
+    "id": "en-conditionals-2-3",
+    "language": "EN",
+    "title": "Conditionals (Type 2 & 3)",
+    "level": "B2",
+    "category": "grammar",
+    "formula": [
+      { "text": "If + ", "role": "operator" },
+      { "text": "Subject", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V2 / had V3", "role": "verb" },
+      { "text": ", ", "role": "operator" },
+      { "text": "Subject", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "would / would have", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V1 / V3", "role": "verb" }
+    ],
+    "usage": [
+      "Type 2: воображаемое или маловероятное условие в настоящем / будущем.",
+      "Type 3: сожаление или гипотетический исход события в прошлом.",
+      "В академическом стиле вместо If I was используется If I were."
+    ],
+    "signalWords": ["if", "would", "could", "might", "unless", "had I known"],
+    "commonMistake": {
+      "wrong": "If I would have time, I would learn French.",
+      "right": "If I had time, I would learn French.",
+      "explanation": "В придаточном с if (if-clause) не ставится would."
+    }
+  },
+  {
+    "id": "en-passive-voice",
+    "language": "EN",
+    "title": "Passive Voice",
+    "level": "B1",
+    "category": "grammar",
+    "formula": [
+      { "text": "Object", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "be (в нужном времени)", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V3", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "(by Agent)", "role": "object" }
+    ],
+    "usage": [
+      "Ключевой инструмент для IELTS Writing Task 1 (описание процессов) и эссе.",
+      "Исполнитель неизвестен, очевиден или менее важен, чем само действие.",
+      "Время меняется только у глагола be (is built, was built, has been built)."
+    ],
+    "signalWords": ["by", "is known that", "are produced", "was established"],
+    "commonMistake": {
+      "wrong": "The report was wrote in 2023.",
+      "right": "The report was written in 2023.",
+      "explanation": "В пассиве всегда используется третья форма глагола (V3), а не V2."
+    }
+  },
+  {
+    "id": "en-modals-deduction",
+    "language": "EN",
+    "title": "Modal Verbs of Deduction",
+    "level": "B2",
+    "category": "grammar",
+    "formula": [
+      { "text": "Subject", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "must / might / can't", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V1 / have V3", "role": "verb" }
+    ],
+    "usage": [
+      "must — почти 100% уверенность, что это правда (антоним: can't, не mustn't).",
+      "might / could / may — вероятность (~30–60%).",
+      "Для предположений о прошлом добавляй have + V3 (must have left)."
+    ],
+    "signalWords": ["certainly", "definitely", "perhaps", "obviously", "no way"],
+    "commonMistake": {
+      "wrong": "She mustn't be at home, the lights are off.",
+      "right": "She can't be at home, the lights are off.",
+      "explanation": "Отрицательное предположение выражается через can't, а mustn't означает запрет."
+    }
+  },
+  {
+    "id": "en-negative-inversion",
+    "language": "EN",
+    "title": "Negative Inversion",
+    "level": "C1",
+    "category": "syntax",
+    "formula": [
+      { "text": "Negative Adverb", "role": "text" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Aux", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Subject", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verb", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Object", "role": "object" }
+    ],
+    "usage": [
+      "Повышает балл за грамматический диапазон в IELTS/Cambridge C1.",
+      "После отрицательного наречия в начале фразы порядок слов становится вопросительным.",
+      "В Present/Past Simple без вспомогательного глагола обязательно добавляй do/does/did."
+    ],
+    "signalWords": ["never", "rarely", "seldom", "not only", "no sooner", "hardly"],
+    "commonMistake": {
+      "wrong": "Not only he finished early, but he also helped others.",
+      "right": "Not only did he finish early, but he also helped others.",
+      "explanation": "Вынос отрицательного наречия вперед требует инверсии (did + Subject + V1)."
+    }
+  }
+]

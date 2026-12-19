@@ -1,0 +1,159 @@
+{
+  "tracks": [
+    {
+      "id": "goethe",
+      "name": "Goethe-Zertifikat",
+      "subtitle": "A2 / B1 / B2 · Grammatik & Satzbau",
+      "levels": ["A2", "B1", "B2"]
+    },
+    {
+      "id": "osd",
+      "name": "ÖSD",
+      "subtitle": "A2–B2 · Sprachbausteine",
+      "levels": ["A2", "B1", "B2"]
+    },
+    {
+      "id": "telc",
+      "name": "Telc Deutsch",
+      "subtitle": "B1 / B2 · Prüfungstraining",
+      "levels": ["A2", "B1", "B2"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "de-q1",
+      "language": "DE",
+      "trackIds": ["goethe", "osd", "telc"],
+      "level": "A2",
+      "category": "Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол (habe / bin):",
+      "sentence": "Letztes Wochenende ___ ich mit dem Zug nach Hamburg gefahren.",
+      "correctAnswer": "bin",
+      "hint": "fahren обозначает перемещение в пространстве.",
+      "explanation": "Глаголы движения и смены состояния образуют Perfekt с sein (ich bin gefahren)."
+    },
+    {
+      "id": "de-q2",
+      "language": "DE",
+      "trackIds": ["goethe", "osd", "telc"],
+      "level": "B1",
+      "category": "Nebensatz",
+      "type": "word-order",
+      "prompt": "Соберите придаточное предложение с союзом weil:",
+      "tokens": ["keine", "weil", "habe.", "Zeit", "ich"],
+      "correctAnswer": "weil ich keine Zeit habe.",
+      "hint": "После weil спрягаемый глагол уходит в самый конец.",
+      "explanation": "Подчинительный союз weil формирует Nebensatz: глагол (habe) стоит последним."
+    },
+    {
+      "id": "de-q3",
+      "language": "DE",
+      "trackIds": ["goethe", "telc"],
+      "level": "B1",
+      "category": "TeKaMoLo",
+      "type": "word-order",
+      "prompt": "Расставьте обстоятельства по правилу TeKaMoLo:",
+      "tokens": ["nach München.", "Ich", "wegen der Arbeit", "morgen", "fahre"],
+      "correctAnswer": "Ich fahre morgen wegen der Arbeit nach München.",
+      "hint": "Temporal (когда) → Kausal (почему) → Lokal (куда).",
+      "explanation": "По TeKaMoLo: время (morgen) → причина (wegen der Arbeit) → место (nach München)."
+    },
+    {
+      "id": "de-q4",
+      "language": "DE",
+      "trackIds": ["goethe", "osd"],
+      "level": "A2",
+      "category": "Wechselpräpositionen",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный артикль:",
+      "sentence": "Das Buch liegt auf ___ Tisch.",
+      "options": ["den", "dem", "der", "das"],
+      "correctAnswer": "dem",
+      "hint": "Глагол liegen отвечает на вопрос Wo? (где?).",
+      "explanation": "Статика (Wo?) требует Dativ: der Tisch → dem Tisch."
+    },
+    {
+      "id": "de-q5",
+      "language": "DE",
+      "trackIds": ["goethe", "osd", "telc"],
+      "level": "B2",
+      "category": "Konjunktiv II",
+      "type": "multiple-choice",
+      "prompt": "Выберите корректную форму Konjunktiv II:",
+      "sentence": "Wenn ich mehr Zeit ___, käme ich gern mit.",
+      "options": ["würde haben", "hätte", "habe", "hatte"],
+      "correctAnswer": "hätte",
+      "hint": "С глаголом haben предпочитают прямую форму вместо würde + Infinitiv.",
+      "explanation": "Прямая форма Konjunktiv II от haben — hätte."
+    },
+    {
+      "id": "de-q6",
+      "language": "DE",
+      "trackIds": ["goethe", "telc"],
+      "level": "B1",
+      "category": "Passiv",
+      "type": "error-correction",
+      "prompt": "Исправьте последнее слово в Perfekt Passiv:",
+      "sentence": "Das neue Gebäude ist 2023 gebaut geworden.",
+      "correctAnswer": "worden",
+      "acceptedAnswers": ["das neue gebäude ist 2023 gebaut worden"],
+      "hint": "В пассиве причастие от werden теряет приставку ge-.",
+      "explanation": "Perfekt Passiv всегда строится с краткой формой worden (не geworden)."
+    },
+    {
+      "id": "de-q7",
+      "language": "DE",
+      "trackIds": ["osd", "telc"],
+      "level": "B2",
+      "category": "Plusquamperfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите недостающую форму для Plusquamperfekt:",
+      "sentence": "Nachdem wir gegessen ___, gingen wir spazieren.",
+      "correctAnswer": "hatten",
+      "hint": "Нужно прошедшее время от haben в форме wir.",
+      "explanation": "После nachdem для предшествующего действия нужен Plusquamperfekt (hatten gegessen)."
+    },
+    {
+      "id": "de-q8",
+      "language": "DE",
+      "trackIds": ["goethe", "osd", "telc"],
+      "level": "B1",
+      "category": "Nebensatz",
+      "type": "word-order",
+      "prompt": "Соберите часть предложения после союза obwohl:",
+      "tokens": ["es", "obwohl", "stark", "regnete."],
+      "correctAnswer": "obwohl es stark regnete.",
+      "hint": "Глагол regnete завершает придаточное.",
+      "explanation": "obwohl — подчинительный союз, отправляющий глагол в конец."
+    },
+    {
+      "id": "de-q9",
+      "language": "DE",
+      "trackIds": ["goethe", "osd"],
+      "level": "A2",
+      "category": "Wechselpräpositionen",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (Wohin?):",
+      "sentence": "Ich stelle die Lampe neben ___ Sofa.",
+      "options": ["dem", "das", "der", "den"],
+      "correctAnswer": "das",
+      "hint": "stellen обозначает направление движения (Wohin?).",
+      "explanation": "Направление (Wohin?) требует Akkusativ: das Sofa → das Sofa."
+    },
+    {
+      "id": "de-q10",
+      "language": "DE",
+      "trackIds": ["goethe", "telc"],
+      "level": "B2",
+      "category": "Präteritum",
+      "type": "error-correction",
+      "prompt": "Исправьте форму модального глагола können в Präteritum:",
+      "sentence": "Gestern kannte ich leider nicht kommen.",
+      "correctAnswer": "konnte",
+      "acceptedAnswers": ["gestern konnte ich leider nicht kommen"],
+      "hint": "kannte — это от kennen (знать).",
+      "explanation": "От können (мочь) форма Präteritum — konnte."
+    }
+  ]
+}

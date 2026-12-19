@@ -1,0 +1,178 @@
+import { Clock, Play, ShieldAlert, Zap } from 'lucide-react';
+import type { CefrLevel, ExamMode, ExamSessionResult, ExamTrack } from '../../types';
+
+interface ExamSelectorProps {
+  tracks: ExamTrack[];
+  selectedTrackId: string;
+  onSelectTrack: (trackId: string) => void;
+  selectedLevel: CefrLevel | 'ALL';
+  onSelectLevel: (level: CefrLevel | 'ALL') => void;
+  mode: ExamMode;
+  onSelectMode: (mode: ExamMode) => void;
+  availableCount: number;
+  lastResult?: ExamSessionResult;
+  onStart: () => void;
+}
+
+export function ExamSelector({
+  tracks,
+  selectedTrackId,
+  onSelectTrack,
+  selectedLevel,
+  onSelectLevel,
+  mode,
+  onSelectMode,
+  availableCount,
+  lastResult,
+  onStart,
+}: ExamSelectorProps) {
+  const activeTrack = tracks.find((t) => t.id === selectedTrackId) ?? tracks[0];
+  const sessionSize = mode === 'quick' ? Math.min(5, availableCount) : Math.min(8, availableCount);
+
+  return (
+    <div className="space-y-4">
+      <section className="rounded-xl border border-[#262626] bg-[#141414] p-4 space-y-3">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-[#A1A1AA]">
+            Экзаменационный трек
+          </h2>
+          <span className="font-mono text-[11px] text-[#71717A]">
+            {availableCount} зад.
+          </span>
+        </div>
+
+        <div className="space-y-2">
+          {tracks.map((track) => {
+            const active = track.id === activeTrack.id;
+            return (
+              <button
+                key={track.id}
+                type="button"
+                onClick={() => onSelectTrack(track.id)}
+                className={`w-full rounded-lg border p-3 text-left transition-colors ${
+                  active
+                    ? 'border-[#E4E4E7] bg-[#1C1C1E]'
+                    : 'border-[#262626] bg-[#1C1C1E]/50 hover:border-[#3F3F46]'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-sm font-semibold text-white">{track.name}</span>
+                  <span className="font-mono text-[11px] text-[#A1A1AA]">
+                    {track.levels.join(' / ')}
+                  </span>
+                </div>
+                <p className="mt-0.5 text-xs text-[#A1A1AA]">{track.subtitle}</p>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="rounded-xl border border-[#262626] bg-[#141414] p-4 space-y-3">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-[#A1A1AA]">
+          Уровень
+        </h2>
+        <div className="flex flex-wrap gap-2">
+          {(['ALL', ...activeTrack.levels] as const).map((lvl) => {
+            const active = selectedLevel === lvl;
+            return (
+              <button
+                key={lvl}
+                type="button"
+                onClick={() => onSelectLevel(lvl)}
+                className={`rounded-lg px-3 py-1.5 font-mono text-xs transition-colors ${
+                  active
+                    ? 'bg-[#E4E4E7] font-semibold text-[#0A0A0A]'
+                    : 'border border-[#262626] bg-[#1C1C1E] font-medium text-[#A1A1AA] hover:text-white'
+                }`}
+              >
+                {lvl === 'ALL' ? 'All Levels' : lvl}
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="rounded-xl border border-[#262626] bg-[#141414] p-4 space-y-3">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-[#A1A1AA]">
+          Режим прохождения
+        </h2>
+        <div className="grid grid-cols-2 gap-2">
+          <button
+            type="button"
+            onClick={() => onSelectMode('quick')}
+            className={`rounded-lg border p-3 text-left transition-colors space-y-1.5 ${
+              mode === 'quick'
+                ? 'border-[#E4E4E7] bg-[#1C1C1E]'
+                : 'border-[#262626] bg-[#1C1C1E]/50 hover:border-[#3F3F46]'
+            }`}
+          >
+            <div className="flex items-center gap-1.5 text-sm font-semibold text-white">
+              <Zap className="h-3.5 w-3.5 text-[#E4E4E7]" />
+              Quick 5 min
+            </div>
+            <p className="text-[11px] leading-snug text-[#A1A1AA]">
+              До 5 заданий, подсказки и разбор сразу.
+            </p>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => onSelectMode('simulation')}
+            className={`rounded-lg border p-3 text-left transition-colors space-y-1.5 ${
+              mode === 'simulation'
+                ? 'border-[#E4E4E7] bg-[#1C1C1E]'
+                : 'border-[#262626] bg-[#1C1C1E]/50 hover:border-[#3F3F46]'
+            }`}
+          >
+            <div className="flex items-center gap-1.5 text-sm font-semibold text-white">
+              <ShieldAlert className="h-3.5 w-3.5 text-[#F59E0B]" />
+              Simulation
+            </div>
+            <p className="text-[11px] leading-snug text-[#A1A1AA]">
+              Строгий таймер, без подсказок, разбор в конце.
+            </p>
+          </button>
+        </div>
+      </section>
+
+      {lastResult && (
+        <div className="flex items-center justify-between rounded-xl border border-[#262626] bg-[#141414] px-4 py-3 text-xs">
+          <div className="space-y-0.5">
+            <div className="text-[#A1A1AA]">Последний результат</div>
+            <div className="font-medium text-white">
+              {lastResult.trackName} · {lastResult.level} ·{' '}
+              {lastResult.mode === 'quick' ? 'Quick' : 'Simulation'}
+            </div>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="inline-flex items-center gap-1 font-mono text-[11px] text-[#71717A]">
+              <Clock className="h-3 w-3" />
+              {Math.floor(lastResult.durationSeconds / 60)}:
+              {String(lastResult.durationSeconds % 60).padStart(2, '0')}
+            </span>
+            <span
+              className={`rounded-md border px-2 py-0.5 font-mono font-semibold ${
+                lastResult.score / Math.max(1, lastResult.total) >= 0.7
+                  ? 'border-[#22C55E]/30 bg-[#22C55E]/10 text-[#86EFAC]'
+                  : 'border-[#F59E0B]/30 bg-[#F59E0B]/10 text-[#FCD34D]'
+              }`}
+            >
+              {lastResult.score}/{lastResult.total}
+            </span>
+          </div>
+        </div>
+      )}
+
+      <button
+        type="button"
+        disabled={availableCount === 0}
+        onClick={onStart}
+        className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#E4E4E7] py-3.5 text-sm font-semibold text-[#0A0A0A] transition-colors hover:bg-white active:scale-[0.99] disabled:opacity-40"
+      >
+        <Play className="h-4 w-4 fill-current" />
+        Начать сессию ({sessionSize} зад.)
+      </button>
+    </div>
+  );
+}
