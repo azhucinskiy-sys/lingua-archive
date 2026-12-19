@@ -1,5 +1,19 @@
-import { Clock, Play, ShieldAlert, Zap } from 'lucide-react';
-import type { CefrLevel, ExamMode, ExamSessionResult, ExamTrack } from '../../types';
+import { Clock, Play, RotateCcw, ShieldAlert, Zap } from 'lucide-react';
+import type {
+  CefrLevel,
+  ExamMode,
+  ExamSessionResult,
+  ExamTrack,
+  QuestionSkill,
+} from '../../types';
+
+const SKILL_OPTIONS: { id: QuestionSkill; label: string }[] = [
+  { id: 'all', label: 'All' },
+  { id: 'grammar', label: 'Grammar' },
+  { id: 'vocabulary', label: 'Vocabulary' },
+  { id: 'translation', label: 'Translation' },
+  { id: 'word-order', label: 'Word Order' },
+];
 
 interface ExamSelectorProps {
   tracks: ExamTrack[];
@@ -7,9 +21,14 @@ interface ExamSelectorProps {
   onSelectTrack: (trackId: string) => void;
   selectedLevel: CefrLevel | 'ALL';
   onSelectLevel: (level: CefrLevel | 'ALL') => void;
+  selectedSkill: QuestionSkill;
+  onSelectSkill: (skill: QuestionSkill) => void;
   mode: ExamMode;
   onSelectMode: (mode: ExamMode) => void;
   availableCount: number;
+  unseenCount: number;
+  seenTotalCount: number;
+  onResetSeen: () => void;
   lastResult?: ExamSessionResult;
   onStart: () => void;
 }
@@ -20,14 +39,20 @@ export function ExamSelector({
   onSelectTrack,
   selectedLevel,
   onSelectLevel,
+  selectedSkill,
+  onSelectSkill,
   mode,
   onSelectMode,
   availableCount,
+  unseenCount,
+  seenTotalCount,
+  onResetSeen,
   lastResult,
   onStart,
 }: ExamSelectorProps) {
   const activeTrack = tracks.find((t) => t.id === selectedTrackId) ?? tracks[0];
-  const sessionSize = mode === 'quick' ? Math.min(5, availableCount) : Math.min(8, availableCount);
+  const sessionSize =
+    mode === 'quick' ? Math.min(6, availableCount) : Math.min(12, availableCount);
 
   return (
     <div className="space-y-4">
@@ -36,9 +61,22 @@ export function ExamSelector({
           <h2 className="text-xs font-semibold uppercase tracking-wider text-[#A1A1AA]">
             Экзаменационный трек
           </h2>
-          <span className="font-mono text-[11px] text-[#71717A]">
-            {availableCount} зад.
-          </span>
+          <div className="flex items-center gap-2">
+            <span className="font-mono text-[11px] text-[#E4E4E7]">
+              Новых: {unseenCount}/{availableCount}
+            </span>
+            {seenTotalCount > 0 && (
+              <button
+                type="button"
+                onClick={onResetSeen}
+                title="Сбросить историю пройденных вопросов"
+                className="inline-flex items-center gap-1 rounded border border-[#262626] bg-[#1C1C1E] px-1.5 py-0.5 text-[10px] text-[#A1A1AA] hover:text-white"
+              >
+                <RotateCcw className="h-2.5 w-2.5" />
+                Сброс
+              </button>
+            )}
+          </div>
         </div>
 
         <div className="space-y-2">
@@ -70,8 +108,29 @@ export function ExamSelector({
 
       <section className="rounded-xl border border-[#262626] bg-[#141414] p-4 space-y-3">
         <h2 className="text-xs font-semibold uppercase tracking-wider text-[#A1A1AA]">
-          Уровень
+          Раздел и уровень
         </h2>
+
+        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
+          {SKILL_OPTIONS.map((skill) => {
+            const active = selectedSkill === skill.id;
+            return (
+              <button
+                key={skill.id}
+                type="button"
+                onClick={() => onSelectSkill(skill.id)}
+                className={`shrink-0 rounded-full px-3 py-1 text-xs transition-colors ${
+                  active
+                    ? 'bg-[#E4E4E7] font-semibold text-[#0A0A0A]'
+                    : 'border border-[#262626] bg-[#1C1C1E] font-medium text-[#A1A1AA] hover:text-white'
+                }`}
+              >
+                {skill.label}
+              </button>
+            );
+          })}
+        </div>
+
         <div className="flex flex-wrap gap-2">
           {(['ALL', ...activeTrack.levels] as const).map((lvl) => {
             const active = selectedLevel === lvl;
@@ -112,7 +171,7 @@ export function ExamSelector({
               Quick 5 min
             </div>
             <p className="text-[11px] leading-snug text-[#A1A1AA]">
-              До 5 заданий, подсказки и разбор сразу.
+              6 новых заданий, подсказки и разбор сразу.
             </p>
           </button>
 
@@ -130,7 +189,7 @@ export function ExamSelector({
               Simulation
             </div>
             <p className="text-[11px] leading-snug text-[#A1A1AA]">
-              Строгий таймер, без подсказок, разбор в конце.
+              12 заданий, строгий таймер, без подсказок.
             </p>
           </button>
         </div>

@@ -9,12 +9,40 @@ import {
 } from 'react';
 import type { ErrorLogItem, ExamSessionResult, Language, RuleFilter, TabId, VocabItem } from '../types';
 
-const LANG_STORAGE_KEY = 'lingua_archive_lang';
-const ERRORS_STORAGE_KEY = 'lingua_archive_errors';
-const EXAM_HISTORY_STORAGE_KEY = 'lingua_archive_exam_history';
-const VOCAB_STORAGE_KEY = 'lingua_archive_vocab';
+const STORAGE_PREFIX = 'lingua_archive_v2_';
+const LANG_STORAGE_KEY = `${STORAGE_PREFIX}lang`;
+const ERRORS_STORAGE_KEY = `${STORAGE_PREFIX}errors`;
+const EXAM_HISTORY_STORAGE_KEY = `${STORAGE_PREFIX}exam_history`;
+const VOCAB_STORAGE_KEY = `${STORAGE_PREFIX}vocab`;
+const SEEN_QUESTIONS_STORAGE_KEY = `${STORAGE_PREFIX}seen_questions`;
+
+const LEGACY_STORAGE_KEYS = [
+  'lingua_archive_lang',
+  'lingua_archive_errors',
+  'lingua_archive_exam_history',
+  'lingua_archive_vocab',
+  'lingua_archive_seen_questions',
+];
+
+const PROGRESS_STORAGE_KEYS = [
+  ERRORS_STORAGE_KEY,
+  EXAM_HISTORY_STORAGE_KEY,
+  VOCAB_STORAGE_KEY,
+  SEEN_QUESTIONS_STORAGE_KEY,
+];
+
 const DAY_MS = 86_400_000;
 const SRS_STEPS = [1, 3, 7, 14];
+
+function purgeLegacyStorage(): void {
+  try {
+    for (const key of LEGACY_STORAGE_KEYS) {
+      window.localStorage.removeItem(key);
+    }
+  } catch {
+    // Ignore storage access errors in restricted environments
+  }
+}
 
 export function isErrorDue(item: ErrorLogItem, nowMs: number = Date.now()): boolean {
   return !item.mastered && new Date(item.nextReviewAt).getTime() <= nowMs;
@@ -27,9 +55,10 @@ export function getNextSrsStep(currentDays: number): number | 'mastered' {
 }
 
 function readInitialLanguage(): Language {
+  purgeLegacyStorage();
   try {
     const saved = window.localStorage.getItem(LANG_STORAGE_KEY);
-    if (saved === 'EN' || saved === 'DE' || saved === 'FR') {
+    if (saved === 'EN' || saved === 'DE' || saved === 'FR' || saved === 'BG') {
       return saved;
     }
   } catch {
@@ -91,6 +120,10 @@ interface AppContextValue {
   vocabulary: VocabItem[];
   addVocabItem: (input: Omit<VocabItem, 'id' | 'savedAt'>) => void;
   removeVocabItem: (id: string) => void;
+  seenQuestionIds: string[];
+  markQuestionsSeen: (ids: string[]) => void;
+  resetSeenQuestions: (language: Language) => void;
+  resetAllProgress: () => void;
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
@@ -112,6 +145,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   );
   const [vocabulary, setVocabulary] = useState<VocabItem[]>(() =>
     readJsonArray<VocabItem>(VOCAB_STORAGE_KEY)
+  );
+  const [seenQuestionIds, setSeenQuestionIds] = useState<string[]>(() =>
+    readJsonArray<string>(SEEN_QUESTIONS_STORAGE_KEY)
   );
 
   const setLanguage = useCallback((next: Language) => {
@@ -288,6 +324,51 @@ export function AppProvider({ children }: { children: ReactNode }) {
     });
   }, []);
 
+  const markQuestionsSeen = useCallback((ids: string[]) => {
+    if (ids.length === 0) return;
+    setSeenQuestionIds((prev) => {
+      const existing = new Set(prev);
+      let changed = false;
+      for (const id of ids) {
+        if (!existing.has(id)) {
+          existing.add(id);
+          changed = true;
+        }
+      }
+      if (!changed) return prev;
+      const next = Array.from(existing);
+      writeJson(SEEN_QUESTIONS_STORAGE_KEY, next);
+      return next;
+    });
+  }, []);
+
+  const resetSeenQuestions = useCallback((lang: Language) => {
+    const prefix = `${lang.toLowerCase()}-`;
+    setSeenQuestionIds((prev) => {
+      const next = prev.filter((id) => !id.startsWith(prefix));
+      if (next.length === prev.length) return prev;
+      writeJson(SEEN_QUESTIONS_STORAGE_KEY, next);
+      return next;
+    });
+  }, []);
+
+  const resetAllProgress = useCallback(() => {
+    setErrors([]);
+    setExamHistory([]);
+    setVocabulary([]);
+    setSeenQuestionIds([]);
+    try {
+      for (const key of PROGRESS_STORAGE_KEYS) {
+        window.localStorage.removeItem(key);
+      }
+      for (const key of LEGACY_STORAGE_KEYS) {
+        window.localStorage.removeItem(key);
+      }
+    } catch {
+      // Ignore storage access errors
+    }
+  }, []);
+
   useEffect(() => {
     const handleOnline = () => setIsOnline(true);
     const handleOffline = () => setIsOnline(false);
@@ -330,6 +411,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
       vocabulary,
       addVocabItem,
       removeVocabItem,
+      seenQuestionIds,
+      markQuestionsSeen,
+      resetSeenQuestions,
+      resetAllProgress,
     }),
     [
       language,
@@ -352,6 +437,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
       vocabulary,
       addVocabItem,
       removeVocabItem,
+      seenQuestionIds,
+      markQuestionsSeen,
+      resetSeenQuestions,
+      resetAllProgress,
     ]
   );
 

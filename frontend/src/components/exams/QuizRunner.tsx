@@ -17,6 +17,7 @@ const TYPE_LABELS: Record<ExamQuestion['type'], string> = {
   'fill-blank': 'Fill in the blank',
   'error-correction': 'Error Correction',
   'word-order': 'Word Order',
+  translation: 'Translation',
 };
 
 function normalizeAnswer(value: string): string {
@@ -64,15 +65,19 @@ export function QuizRunner({
   const currentQuestion = questions[currentIndex];
   const isLast = currentIndex === questions.length - 1;
 
+  const isChoiceQuestion =
+    currentQuestion?.type === 'multiple-choice' ||
+    (currentQuestion?.type === 'translation' && Boolean(currentQuestion.options?.length));
+
   const getCurrentAnswer = useCallback((): string => {
     if (!currentQuestion) return '';
-    if (currentQuestion.type === 'multiple-choice') return selectedOption;
+    if (isChoiceQuestion) return selectedOption;
     if (currentQuestion.type === 'word-order') {
       const tokens = currentQuestion.tokens ?? [];
       return orderedIndices.map((idx) => tokens[idx]).join(' ');
     }
     return textInput.trim();
-  }, [currentQuestion, orderedIndices, selectedOption, textInput]);
+  }, [currentQuestion, isChoiceQuestion, orderedIndices, selectedOption, textInput]);
 
   const currentAnswer = getCurrentAnswer();
   const hasAnswer = currentAnswer.length > 0;
@@ -256,7 +261,7 @@ export function QuizRunner({
           )}
         </div>
 
-        {currentQuestion.type === 'multiple-choice' && (
+        {isChoiceQuestion && (
           <div className="space-y-2">
             {(currentQuestion.options ?? []).map((option) => {
               const isSelected = selectedOption === option;
@@ -300,7 +305,8 @@ export function QuizRunner({
         )}
 
         {(currentQuestion.type === 'fill-blank' ||
-          currentQuestion.type === 'error-correction') && (
+          currentQuestion.type === 'error-correction' ||
+          (currentQuestion.type === 'translation' && !isChoiceQuestion)) && (
           <div className="space-y-2">
             <input
               type="text"
@@ -316,7 +322,9 @@ export function QuizRunner({
               placeholder={
                 currentQuestion.type === 'fill-blank'
                   ? 'Введите слово или форму...'
-                  : 'Введите исправленный вариант...'
+                  : currentQuestion.type === 'translation'
+                    ? 'Введите перевод...'
+                    : 'Введите исправленный вариант...'
               }
               autoCapitalize="none"
               autoCorrect="off"

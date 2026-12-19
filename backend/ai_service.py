@@ -16,8 +16,8 @@ WHISPER_MODEL_SIZE = os.getenv("WHISPER_MODEL_SIZE", "small")
 WHISPER_DEVICE = os.getenv("WHISPER_DEVICE", "cpu")
 WHISPER_COMPUTE_TYPE = os.getenv("WHISPER_COMPUTE_TYPE", "int8")
 
-LANGUAGE_CODES = {"EN": "en", "DE": "de", "FR": "fr"}
-LANGUAGE_NAMES = {"EN": "English", "DE": "German", "FR": "French"}
+LANGUAGE_CODES = {"EN": "en", "DE": "de", "FR": "fr", "BG": "bg"}
+LANGUAGE_NAMES = {"EN": "English", "DE": "German", "FR": "French", "BG": "Bulgarian"}
 
 _whisper_model: Any = None
 

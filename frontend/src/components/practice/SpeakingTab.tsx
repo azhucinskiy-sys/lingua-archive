@@ -9,6 +9,7 @@ const SPEECH_LOCALES: Record<Language, string> = {
   EN: 'en-US',
   DE: 'de-DE',
   FR: 'fr-FR',
+  BG: 'bg-BG',
 };
 
 interface BrowserSpeechRecognition {

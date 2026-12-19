@@ -1,4 +1,4 @@
-export type Language = 'EN' | 'DE' | 'FR';
+export type Language = 'EN' | 'DE' | 'FR' | 'BG';
 
 export type TabId = 'rules' | 'exams' | 'practice' | 'errors';
 
@@ -6,7 +6,7 @@ export type RuleCategory = 'tenses' | 'grammar' | 'syntax';
 
 export type RuleFilter = 'all' | RuleCategory | 'compare';
 
-export type CefrLevel = 'A2' | 'B1' | 'B2' | 'C1';
+export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
 
 export type FormulaRole = 'subject' | 'aux' | 'verb' | 'object' | 'operator' | 'text';
 
@@ -81,7 +81,10 @@ export type QuestionType =
   | 'multiple-choice'
   | 'fill-blank'
   | 'error-correction'
-  | 'word-order';
+  | 'word-order'
+  | 'translation';
+
+export type QuestionSkill = 'all' | 'grammar' | 'vocabulary' | 'translation' | 'word-order';
 
 export interface ExamTrack {
   id: string;

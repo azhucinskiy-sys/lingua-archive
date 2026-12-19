@@ -2,153 +2,5138 @@
   "tracks": [
     {
       "id": "delf",
-      "name": "DELF",
-      "subtitle": "A2 / B1 / B2 · Grammaire & Syntaxe",
-      "levels": ["A2", "B1", "B2"]
+      "name": "DELF B1 / B2",
+      "subtitle": "B1–B2 · Grammaire, Lexique & Syntaxe",
+      "levels": [
+        "B1",
+        "B2"
+      ]
     },
     {
       "id": "dalf",
-      "name": "DALF",
-      "subtitle": "C1 · Précision & Nuances",
-      "levels": ["C1"]
+      "name": "DALF C1",
+      "subtitle": "C1 · Nuances, Connecteurs & Précision",
+      "levels": [
+        "C1"
+      ]
     }
   ],
   "questions": [
     {
-      "id": "fr-q1",
+      "id": "fr-q001",
       "language": "FR",
-      "trackIds": ["delf"],
-      "level": "A2",
-      "category": "Passé Composé",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Passé Composé",
       "type": "multiple-choice",
-      "prompt": "Выберите верную форму Passé Composé:",
-      "sentence": "Hier, Claire ___ au cinéma avec ses amis.",
-      "options": ["a allé", "est allé", "est allée", "a allée"],
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "est allée",
+        "a allée",
+        "est allé",
+        "a allé"
+      ],
       "correctAnswer": "est allée",
-      "hint": "aller спрягается с être и согласуется в роде с Claire.",
-      "explanation": "С être причастие согласуется в женском роде: Claire est allée."
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "aller спрягается с être и согласуется в ж.р.: est allée.",
+      "sentence": "Hier soir, Sophie ___ au théâtre avec sa sœur."
     },
     {
-      "id": "fr-q2",
+      "id": "fr-q002",
       "language": "FR",
-      "trackIds": ["delf"],
-      "level": "A2",
-      "category": "Imparfait",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Imparfait",
       "type": "multiple-choice",
-      "prompt": "Заполните пропуск (привычка в прошлом):",
-      "sentence": "Quand j'___ petit, j'habitais à Lyon.",
-      "options": ["ai été", "étais", "suis", "serai"],
-      "correctAnswer": "étais",
-      "hint": "Состояние в детстве — это длительный фон.",
-      "explanation": "Для фона и привычек в прошлом используется Imparfait (étais)."
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "étions",
+        "serons",
+        "sommes",
+        "avons été"
+      ],
+      "correctAnswer": "étions",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Фон и привычка в прошлом → Imparfait.",
+      "sentence": "Quand nous ___ petits, nous passions l'été en Bretagne."
     },
     {
-      "id": "fr-q3",
+      "id": "fr-q003",
       "language": "FR",
-      "trackIds": ["delf", "dalf"],
-      "level": "B2",
-      "category": "Subjonctif",
-      "type": "fill-blank",
-      "prompt": "Поставьте глагол faire в Subjonctif Présent (tu):",
-      "sentence": "Il faut que tu ___ (faire) attention aux délais.",
-      "correctAnswer": "fasses",
-      "hint": "После il faut que обязателен Subjonctif от faire.",
-      "explanation": "Subjonctif Présent от faire: que je fasse, que tu fasses."
-    },
-    {
-      "id": "fr-q4",
-      "language": "FR",
-      "trackIds": ["delf"],
+      "trackIds": [
+        "delf"
+      ],
       "level": "B1",
-      "category": "Conditionnel",
-      "type": "error-correction",
-      "prompt": "Исправьте неверную форму глагола в условии (si-clause):",
-      "sentence": "Si j'aurais le temps, je viendrais à Paris.",
-      "correctAnswer": "avais",
-      "acceptedAnswers": ["j'avais", "si j'avais le temps, je viendrais à paris"],
-      "hint": "После si никогда не ставится Conditionnel.",
-      "explanation": "Схема 2-го типа: Si + Imparfait (j'avais) → Conditionnel Présent."
-    },
-    {
-      "id": "fr-q5",
-      "language": "FR",
-      "trackIds": ["delf"],
-      "level": "A2",
-      "category": "La Négation",
-      "type": "fill-blank",
-      "prompt": "Вставьте правильный предлог/артикль после отрицания:",
-      "sentence": "Je n'ai pas ___ frères ni sœurs.",
-      "correctAnswer": "de",
-      "hint": "После отрицания артикль des меняется.",
-      "explanation": "Неопределенные артикли un/une/des после ne... pas переходят в de/d'."
-    },
-    {
-      "id": "fr-q6",
-      "language": "FR",
-      "trackIds": ["delf", "dalf"],
-      "level": "B1",
-      "category": "COD / COI",
+      "category": "Tenses · Passé Composé",
       "type": "multiple-choice",
-      "prompt": "Замените «ce film» правильным местоимением:",
-      "sentence": "Tu as vu ce film ? — Oui, je ___ ai vu hier.",
-      "options": ["lui", "l'", "le", "en"],
-      "correctAnswer": "l'",
-      "hint": "Прямое дополнение перед гласной.",
-      "explanation": "voir требует COD (le), который усекается до l' перед гласной: je l'ai vu."
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "s'est éteinte",
+        "s'éteint",
+        "s'éteignait",
+        "est éteint"
+      ],
+      "correctAnswer": "s'est éteinte",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Внезапное однократное событие → Passé Composé (возвратный глагол с être).",
+      "sentence": "Tout à coup, la lumière ___ pendant le dîner."
     },
     {
-      "id": "fr-q7",
+      "id": "fr-q004",
       "language": "FR",
-      "trackIds": ["delf"],
+      "trackIds": [
+        "delf"
+      ],
       "level": "B1",
-      "category": "Futur Simple",
+      "category": "Tenses · Passé Composé",
       "type": "multiple-choice",
-      "prompt": "Выберите правильную форму после quand (будущее время):",
-      "sentence": "Quand je ___ à la gare, je t'appellerai.",
-      "options": ["vais arriver", "arrive", "arriverai", "suis arrivé"],
-      "correctAnswer": "arriverai",
-      "hint": "Во французском после quand о будущем ставится не настоящее.",
-      "explanation": "После quand / dès que для будущего действия обязателен Futur Simple."
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "suis sorti",
+        "sortais",
+        "sortirai",
+        "ai sorti"
+      ],
+      "correctAnswer": "suis sorti",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Прерывающее фон действие → Passé Composé.",
+      "sentence": "Il pleuvait fort quand je ___ de la gare."
     },
     {
-      "id": "fr-q8",
+      "id": "fr-q005",
       "language": "FR",
-      "trackIds": ["delf"],
+      "trackIds": [
+        "delf"
+      ],
       "level": "B1",
-      "category": "Syntaxe",
-      "type": "word-order",
-      "prompt": "Соберите отрицательное предложение в Passé Composé:",
-      "tokens": ["pas", "Je", "fini.", "ai", "n'"],
-      "correctAnswer": "Je n'ai pas fini.",
-      "hint": "ne ... pas обнимает вспомогательный глагол.",
-      "explanation": "В Passé Composé частицы n' и pas ставятся вокруг avoir/être."
+      "category": "Tenses · Passé Composé",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "sont",
+        "ont",
+        "avaient",
+        "étaient"
+      ],
+      "correctAnswer": "sont",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Возвратные глаголы спрягаются с être.",
+      "sentence": "Elles se ___ rencontrées lors d'un séminaire à Lyon."
     },
     {
-      "id": "fr-q9",
+      "id": "fr-q006",
       "language": "FR",
-      "trackIds": ["dalf"],
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
       "level": "C1",
-      "category": "Subjonctif",
+      "category": "Tenses · Futur Antérieur",
       "type": "multiple-choice",
-      "prompt": "Выберите корректный вариант после «bien que»:",
-      "sentence": "Bien qu'il ___ beaucoup de travail, il a accepté la mission.",
-      "options": ["a", "avait", "ait", "aura"],
-      "correctAnswer": "ait",
-      "hint": "bien que всегда управляет Subjonctif.",
-      "explanation": "Subjonctif Présent от avoir (il): qu'il ait."
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "ai fini",
+        "finirai",
+        "finis",
+        "aurai fini"
+      ],
+      "correctAnswer": "aurai fini",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Предбудущее после quand → Futur Antérieur.",
+      "sentence": "Quand j'___ le rapport, je te l'enverrai."
     },
     {
-      "id": "fr-q10",
+      "id": "fr-q007",
       "language": "FR",
-      "trackIds": ["delf", "dalf"],
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Futur Simple",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "est arrivé",
+        "va arriver",
+        "arrive",
+        "arrivera"
+      ],
+      "correctAnswer": "arrivera",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "После dès que о будущем → Futur Simple.",
+      "sentence": "Dès qu'il ___, nous commencerons la réunion."
+    },
+    {
+      "id": "fr-q008",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
       "level": "B2",
-      "category": "COD / COI",
+      "category": "Tenses · Plus-que-parfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "avait",
+        "aura",
+        "eut",
+        "a"
+      ],
+      "correctAnswer": "avait",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Согласование времен в прошлом → Plus-que-parfait.",
+      "sentence": "Il a affirmé qu'il ___ déjà lu ce dossier."
+    },
+    {
+      "id": "fr-q009",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Futur Simple",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "ai continué",
+        "continue",
+        "continuais",
+        "continuerai"
+      ],
+      "correctAnswer": "continuerai",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Запланированное будущее → Futur Simple.",
+      "sentence": "L'an prochain, je ___ mes études en Belgique."
+    },
+    {
+      "id": "fr-q010",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "serions",
+        "avons été",
+        "étions",
+        "sommes"
+      ],
+      "correctAnswer": "étions",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "être en train de в прошлом → Imparfait.",
+      "sentence": "Nous ___ en train de dîner lorsque tu as appelé."
+    },
+    {
+      "id": "fr-q011",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "étais",
+        "seras",
+        "es",
+        "sois"
+      ],
+      "correctAnswer": "sois",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "После il faut que → Subjonctif от être (sois).",
+      "sentence": "Il faut que tu ___ plus attentif aux délais."
+    },
+    {
+      "id": "fr-q012",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "sera",
+        "était",
+        "soit",
+        "est"
+      ],
+      "correctAnswer": "soit",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "bien que всегда требует Subjonctif.",
+      "sentence": "Bien qu'il ___ fatigué, il a terminé la présentation."
+    },
+    {
+      "id": "fr-q013",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "pourra",
+        "pouvait",
+        "puisse",
+        "peut"
+      ],
+      "correctAnswer": "puisse",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "После douter que → Subjonctif от pouvoir (puisse).",
+      "sentence": "Je doute qu'elle ___ venir ce soir."
+    },
+    {
+      "id": "fr-q014",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "saurez",
+        "savez",
+        "sachiez",
+        "saviez"
+      ],
+      "correctAnswer": "sachiez",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Subjonctif от savoir (vous) → sachiez.",
+      "sentence": "Il est essentiel que vous ___ vos arguments."
+    },
+    {
+      "id": "fr-q015",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "partira",
+        "part",
+        "parte",
+        "est parti"
+      ],
+      "correctAnswer": "parte",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "avant que управляет Subjonctif (parte).",
+      "sentence": "Avant que le train ___, appelle-moi."
+    },
+    {
+      "id": "fr-q016",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "partirions",
+        "partirons",
+        "partions",
+        "partons"
+      ],
+      "correctAnswer": "partions",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Subjonctif от partir (nous) → partions.",
+      "sentence": "J'aimerais que nous ___ plus tôt demain."
+    },
+    {
+      "id": "fr-q017",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "fait",
+        "fera",
+        "faisait",
+        "fasse"
+      ],
+      "correctAnswer": "fasse",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "à condition que + Subjonctif (faire → fasse).",
+      "sentence": "À condition qu'il ___ beau, nous pique-niquerons."
+    },
+    {
+      "id": "fr-q018",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Subjonctif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "est",
+        "sera",
+        "soit",
+        "était"
+      ],
+      "correctAnswer": "soit",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Поиск желаемого (неопределенного) → Subjonctif.",
+      "sentence": "Je cherche un stage qui ___ bien rémunéré."
+    },
+    {
+      "id": "fr-q019",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "apprendrai",
+        "ai appris",
+        "apprendrais",
+        "apprenais"
+      ],
+      "correctAnswer": "apprendrais",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Si + Imparfait → Conditionnel Présent.",
+      "sentence": "Si j'avais plus de temps, j'___ le violon."
+    },
+    {
+      "id": "fr-q020",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "prendrais",
+        "aurais pris",
+        "avais pris",
+        "as pris"
+      ],
+      "correctAnswer": "aurais pris",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Si + Plus-que-parfait → Conditionnel Passé.",
+      "sentence": "Si tu étais parti plus tôt, tu ___ le train."
+    },
+    {
+      "id": "fr-q021",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "accepte",
+        "accepterai",
+        "accepterais",
+        "ai accepté"
+      ],
+      "correctAnswer": "accepterais",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Совет с À ta place → Conditionnel Présent.",
+      "sentence": "À ta place, je ___ ce poste sans hésiter."
+    },
+    {
+      "id": "fr-q022",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "dois",
+        "devais",
+        "devrais",
+        "devras"
+      ],
+      "correctAnswer": "devrais",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Мягкий совет → devrais.",
+      "sentence": "Tu ___ moins travailler tard le soir."
+    },
+    {
+      "id": "fr-q023",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "a été",
+        "était",
+        "est",
+        "serait"
+      ],
+      "correctAnswer": "serait",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Conditionnel журналистский (неподтвержденный факт).",
+      "sentence": "Selon la presse, l'accord ___ signé demain."
+    },
+    {
+      "id": "fr-q024",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronoms",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "y",
+        "le",
+        "en",
+        "lui"
+      ],
+      "correctAnswer": "en",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "en заменяет существительное с частичным артиклем / de.",
+      "sentence": "Je n'ai plus de café, je vais ___ acheter."
+    },
+    {
+      "id": "fr-q025",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronoms",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "en",
+        "le",
+        "lui",
+        "y"
+      ],
+      "correctAnswer": "y",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "y заменяет место (à Marseille).",
+      "sentence": "Tu vas souvent à Marseille ? — Oui, j'___ vais tous les étés."
+    },
+    {
+      "id": "fr-q026",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronoms",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "leur",
+        "les",
+        "en",
+        "lui"
+      ],
+      "correctAnswer": "leur",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "téléphoner à quelqu'un (COI мн.ч.) → leur.",
+      "sentence": "Il a téléphoné à ses parents ? — Oui, il ___ a téléphoné."
+    },
+    {
+      "id": "fr-q027",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronoms",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "y",
+        "en",
+        "lui",
+        "l'"
+      ],
+      "correctAnswer": "l'",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "COD (la) перед гласной → l'; причастие согласовано (regardée).",
+      "sentence": "Cette série ? Je ___ ai regardée en deux jours."
+    },
+    {
+      "id": "fr-q028",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Relatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "dont",
+        "qui",
+        "où",
+        "que"
+      ],
+      "correctAnswer": "dont",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "être fier DE → относительное местоимение dont.",
+      "sentence": "C'est un projet ___ je suis particulièrement fier."
+    },
+    {
+      "id": "fr-q029",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Relatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "qui",
+        "où",
+        "dont",
+        "que"
+      ],
+      "correctAnswer": "où",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Указание места → où.",
+      "sentence": "La ville ___ j'ai grandi est très calme."
+    },
+    {
+      "id": "fr-q030",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Relatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "qui",
+        "que",
+        "dont",
+        "où"
+      ],
+      "correctAnswer": "que",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Прямое дополнение → que.",
+      "sentence": "Voici l'article ___ le professeur a recommandé."
+    },
+    {
+      "id": "fr-q031",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Relatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "dont",
+        "qui",
+        "où",
+        "que"
+      ],
+      "correctAnswer": "qui",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Подлежащее придаточного → qui.",
+      "sentence": "C'est l'outil ___ permet de gagner du temps."
+    },
+    {
+      "id": "fr-q032",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Relatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "que",
+        "lesquels",
+        "dont",
+        "qui"
+      ],
+      "correctAnswer": "lesquels",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "После предлога для мн.ч. (муж.) → lesquels (или qui для людей; здесь точная форма lesquels).",
+      "sentence": "Les collègues avec ___ je travaille sont efficaces."
+    },
+    {
+      "id": "fr-q033",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Négation",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "pas ... plus",
+        "plus ... jamais",
+        "ni ... ni",
+        "ne ... que"
+      ],
+      "correctAnswer": "ni ... ni",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Двойное отрицание: ni ... ni.",
+      "sentence": "Il ne boit ___ vin ___ bière."
+    },
+    {
+      "id": "fr-q034",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Négation",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "rien",
+        "plus",
+        "ni",
+        "pas"
+      ],
+      "correctAnswer": "plus",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "ne ... plus personne (уже никого).",
+      "sentence": "Il n'y a ___ personne dans la salle."
+    },
+    {
+      "id": "fr-q035",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Négation",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "pas de",
+        "plus",
+        "aucun",
+        "rien d'"
+      ],
+      "correctAnswer": "rien d'",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "rien + de + прилагательное м.р. ед.ч.",
+      "sentence": "Je n'ai rencontré ___ intéressant à la soirée."
+    },
+    {
+      "id": "fr-q036",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Comparatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "plus de que",
+        "aussi de",
+        "tant que",
+        "autant d'"
+      ],
+      "correctAnswer": "autant d'",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Сравнение существительных: autant de ... que.",
+      "sentence": "Elle a ___ envie de voyager que son frère."
+    },
+    {
+      "id": "fr-q037",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Comparatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "aussi",
+        "si",
+        "plus",
+        "autant"
+      ],
+      "correctAnswer": "aussi",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Сравнение прилагательных: aussi + adj. + que.",
+      "sentence": "Ce rapport est ___ clair que le précédent."
+    },
+    {
+      "id": "fr-q038",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Comparatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "plus bon",
+        "meilleur",
+        "bien",
+        "mieux"
+      ],
+      "correctAnswer": "meilleur",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Превосходная степень от bon — le meilleur.",
+      "sentence": "C'est le ___ bon restaurant du quartier."
+    },
+    {
+      "id": "fr-q039",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Comparatifs",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "bon",
+        "mieux",
+        "plus bien",
+        "meilleur"
+      ],
+      "correctAnswer": "mieux",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Наречие от bien → mieux.",
+      "sentence": "Il s'exprime ___ en français qu'en allemand."
+    },
+    {
+      "id": "fr-q040",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gérondif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "redoublé",
+        "redoublait",
+        "redoubler",
+        "redoublant"
+      ],
+      "correctAnswer": "redoublant",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Gérondif: en + основа nous -ant (способ действия).",
+      "sentence": "En ___ ses efforts, il a réussi le concours."
+    },
+    {
+      "id": "fr-q041",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Passif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "inaugurer",
+        "inauguré",
+        "inaugurée",
+        "inaugurés"
+      ],
+      "correctAnswer": "inauguré",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Passif: musée (м.р. ед.ч.) → inauguré.",
+      "sentence": "Ce musée a été ___ en 1986."
+    },
+    {
+      "id": "fr-q042",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Passif",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "annoncé",
+        "annoncés",
+        "annoncer",
+        "annoncées"
+      ],
+      "correctAnswer": "annoncées",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "décisions (ж.р. мн.ч.) → annoncées.",
+      "sentence": "Les décisions seront ___ demain matin."
+    },
+    {
+      "id": "fr-q043",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Discours indirect",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "est-ce que",
+        "que",
+        "si",
+        "quand que"
+      ],
+      "correctAnswer": "si",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "Общий вопрос в косвенной речи → si.",
+      "sentence": "Il m'a demandé ___ j'étais disponible vendredi."
+    },
+    {
+      "id": "fr-q044",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prépositions",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "à",
+        "de",
+        "par",
+        "pour"
+      ],
+      "correctAnswer": "de",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "regretter DE + infinitif.",
+      "sentence": "Je regrette ___ ne pas avoir accepté cette offre."
+    },
+    {
+      "id": "fr-q045",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prépositions",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически верную форму:",
+      "options": [
+        "de",
+        "à",
+        "avec",
+        "par"
+      ],
+      "correctAnswer": "par",
+      "hint": "Проверьте время, наклонение, согласование или местоимение.",
+      "explanation": "finir par + infinitif — в конце концов сделать.",
+      "sentence": "Elle a fini ___ convaincre toute l'équipe."
+    },
+    {
+      "id": "fr-q046",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Subjonctif",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Il faut que nous ___ (aller) à la banque avant midi.",
+      "correctAnswer": "allions",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Subjonctif от aller (nous) → allions."
+    },
+    {
+      "id": "fr-q047",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Subjonctif",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Je voudrais que tu ___ (venir) avec moi.",
+      "correctAnswer": "viennes",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Subjonctif от venir (tu) → viennes."
+    },
+    {
+      "id": "fr-q048",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Passé Composé",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Elle est ___ (partir) tôt ce matin.",
+      "correctAnswer": "partie",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "С être причастие согласуется в ж.р.: partie."
+    },
+    {
+      "id": "fr-q049",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Passé Composé",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Ils sont ___ (rester) à Nice une semaine.",
+      "correctAnswer": "restés",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "С être причастие согласуется во мн.ч.: restés."
+    },
+    {
+      "id": "fr-q050",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Négation",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Je n'ai pas ___ (des/de) monnaie pour le parking.",
+      "correctAnswer": "de",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "После отрицания des/de la переходит в de."
+    },
+    {
+      "id": "fr-q051",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Négation",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Il ne mange jamais ___ (du/de) sucre.",
+      "correctAnswer": "de",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "После ne... jamais частичный артикль → de."
+    },
+    {
+      "id": "fr-q052",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Si j'___ (être) toi, j'accepterais.",
+      "correctAnswer": "étais",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Si + Imparfait (étais)."
+    },
+    {
+      "id": "fr-q053",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Futur Simple",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Demain, nous ___ (être) à Paris dès huit heures.",
+      "correctAnswer": "serons",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Основа être в Futur Simple: ser- → serons."
+    },
+    {
+      "id": "fr-q054",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Futur Simple",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Ils ___ (avoir) beaucoup de succès avec ce projet.",
+      "correctAnswer": "auront",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Основа avoir в Futur Simple: aur- → auront."
+    },
+    {
+      "id": "fr-q055",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Futur Simple",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "L'an prochain, tu ___ (faire) un stage à Bruxelles.",
+      "correctAnswer": "feras",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Основа faire в Futur Simple: fer- → feras."
+    },
+    {
+      "id": "fr-q056",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Futur Simple",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "J'___ (aller) en Espagne l'été prochain.",
+      "correctAnswer": "irai",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Основа aller в Futur Simple: ir- → irai."
+    },
+    {
+      "id": "fr-q057",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Relatifs",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "C'est la maison ___ je rêve depuis longtemps.",
+      "correctAnswer": "dont",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "rêver DE → dont."
+    },
+    {
+      "id": "fr-q058",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronoms",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Tu penses à ton examen ? — Oui, j'___ pense.",
+      "correctAnswer": "y",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "penser à + неодуш. → y."
+    },
+    {
+      "id": "fr-q059",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronoms",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Vous parlez de ce projet ? — Oui, nous ___ parlons.",
+      "correctAnswer": "en",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "parler DE + неодуш. → en."
+    },
+    {
+      "id": "fr-q060",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Subjonctif",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Bien qu'il ___ (avoir) raison, personne ne l'écoute.",
+      "correctAnswer": "ait",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Subjonctif от avoir (il) → ait."
+    },
+    {
+      "id": "fr-q061",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Subjonctif",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Pourvu qu'il ___ (faire) beau samedi !",
+      "correctAnswer": "fasse",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "pourvu que + Subjonctif (fasse)."
+    },
+    {
+      "id": "fr-q062",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Subjonctif",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Sans que tu le ___ (savoir), il a réglé la facture.",
+      "correctAnswer": "saches",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "sans que + Subjonctif от savoir (saches)."
+    },
+    {
+      "id": "fr-q063",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Prépositions",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Il est parti sans ___ (dire) au revoir.",
+      "correctAnswer": "dire",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "sans + infinitif."
+    },
+    {
+      "id": "fr-q064",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Prépositions",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Elle s'intéresse ___ l'économie durable.",
+      "correctAnswer": "à",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "s'intéresser à."
+    },
+    {
+      "id": "fr-q065",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Passif",
+      "type": "fill-blank",
+      "prompt": "Впишите правильную форму / слово:",
+      "sentence": "Ce livre a été écrit ___ un auteur québécois.",
+      "correctAnswer": "par",
+      "hint": "Внимание на основу, согласование и предлог.",
+      "explanation": "Агент действия в пассиве → par."
+    },
+    {
+      "id": "fr-q066",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "faible",
+        "fulgurante",
+        "lente",
+        "bénigne"
+      ],
+      "correctAnswer": "fulgurante",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "fulgurant(e) — стремительный",
+      "sentence": "Ce secteur connaît une croissance ___; personne ne l'avait prévue."
+    },
+    {
+      "id": "fr-q067",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "encourager",
+        "négliger",
+        "interdire",
+        "entraver"
+      ],
+      "correctAnswer": "encourager",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "encourager — поощрять",
+      "sentence": "Le gouvernement souhaite ___ l'usage des transports en commun."
+    },
+    {
+      "id": "fr-q068",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "faire",
+        "mettre",
+        "prendre",
+        "donner"
+      ],
+      "correctAnswer": "prendre",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "prendre des mesures — принять меры",
+      "sentence": "Il est nécessaire de ___ des mesures concrètes contre le gaspillage."
+    },
+    {
+      "id": "fr-q069",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "habitudes",
+        "inquiétudes",
+        "réussites",
+        "remises"
+      ],
+      "correctAnswer": "inquiétudes",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "soulever des inquiétudes — вызывать опасения",
+      "sentence": "Cette réforme soulève de nombreuses ___ parmi les citoyens."
+    },
+    {
+      "id": "fr-q070",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "oublier",
+        "détruire",
+        "concilier",
+        "diviser"
+      ],
+      "correctAnswer": "concilier",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "concilier — совмещать, согласовывать",
+      "sentence": "Le télétravail permet de mieux ___ vie privée et vie professionnelle."
+    },
+    {
+      "id": "fr-q071",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "hausse de pluie",
+        "pause",
+        "perte",
+        "baisse"
+      ],
+      "correctAnswer": "baisse",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "une baisse sensible — ощутимое снижение",
+      "sentence": "La météo prévoit une ___ sensible des températures demain."
+    },
+    {
+      "id": "fr-q072",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "efficacité",
+        "lenteur",
+        "ennui",
+        "absence"
+      ],
+      "correctAnswer": "efficacité",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "efficacité — эффективность",
+      "sentence": "Les résultats confirment l'___ de cette stratégie."
+    },
+    {
+      "id": "fr-q073",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "réduire au silence",
+        "renforcer",
+        "dissimuler",
+        "retarder"
+      ],
+      "correctAnswer": "renforcer",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "renforcer — укрепить",
+      "sentence": "L'entreprise a décidé de ___ son équipe commerciale."
+    },
+    {
+      "id": "fr-q074",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "obsolète",
+        "rentable",
+        "opaque",
+        "fragile"
+      ],
+      "correctAnswer": "rentable",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "rentable — рентабельный",
+      "sentence": "Malgré la crise, cette PME reste ___."
+    },
+    {
+      "id": "fr-q075",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "ignorer",
+        "vérifier",
+        "cacher",
+        "exagérer"
+      ],
+      "correctAnswer": "vérifier",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "vérifier — проверять",
+      "sentence": "Il faut ___ les sources avant de publier un article."
+    },
+    {
+      "id": "fr-q076",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "défaite",
+        "panne",
+        "transformation",
+        "réclamation"
+      ],
+      "correctAnswer": "transformation",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "transformation — преобразование",
+      "sentence": "Ce quartier a connu une véritable ___ urbaine."
+    },
+    {
+      "id": "fr-q077",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "célébré",
+        "suspendu",
+        "achevé",
+        "accéléré"
+      ],
+      "correctAnswer": "suspendu",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "suspendu — приостановлен",
+      "sentence": "Le projet a été ___ faute de financement suffisant."
+    },
+    {
+      "id": "fr-q078",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "impact",
+        "doute",
+        "retard",
+        "souvenir"
+      ],
+      "correctAnswer": "impact",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "avoir un impact sur",
+      "sentence": "Cette décision a un ___ direct sur l'emploi local."
+    },
+    {
+      "id": "fr-q079",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "flou",
+        "convaincant",
+        "banal",
+        "confus"
+      ],
+      "correctAnswer": "convaincant",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "convaincant — убедительный",
+      "sentence": "Son discours était à la fois clair et ___."
+    },
+    {
+      "id": "fr-q080",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "amplifier",
+        "augmenter",
+        "ignorer",
+        "maîtriser"
+      ],
+      "correctAnswer": "maîtriser",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "maîtriser — контролировать, сдерживать",
+      "sentence": "Nous devons ___ nos dépenses énergétiques cet hiver."
+    },
+    {
+      "id": "fr-q081",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "fuite",
+        "protection",
+        "vente",
+        "suppression totale"
+      ],
+      "correctAnswer": "protection",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "protection des données",
+      "sentence": "La ___ des données personnelles est devenue une priorité."
+    },
+    {
+      "id": "fr-q082",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "intuitif",
+        "lourd",
+        "obsolète",
+        "compliqué"
+      ],
+      "correctAnswer": "intuitif",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "intuitif — интуитивно понятный",
+      "sentence": "Ce logiciel est particulièrement ___ pour les débutants."
+    },
+    {
+      "id": "fr-q083",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "timide",
+        "ambitieux",
+        "médiocre",
+        "vague"
+      ],
+      "correctAnswer": "ambitieux",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "ambitieux — амбициозный",
+      "sentence": "Le maire a présenté un plan ___ pour la rénovation du port."
+    },
+    {
+      "id": "fr-q084",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "avancé de force",
+        "annulé hier",
+        "retardé",
+        "gratuit"
+      ],
+      "correctAnswer": "retardé",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "retardé — задержан",
+      "sentence": "En raison d'un incident technique, le vol est ___."
+    },
+    {
+      "id": "fr-q085",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "poids physique",
+        "hasard",
+        "bruit",
+        "pertinence"
+      ],
+      "correctAnswer": "pertinence",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "pertinence — уместность, релевантность",
+      "sentence": "Cet argument manque de ___ pour convaincre le jury."
+    },
+    {
+      "id": "fr-q086",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "sensibles",
+        "indifférents",
+        "sourds",
+        "hostiles"
+      ],
+      "correctAnswer": "sensibles",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "sensible à — восприимчивый к",
+      "sentence": "Les consommateurs sont de plus en plus ___ aux labels écologiques."
+    },
+    {
+      "id": "fr-q087",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "jouet",
+        "loisir",
+        "enjeu",
+        "détail"
+      ],
+      "correctAnswer": "enjeu",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "enjeu majeur — ключевая задача / ставка",
+      "sentence": "Il s'agit d'un ___ majeur pour la transition énergétique."
+    },
+    {
+      "id": "fr-q088",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "mobilité",
+        "animation",
+        "solidarité",
+        "isolement"
+      ],
+      "correctAnswer": "isolement",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "isolement social — социальная изоляция",
+      "sentence": "L'association lutte contre l'___ sociale des personnes âgées."
+    },
+    {
+      "id": "fr-q089",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "aggraver",
+        "gérer",
+        "nier",
+        "fuir"
+      ],
+      "correctAnswer": "gérer",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "gérer — справляться, управлять",
+      "sentence": "Il a su ___ la situation avec beaucoup de calme."
+    },
+    {
+      "id": "fr-q090",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "grève",
+        "facture",
+        "pluie",
+        "offre"
+      ],
+      "correctAnswer": "offre",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "l'offre et la demande — спрос и предложение",
+      "sentence": "La demande dépasse largement l'___ disponible."
+    },
+    {
+      "id": "fr-q091",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "neutre",
+        "bénéfique",
+        "nocive",
+        "utile"
+      ],
+      "correctAnswer": "nocive",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "nocif/nocive — вредный",
+      "sentence": "Cette habitude est ___ pour la santé sur le long terme."
+    },
+    {
+      "id": "fr-q092",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "abouti",
+        "renoncé",
+        "échoué",
+        "tardé"
+      ],
+      "correctAnswer": "abouti",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "aboutir à — привести к (результату)",
+      "sentence": "La négociation a ___ à un compromis satisfaisant."
+    },
+    {
+      "id": "fr-q093",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "absent",
+        "précis",
+        "hasardeux",
+        "flou"
+      ],
+      "correctAnswer": "précis",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "précis — точный",
+      "sentence": "Nous avons besoin d'un calendrier ___ et réaliste."
+    },
+    {
+      "id": "fr-q094",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "prévoient",
+        "regrettent",
+        "refusent",
+        "cachent"
+      ],
+      "correctAnswer": "prévoient",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "prévoir — прогнозировать",
+      "sentence": "Les experts ___ une reprise progressive au printemps."
+    },
+    {
+      "id": "fr-q095",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "lumière",
+        "ombre",
+        "poche",
+        "nuit"
+      ],
+      "correctAnswer": "lumière",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "mettre en lumière — высветить, выявить",
+      "sentence": "Le débat a mis en ___ les limites de l'ancien modèle."
+    },
+    {
+      "id": "fr-q096",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "crier",
+        "perdre",
+        "adopter",
+        "jeter"
+      ],
+      "correctAnswer": "adopter",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "adopter un ton — выбрать тон",
+      "sentence": "Il est préférable d'___ un ton neutre dans un courriel officiel."
+    },
+    {
+      "id": "fr-q097",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "ralentir",
+        "endormir",
+        "répéter",
+        "bouleverser"
+      ],
+      "correctAnswer": "bouleverser",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "bouleverser — перевернуть, потрясти",
+      "sentence": "Cette innovation risque de ___ le marché traditionnel."
+    },
+    {
+      "id": "fr-q098",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "efface",
+        "aborde",
+        "ferme",
+        "enterre"
+      ],
+      "correctAnswer": "aborde",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "aborder une question — затронуть вопрос",
+      "sentence": "L'auteur ___ la question sous un angle original."
+    },
+    {
+      "id": "fr-q099",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "cassé",
+        "révisé",
+        "gommé",
+        "brûlé"
+      ],
+      "correctAnswer": "révisé",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "réviser à la hausse — пересмотреть в сторону повышения",
+      "sentence": "Le budget a été ___ à la hausse cette année."
+    },
+    {
+      "id": "fr-q100",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "concis",
+        "interminable",
+        "confus",
+        "bavard"
+      ],
+      "correctAnswer": "concis",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "concis — лаконичный",
+      "sentence": "Un bon résumé doit rester ___ et fidèle au texte."
+    },
+    {
+      "id": "fr-q101",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "démoli",
+        "déployé",
+        "refusé",
+        "caché"
+      ],
+      "correctAnswer": "déployé",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "déployer — развернуть, внедрить",
+      "sentence": "La ville a ___ un nouveau système de vélos en libre-service."
+    },
+    {
+      "id": "fr-q102",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "случайно",
+        "фактически",
+        "действительно",
+        "в настоящее время"
+      ],
+      "correctAnswer": "в настоящее время",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "actuellement ≠ actually (en fait).",
+      "sentence": "Faux ami : « actuellement » означает..."
+    },
+    {
+      "id": "fr-q103",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "непременно",
+        "окончательно",
+        "возможно, при случае",
+        "в конце концов"
+      ],
+      "correctAnswer": "возможно, при случае",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "éventuellement ≠ eventually (finalement).",
+      "sentence": "Faux ami : « éventuellement » означает..."
+    },
+    {
+      "id": "fr-q104",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "скучный",
+        "разумный",
+        "спокойный",
+        "чувствительный"
+      ],
+      "correctAnswer": "чувствительный",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "sensible ≠ sensible EN (raisonnable).",
+      "sentence": "Faux ami : « sensible » означает..."
+    },
+    {
+      "id": "fr-q105",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "архив",
+        "библиотека",
+        "книжный магазин",
+        "лаборатория"
+      ],
+      "correctAnswer": "книжный магазин",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "Библиотека = bibliothèque; librairie = книжный магазин.",
+      "sentence": "Faux ami : « librairie » означает..."
+    },
+    {
+      "id": "fr-q106",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "néanmoins",
+        "puisque",
+        "donc",
+        "ainsi"
+      ],
+      "correctAnswer": "néanmoins",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "néanmoins — тем не менее.",
+      "sentence": "Ce projet est coûteux ; ___, il est indispensable."
+    },
+    {
+      "id": "fr-q107",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "en revanche",
+        "pendant",
+        "afin que",
+        "parce que"
+      ],
+      "correctAnswer": "en revanche",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "en revanche — зато, напротив.",
+      "sentence": "Les villes s'étendent ; ___, les zones rurales se dépeuplent."
+    },
+    {
+      "id": "fr-q108",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "malgré",
+        "donc",
+        "tandis que",
+        "afin de"
+      ],
+      "correctAnswer": "afin de",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "afin de + infinitif (цель).",
+      "sentence": "Il s'est levé tôt ___ ne pas rater son train."
+    },
+    {
+      "id": "fr-q109",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "cependant",
+        "malgré",
+        "par conséquent",
+        "bien que"
+      ],
+      "correctAnswer": "par conséquent",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "par conséquent — следовательно.",
+      "sentence": "Le trafic a augmenté ; ___, la pollution est plus élevée."
+    },
+    {
+      "id": "fr-q110",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "puisque",
+        "donc",
+        "tandis que",
+        "car"
+      ],
+      "correctAnswer": "tandis que",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "tandis que — в то время как (контраст).",
+      "sentence": "Je travaille le matin, ___ mon frère préfère le soir."
+    },
+    {
+      "id": "fr-q111",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "à cause de",
+        "pourtant",
+        "bien que",
+        "grâce à"
+      ],
+      "correctAnswer": "à cause de",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "à cause de — из-за (негатив).",
+      "sentence": "Il n'est pas venu ___ sa maladie."
+    },
+    {
+      "id": "fr-q112",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "à cause de",
+        "malgré",
+        "grâce à",
+        "sans"
+      ],
+      "correctAnswer": "grâce à",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "grâce à — благодаря (позитив).",
+      "sentence": "Nous avons réussi ___ votre aide précieuse."
+    },
+    {
+      "id": "fr-q113",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "de surcroît",
+        "pourtant",
+        "néanmoins",
+        "sinon"
+      ],
+      "correctAnswer": "de surcroît",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "de surcroît — к тому же, более того.",
+      "sentence": "Ce modèle est rapide ; ___, il consomme peu d'énergie."
+    },
+    {
+      "id": "fr-q114",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "jamais",
+        "encore",
+        "déjà",
+        "rien"
+      ],
+      "correctAnswer": "encore",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "encore faut-il — нужно еще (уточнение).",
+      "sentence": "Le contrat est signé ; ___ faut-il encore le respecter."
+    },
+    {
+      "id": "fr-q115",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "Alors que",
+        "Puisque",
+        "Malgré",
+        "Bien que"
+      ],
+      "correctAnswer": "Malgré",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "Malgré + существительное.",
+      "sentence": "___ le mauvais temps, la course a eu lieu."
+    },
+    {
+      "id": "fr-q116",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "toutefois",
+        "car",
+        "donc",
+        "afin de"
+      ],
+      "correctAnswer": "toutefois",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "toutefois — однако.",
+      "sentence": "Il est compétent ; ___, il manque parfois d'expérience."
+    },
+    {
+      "id": "fr-q117",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "Afin que",
+        "Puisque",
+        "Malgré",
+        "Bien que"
+      ],
+      "correctAnswer": "Puisque",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "puisque — поскольку (очевидная причина).",
+      "sentence": "___ tu es déjà là, aide-moi à ranger la salle."
+    },
+    {
+      "id": "fr-q118",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "somme",
+        "bas",
+        "moins",
+        "plus"
+      ],
+      "correctAnswer": "somme",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "en somme — в целом, в итоге.",
+      "sentence": "En ___, le bilan de l'année reste positif."
+    },
+    {
+      "id": "fr-q119",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "malgré",
+        "pourtant",
+        "bien que",
+        "c'est pourquoi"
+      ],
+      "correctAnswer": "c'est pourquoi",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "c'est pourquoi — вот почему.",
+      "sentence": "Il n'a pas révisé ; ___ il a échoué à l'examen."
+    },
+    {
+      "id": "fr-q120",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "Dans",
+        "Par",
+        "Sur",
+        "Pour"
+      ],
+      "correctAnswer": "Pour",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "pour résumer — подытоживая.",
+      "sentence": "___ résumer, trois mesures sont prioritaires."
+    },
+    {
+      "id": "fr-q121",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "donc",
+        "à cause de",
+        "alors",
+        "en contrepartie"
+      ],
+      "correctAnswer": "en contrepartie",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "en contrepartie — взамен, с другой стороны.",
+      "sentence": "Cette option est chère ; ___, elle offre une garantie totale."
+    },
+    {
+      "id": "fr-q122",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "donc",
+        "afin de",
+        "car",
+        "cependant"
+      ],
+      "correctAnswer": "cependant",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "cependant — однако (контраст).",
+      "sentence": "Il parle peu ; ___, chacune de ses remarques est pertinente."
+    },
+    {
+      "id": "fr-q123",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "sinon",
+        "ainsi",
+        "donc",
+        "puisque"
+      ],
+      "correctAnswer": "sinon",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "sinon — иначе.",
+      "sentence": "Partez maintenant, ___ vous arriverez en retard."
+    },
+    {
+      "id": "fr-q124",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "quitte à",
+        "malgré",
+        "pourtant",
+        "afin de"
+      ],
+      "correctAnswer": "quitte à",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "quitte à + infinitif — даже ценой того, чтобы.",
+      "sentence": "Il accepte la mission, ___ devoir voyager souvent."
+    },
+    {
+      "id": "fr-q125",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Lexique",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное слово или связку:",
+      "options": [
+        "ceci",
+        "tout",
+        "rien",
+        "cela"
+      ],
+      "correctAnswer": "cela",
+      "hint": "Учитывайте смысл и стиль (DELF B1–B2 / DALF C1).",
+      "explanation": "cela dit — тем не менее / при этом.",
+      "sentence": "Les prix ont baissé ; ___ dit, la qualité demeure excellente."
+    },
+    {
+      "id": "fr-q126",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Тем не менее / однако (формально)",
+      "correctAnswer": "néanmoins",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "néanmoins — тем не менее.",
+      "options": [
+        "grâce à",
+        "donc",
+        "néanmoins",
+        "parce que"
+      ]
+    },
+    {
+      "id": "fr-q127",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Несмотря на дождь (перед сущ.)",
+      "correctAnswer": "malgré la pluie",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "malgré + существительное.",
+      "options": [
+        "bien que la pluie",
+        "malgré la pluie",
+        "malgré qu'il pleut",
+        "cependant la pluie"
+      ]
+    },
+    {
+      "id": "fr-q128",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Хотя он устал (с Subjonctif)",
+      "correctAnswer": "bien qu'il soit fatigué",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "bien que + Subjonctif.",
+      "options": [
+        "bien qu'il soit fatigué",
+        "pendant qu'il soit fatigué",
+        "bien qu'il est fatigué",
+        "malgré qu'il est fatigué"
+      ]
+    },
+    {
+      "id": "fr-q129",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Благодаря вашей помощи",
+      "correctAnswer": "grâce à votre aide",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "grâce à — благодаря.",
+      "options": [
+        "malgré votre aide",
+        "à cause de votre aide",
+        "avec de votre aide",
+        "grâce à votre aide"
+      ]
+    },
+    {
+      "id": "fr-q130",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Следовательно / таким образом",
+      "correctAnswer": "par conséquent",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "par conséquent.",
+      "options": [
+        "cependant",
+        "par conséquent",
+        "bien que",
+        "tandis que"
+      ]
+    },
+    {
+      "id": "fr-q131",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "С другой стороны / зато",
+      "correctAnswer": "en revanche",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "en revanche.",
+      "options": [
+        "à cause de",
+        "en somme",
+        "en revanche",
+        "en effet"
+      ]
+    },
+    {
+      "id": "fr-q132",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Принять меры",
+      "correctAnswer": "prendre des mesures",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "prendre des mesures.",
+      "options": [
+        "prendre des mesures",
+        "donner des mesures",
+        "faire des mesures",
+        "mettre des mesures"
+      ]
+    },
+    {
+      "id": "fr-q133",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Надо, чтобы ты сделал это.",
+      "correctAnswer": "Il faut que tu le fasses.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "il faut que + Subjonctif (fasses).",
+      "options": [
+        "Il faut que tu le fasses.",
+        "Il faut tu le fais.",
+        "Il faut que tu le feras.",
+        "Il faut que tu le fais."
+      ]
+    },
+    {
+      "id": "fr-q134",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Если бы у меня было время, я бы пришел.",
+      "correctAnswer": "Si j'avais le temps, je viendrais.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "Si + Imparfait → Conditionnel.",
+      "options": [
+        "Si j'avais le temps, je viens.",
+        "Si j'ai le temps, je viendrais.",
+        "Si j'avais le temps, je viendrais.",
+        "Si j'aurais le temps, je viendrais."
+      ]
+    },
+    {
+      "id": "fr-q135",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "У меня больше нет времени.",
+      "correctAnswer": "Je n'ai plus de temps.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "ne ... plus de.",
+      "options": [
+        "Je ne pas ai de temps.",
+        "Je n'ai plus de temps.",
+        "Je n'ai pas plus du temps.",
+        "Je n'ai plus du temps."
+      ]
+    },
+    {
+      "id": "fr-q136",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Она уехала вчера.",
+      "correctAnswer": "Elle est partie hier.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "partir с être + согласование ж.р.",
+      "options": [
+        "Elle a parti hier.",
+        "Elle est parti hier.",
+        "Elle avait parti hier.",
+        "Elle est partie hier."
+      ]
+    },
+    {
+      "id": "fr-q137",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "В настоящее время",
+      "correctAnswer": "actuellement",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "actuellement = сейчас.",
+      "options": [
+        "précédemment",
+        "couramment",
+        "éventuellement",
+        "actuellement"
+      ]
+    },
+    {
+      "id": "fr-q138",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Зато / взамен",
+      "correctAnswer": "en contrepartie",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "en contrepartie.",
+      "options": [
+        "en contrepartie",
+        "en train",
+        "en bas",
+        "en retard"
+      ]
+    },
+    {
+      "id": "fr-q139",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Затронуть тему / вопрос",
+      "correctAnswer": "aborder une question",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "aborder une question.",
+      "options": [
+        "fermer une question",
+        "aborder une question",
+        "casser une question",
+        "tomber une question"
+      ]
+    },
+    {
+      "id": "fr-q140",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "В целом / в итоге",
+      "correctAnswer": "en somme",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "en somme.",
+      "options": [
+        "en plus",
+        "en vain",
+        "en somme",
+        "en fait"
+      ]
+    },
+    {
+      "id": "fr-q141",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Совмещать работу и семью",
+      "correctAnswer": "concilier travail et famille",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "concilier.",
+      "options": [
+        "quitter travail et famille",
+        "diviser travail et famille",
+        "concilier travail et famille",
+        "mélanger travail et famille"
+      ]
+    },
+    {
+      "id": "fr-q142",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Повысить уровень",
+      "correctAnswer": "élever le niveau",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "élever / augmenter le niveau.",
+      "options": [
+        "perdre le niveau",
+        "baisser le niveau",
+        "cacher le niveau",
+        "élever le niveau"
+      ]
+    },
+    {
+      "id": "fr-q143",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Высшая точка / ключевая ставка",
+      "correctAnswer": "un enjeu majeur",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "un enjeu majeur.",
+      "options": [
+        "un enjeu majeur",
+        "un détail simple",
+        "une pause longue",
+        "un jeu mineur"
+      ]
+    },
+    {
+      "id": "fr-q144",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Я с ним часто разговариваю.",
+      "correctAnswer": "Je lui parle souvent.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "parler à quelqu'un → COI lui.",
+      "options": [
+        "Je lui parle souvent.",
+        "Je le parle souvent.",
+        "Je lui parle lui.",
+        "Je parle lui souvent."
+      ]
+    },
+    {
+      "id": "fr-q145",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Я вижу его каждый день.",
+      "correctAnswer": "Je le vois tous les jours.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "voir quelqu'un → COD le.",
+      "options": [
+        "Je en vois tous les jours.",
+        "Je le vois tous les jours.",
+        "Je vois le tous les jours.",
+        "Je lui vois tous les jours."
+      ]
+    },
+    {
+      "id": "fr-q146",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Она туда часто ходит.",
+      "correctAnswer": "Elle y va souvent.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "y перед глаголом.",
+      "options": [
+        "Elle lui va souvent.",
+        "Elle va y souvent.",
+        "Elle y va souvent.",
+        "Elle en va souvent."
+      ]
+    },
+    {
+      "id": "fr-q147",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "У меня их три.",
+      "correctAnswer": "J'en ai trois.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "en заменяет количественное дополнение.",
+      "options": [
+        "Je les ai trois.",
+        "J'en ai trois.",
+        "J'y ai trois.",
+        "J'ai trois de eux."
+      ]
+    },
+    {
+      "id": "fr-q148",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Убедительный аргумент",
+      "correctAnswer": "un argument convaincant",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "convaincant.",
+      "options": [
+        "un argument vide",
+        "un argument banal",
+        "un argument convaincant",
+        "un argument faux"
+      ]
+    },
+    {
+      "id": "fr-q149",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Замедлить / помешать проекту",
+      "correctAnswer": "entraver le projet",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "entraver.",
+      "options": [
+        "encourager le projet",
+        "entraver le projet",
+        "valider le projet",
+        "accélérer le projet"
+      ]
+    },
+    {
+      "id": "fr-q150",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Прежде чем уйти...",
+      "correctAnswer": "avant de partir...",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "avant de + infinitif (одно подлежащее).",
+      "options": [
+        "depuis partir...",
+        "malgré partir...",
+        "avant de partir...",
+        "avant que partir..."
+      ]
+    },
+    {
+      "id": "fr-q151",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "По сравнению с прошлым годом",
+      "correctAnswer": "par rapport à l'année dernière",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "par rapport à.",
+      "options": [
+        "par rapport à l'année dernière",
+        "en face de l'année dernière",
+        "grâce à l'année dernière",
+        "chez l'année dernière"
+      ]
+    },
+    {
+      "id": "fr-q152",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "В первую очередь",
+      "correctAnswer": "en premier lieu",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "en premier lieu.",
+      "options": [
+        "en dernier lieu",
+        "au premier pied",
+        "en bas lieu",
+        "en premier lieu"
+      ]
+    },
+    {
+      "id": "fr-q153",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "По моему мнению",
+      "correctAnswer": "à mon avis",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "à mon avis.",
+      "options": [
+        "sur mon avis",
+        "à mon avis",
+        "en mon avis",
+        "par mon avis"
+      ]
+    },
+    {
+      "id": "fr-q154",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "На самом деле",
+      "correctAnswer": "en fait",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "en fait.",
+      "options": [
+        "bientôt",
+        "jamais",
+        "en fait",
+        "actuellement"
+      ]
+    },
+    {
+      "id": "fr-q155",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Краткий и ясный",
+      "correctAnswer": "concis et clair",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "concis et clair.",
+      "options": [
+        "concis et clair",
+        "bavard et dur",
+        "lent et vide",
+        "long et flou"
+      ]
+    },
+    {
+      "id": "fr-q156",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Я бы хотел забронировать столик.",
+      "correctAnswer": "Je voudrais réserver une table.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "Je voudrais + infinitif.",
+      "options": [
+        "Je voudrais réserver un table.",
+        "Je vais réservé une table.",
+        "Je veux réserve une table.",
+        "Je voudrais réserver une table."
+      ]
+    },
+    {
+      "id": "fr-q157",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Это зависит от контекста.",
+      "correctAnswer": "Cela dépend du contexte.",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "dépendre DE (de + le = du).",
+      "options": [
+        "Cela dépend le contexte.",
+        "Cela dépend du contexte.",
+        "Cela dépend sur le contexte.",
+        "Cela dépend au contexte."
+      ]
+    },
+    {
+      "id": "fr-q158",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Без всякого сомнения",
+      "correctAnswer": "sans aucun doute",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "sans aucun doute.",
+      "options": [
+        "avec aucun doute",
+        "sans pas de doute",
+        "sans rien doute",
+        "sans aucun doute"
+      ]
+    },
+    {
+      "id": "fr-q159",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Пересмотреть бюджет",
+      "correctAnswer": "réviser le budget",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "réviser le budget.",
+      "options": [
+        "casser le budget",
+        "fuir le budget",
+        "oublier le budget",
+        "réviser le budget"
+      ]
+    },
+    {
+      "id": "fr-q160",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → FR):",
+      "sentence": "Проверить информацию",
+      "correctAnswer": "vérifier l'information",
+      "hint": "Обратите внимание на предлоги, Subjonctif и faux amis.",
+      "explanation": "vérifier l'information.",
+      "options": [
+        "perdre l'information",
+        "douter l'information",
+        "vérifier l'information",
+        "mentir l'information"
+      ]
+    },
+    {
+      "id": "fr-q161",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "несмотря на (1 слово, предлог)",
+      "correctAnswer": "malgré",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "malgré + noun."
+    },
+    {
+      "id": "fr-q162",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "благодаря (2 слова)",
+      "correctAnswer": "grâce à",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "grâce à."
+    },
+    {
+      "id": "fr-q163",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "из-за (3 слова)",
+      "correctAnswer": "à cause de",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "à cause de."
+    },
+    {
+      "id": "fr-q164",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "тем не менее (1 слово, формально)",
+      "correctAnswer": "néanmoins",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "néanmoins / toutefois / cependant.",
+      "acceptedAnswers": [
+        "toutefois",
+        "cependant"
+      ]
+    },
+    {
+      "id": "fr-q165",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "принять меры (3 слова)",
+      "correctAnswer": "prendre des mesures",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "prendre des mesures."
+    },
+    {
+      "id": "fr-q166",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "по моему мнению (3 слова)",
+      "correctAnswer": "à mon avis",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "à mon avis.",
+      "acceptedAnswers": [
+        "selon moi"
+      ]
+    },
+    {
+      "id": "fr-q167",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "в настоящее время (1 слово)",
+      "correctAnswer": "actuellement",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "actuellement."
+    },
+    {
+      "id": "fr-q168",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "на самом деле (2 слова)",
+      "correctAnswer": "en fait",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "en fait."
+    },
+    {
+      "id": "fr-q169",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "без сомнения (2 слова)",
+      "correctAnswer": "sans doute",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "sans (aucun) doute.",
+      "acceptedAnswers": [
+        "sans aucun doute"
+      ]
+    },
+    {
+      "id": "fr-q170",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "следовательно (2 слова)",
+      "correctAnswer": "par conséquent",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "par conséquent.",
+      "acceptedAnswers": [
+        "donc"
+      ]
+    },
+    {
+      "id": "fr-q171",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "зато / напротив (2 слова)",
+      "correctAnswer": "en revanche",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "en revanche."
+    },
+    {
+      "id": "fr-q172",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "по сравнению с (3 слова)",
+      "correctAnswer": "par rapport à",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "par rapport à."
+    },
+    {
+      "id": "fr-q173",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "чтобы (перед инфинитивом, 2 слова)",
+      "correctAnswer": "afin de",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "afin de + infinitif.",
+      "acceptedAnswers": [
+        "pour"
+      ]
+    },
+    {
+      "id": "fr-q174",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "проверить (1 слово, инфинитив)",
+      "correctAnswer": "vérifier",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "vérifier.",
+      "acceptedAnswers": [
+        "contrôler"
+      ]
+    },
+    {
+      "id": "fr-q175",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "убедительный (1 слово, м.р.)",
+      "correctAnswer": "convaincant",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "convaincant."
+    },
+    {
+      "id": "fr-q176",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "лаконичный (1 слово, м.р.)",
+      "correctAnswer": "concis",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "concis."
+    },
+    {
+      "id": "fr-q177",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "рентабельный (1 слово)",
+      "correctAnswer": "rentable",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "rentable."
+    },
+    {
+      "id": "fr-q178",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "зависеть от (2 слова, инфинитив)",
+      "correctAnswer": "dépendre de",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "dépendre de."
+    },
+    {
+      "id": "fr-q179",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "в целом / в итоге (2 слова)",
+      "correctAnswer": "en somme",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "en somme.",
+      "acceptedAnswers": [
+        "en bref"
+      ]
+    },
+    {
+      "id": "fr-q180",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на французский:",
+      "sentence": "книжный магазин (2 слова с артиклем)",
+      "correctAnswer": "une librairie",
+      "hint": "Используйте естественную экзаменационную лексику.",
+      "explanation": "la/une librairie.",
+      "acceptedAnswers": [
+        "la librairie",
+        "librairie"
+      ]
+    },
+    {
+      "id": "fr-q181",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Si j'aurais le temps, je viendrais.",
+      "correctAnswer": "j'avais",
+      "acceptedAnswers": [
+        "avais",
+        "si j'avais le temps, je viendrais"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "В si-clause нельзя Conditionnel → Imparfait."
+    },
+    {
+      "id": "fr-q182",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il faut que tu fais tes devoirs.",
+      "correctAnswer": "fasses",
+      "acceptedAnswers": [
+        "que tu fasses"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "il faut que + Subjonctif (fasses)."
+    },
+    {
+      "id": "fr-q183",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Elle a allé au cinéma hier soir.",
+      "correctAnswer": "est allée",
+      "acceptedAnswers": [
+        "allée"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "aller спрягается с être + согласование."
+    },
+    {
+      "id": "fr-q184",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Je n'ai pas des amis dans cette ville.",
+      "correctAnswer": "d'",
+      "acceptedAnswers": [
+        "de",
+        "d'amis",
+        "pas d'amis"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "После отрицания des → d' перед гласной."
+    },
+    {
+      "id": "fr-q185",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Malgré qu'il pleut, nous sortons.",
+      "correctAnswer": "Bien qu'il pleuve",
+      "acceptedAnswers": [
+        "malgré la pluie",
+        "bien qu'il pleuve"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Конструкция malgré que стилистически ошибочна; используй bien que + Subjonctif."
+    },
+    {
+      "id": "fr-q186",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Je lui vois souvent au bureau.",
+      "correctAnswer": "le",
+      "acceptedAnswers": [
+        "le vois",
+        "la",
+        "je le vois"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "voir — прямой переходный глагол (COD le/la)."
+    },
+    {
+      "id": "fr-q187",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Je le téléphone tous les dimanches.",
+      "correctAnswer": "lui",
+      "acceptedAnswers": [
+        "lui téléphone",
+        "je lui téléphone"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "téléphoner à quelqu'un → COI lui."
+    },
+    {
+      "id": "fr-q188",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Quand je vais arriver, je t'appellerai.",
+      "correctAnswer": "j'arriverai",
+      "acceptedAnswers": [
+        "arriverai"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "После quand о будущем → Futur Simple."
+    },
+    {
+      "id": "fr-q189",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "C'est le livre que j'ai besoin.",
+      "correctAnswer": "dont",
+      "acceptedAnswers": [
+        "dont j'ai besoin"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "avoir besoin DE → dont."
+    },
+    {
+      "id": "fr-q190",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il est plus bon que son frère.",
+      "correctAnswer": "meilleur",
+      "acceptedAnswers": [
+        "plus meilleur"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Сравнительная от bon — meilleur."
+    },
+    {
+      "id": "fr-q191",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Elle parle plus bien anglais maintenant.",
+      "correctAnswer": "mieux",
+      "acceptedAnswers": [],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Сравнительная от bien — mieux."
+    },
+    {
+      "id": "fr-q192",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il est parti avant que je finis.",
+      "correctAnswer": "finisse",
+      "acceptedAnswers": [
+        "je finisse"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "avant que + Subjonctif (finisse)."
+    },
+    {
+      "id": "fr-q193",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Bien qu'il a de l'argent, il est modeste.",
+      "correctAnswer": "ait",
+      "acceptedAnswers": [
+        "qu'il ait"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "bien que + Subjonctif от avoir (ait)."
+    },
+    {
+      "id": "fr-q194",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Je suis content de toi voir.",
+      "correctAnswer": "te",
+      "acceptedAnswers": [
+        "de te voir"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Безударное местоимение перед глаголом → te."
+    },
+    {
+      "id": "fr-q195",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Elles se sont parlées toute la soirée.",
+      "correctAnswer": "parlé",
+      "acceptedAnswers": [
+        "se sont parlé"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "parler à — косвенное дополнение, поэтому причастие parlé не согласуется."
+    },
+    {
+      "id": "fr-q196",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Nous avons visité à Paris l'été dernier.",
+      "correctAnswer": "visité Paris",
+      "acceptedAnswers": [
+        "paris"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "visiter — прямой переходный (без à)."
+    },
+    {
+      "id": "fr-q197",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Je cherche une maison qui a un jardin (нет пока в наличии).",
+      "correctAnswer": "ait",
+      "acceptedAnswers": [
+        "qui ait"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Потенциальное/желаемое описание → Subjonctif."
+    },
+    {
+      "id": "fr-q198",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il ne mange pas rien le matin.",
+      "correctAnswer": "rien",
+      "acceptedAnswers": [
+        "ne mange rien"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Нельзя совмещать pas и rien."
+    },
+    {
+      "id": "fr-q199",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "C'est la raison pour laquelle je suis venu sans de retard.",
+      "correctAnswer": "sans retard",
+      "acceptedAnswers": [
+        "sans"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "После sans артикль опускается (sans retard)."
+    },
+    {
+      "id": "fr-q200",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "J'ai beaucoup de des questions.",
+      "correctAnswer": "de",
+      "acceptedAnswers": [
+        "beaucoup de questions"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "После beaucoup всегда de (без des)."
+    },
+    {
+      "id": "fr-q201",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il faut que nous savons la vérité.",
+      "correctAnswer": "sachions",
+      "acceptedAnswers": [
+        "nous sachions"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Subjonctif от savoir → sachions."
+    },
+    {
+      "id": "fr-q202",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Si tu aurais étudié, tu aurais réussi.",
+      "correctAnswer": "avais étudié",
+      "acceptedAnswers": [
+        "avais"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "3-й тип: Si + Plus-que-parfait (avais étudié)."
+    },
+    {
+      "id": "fr-q203",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Elle est venue à la réunion malgré elle était malade.",
+      "correctAnswer": "malgré sa maladie",
+      "acceptedAnswers": [
+        "bien qu'elle soit malade",
+        "bien qu'elle fût malade"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "malgré + сущ. (не целое предложение)."
+    },
+    {
+      "id": "fr-q204",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Tu as acheté des pommes ? — Oui, j'ai acheté trois.",
+      "correctAnswer": "j'en ai acheté",
+      "acceptedAnswers": [
+        "en"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Обязательное местоимение en при количестве."
+    },
+    {
+      "id": "fr-q205",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il a décidé de partir parce que il pleuvait.",
+      "correctAnswer": "parce qu'il",
+      "acceptedAnswers": [
+        "qu'il"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Элизия parce que + il → parce qu'il."
+    },
+    {
+      "id": "fr-q206",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Les lettres que j'ai écrit sont sur la table.",
+      "correctAnswer": "écrites",
+      "acceptedAnswers": [
+        "j'ai écrites"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "COD (les lettres) перед avoir → согласование écrites."
+    },
+    {
+      "id": "fr-q207",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Je pense qu'il vienne demain.",
+      "correctAnswer": "viendra",
+      "acceptedAnswers": [
+        "vient"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Утвердительное penser que → Indicatif (viendra / vient)."
+    },
+    {
+      "id": "fr-q208",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Après finir mon travail, je rentrerai.",
+      "correctAnswer": "avoir fini",
+      "acceptedAnswers": [
+        "après avoir fini"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "après + infinitif passé (avoir fini)."
+    },
+    {
+      "id": "fr-q209",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Je doute qu'il est honnête.",
+      "correctAnswer": "soit",
+      "acceptedAnswers": [
+        "qu'il soit"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "douter que + Subjonctif (soit)."
+    },
+    {
+      "id": "fr-q210",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Elle habite dans le France depuis trois ans.",
+      "correctAnswer": "en France",
+      "acceptedAnswers": [
+        "en"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Страна ж.р. → en France."
+    },
+    {
+      "id": "fr-q211",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Nous allons au États-Unis en juillet.",
+      "correctAnswer": "aux États-Unis",
+      "acceptedAnswers": [
+        "aux"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Страна мн.ч. → aux États-Unis."
+    },
+    {
+      "id": "fr-q212",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il a oublié à fermer la porte.",
+      "correctAnswer": "de",
+      "acceptedAnswers": [
+        "de fermer"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "oublier DE + infinitif."
+    },
+    {
+      "id": "fr-q213",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Elle continue de parler de ses vacances? — Non, je ne vais pas parler à ça.",
+      "correctAnswer": "d'en parler",
+      "acceptedAnswers": [
+        "en parler",
+        "de cela"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "parler de → en / de cela."
+    },
+    {
+      "id": "fr-q214",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il a peur de les chiens.",
+      "correctAnswer": "des",
+      "acceptedAnswers": [
+        "des chiens"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Слияние de + les = des."
+    },
+    {
+      "id": "fr-q215",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "J'ai besoin du conseil (любой совет).",
+      "correctAnswer": "de conseils",
+      "acceptedAnswers": [
+        "d'un conseil",
+        "de conseil"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "После avoir besoin de неопред. des опускается → de conseils."
+    },
+    {
+      "id": "fr-q216",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Tu vas au cinéma ? — Oui, je vais y.",
+      "correctAnswer": "j'y vais",
+      "acceptedAnswers": [
+        "y vais"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Местоимение y ставится строго перед глаголом."
+    },
+    {
+      "id": "fr-q217",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Je n'aime pas le café, je préfère le thé plus.",
+      "correctAnswer": "préfère le thé",
+      "acceptedAnswers": [
+        "mieux"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "préférer уже содержит значение «больше»."
+    },
+    {
+      "id": "fr-q218",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Pendant deux ans, j'habite ici.",
+      "correctAnswer": "Depuis",
+      "acceptedAnswers": [
+        "depuis deux ans"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Для длящегося до сих пор действия → depuis."
+    },
+    {
+      "id": "fr-q219",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Elle est plus âgée de moi.",
+      "correctAnswer": "que",
+      "acceptedAnswers": [
+        "que moi"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "После сравнительной степени → que."
+    },
+    {
+      "id": "fr-q220",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Исправьте ошибку (впишите исправленное слово или фрагмент):",
+      "sentence": "Il est interdit à fumer ici.",
+      "correctAnswer": "de",
+      "acceptedAnswers": [
+        "de fumer"
+      ],
+      "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
+      "explanation": "Il est interdit DE + infinitif."
+    },
+    {
+      "id": "fr-q221",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
       "type": "word-order",
-      "prompt": "Соберите фразу с правильным порядком местоимений:",
-      "tokens": ["le", "Je", "envoie.", "lui"],
-      "correctAnswer": "Je le lui envoie.",
-      "hint": "Сначала прямое дополнение (COD), затем косвенное (COI).",
-      "explanation": "Порядок местоимений перед глаголом: le / la / les → lui / leur."
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "pas",
+        "ne",
+        "Je",
+        "sais",
+        "où",
+        "il",
+        "habite."
+      ],
+      "correctAnswer": "Je ne sais pas où il habite.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Порядок в косвенном вопросе прямой."
+    },
+    {
+      "id": "fr-q222",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "Elle",
+        "musée.",
+        "visité",
+        "jamais",
+        "ce",
+        "n'a"
+      ],
+      "correctAnswer": "Elle n'a jamais visité ce musée.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "n' ... jamais вокруг avoir."
+    },
+    {
+      "id": "fr-q223",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "lui",
+        "le",
+        "donnerai",
+        "matin.",
+        "Je",
+        "demain"
+      ],
+      "correctAnswer": "Je le lui donnerai demain matin.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "COD (le) → COI (lui)."
+    },
+    {
+      "id": "fr-q224",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "encore",
+        "pas",
+        "avons",
+        "les",
+        "Nous",
+        "vus.",
+        "ne"
+      ],
+      "correctAnswer": "Nous ne les avons pas encore vus.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "COD перед avoir + согласование vus."
+    },
+    {
+      "id": "fr-q225",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "ne",
+        "oublier",
+        "faut",
+        "de",
+        "pas",
+        "signer.",
+        "Il"
+      ],
+      "correctAnswer": "Il ne faut pas oublier de signer.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "ne ... pas вокруг faut."
+    },
+    {
+      "id": "fr-q226",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "toujours.",
+        "Je",
+        "souviendrai",
+        "m'en"
+      ],
+      "correctAnswer": "Je m'en souviendrai toujours.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "se souvenir de → m'en."
+    },
+    {
+      "id": "fr-q227",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "allé",
+        "?",
+        "y",
+        "déjà",
+        "l'an",
+        "dernier",
+        "Tu",
+        "es"
+      ],
+      "correctAnswer": "Tu y es déjà allé l'an dernier ?",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "y перед être."
+    },
+    {
+      "id": "fr-q228",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "marcher.",
+        "sortons",
+        "Bien",
+        "nous",
+        "qu'il",
+        "pleuve,"
+      ],
+      "correctAnswer": "Bien qu'il pleuve, nous sortons marcher.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "bien que + Subjonctif."
+    },
+    {
+      "id": "fr-q229",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "tôt.",
+        "su,",
+        "serais",
+        "venu",
+        "je",
+        "Si",
+        "j'avais"
+      ],
+      "correctAnswer": "Si j'avais su, je serais venu tôt.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "3-й тип условия."
+    },
+    {
+      "id": "fr-q230",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "Elle",
+        "début.",
+        "dès",
+        "tout",
+        "compris",
+        "le",
+        "a"
+      ],
+      "correctAnswer": "Elle a tout compris dès le début.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "tout между avoir и participe passé."
+    },
+    {
+      "id": "fr-q231",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "a",
+        "frigo.",
+        "plus",
+        "n'y",
+        "rien",
+        "Il",
+        "le",
+        "dans"
+      ],
+      "correctAnswer": "Il n'y a plus rien dans le frigo.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "n'y a plus rien."
+    },
+    {
+      "id": "fr-q232",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "pas",
+        "ai",
+        "ne",
+        "Je",
+        "parlé.",
+        "lui",
+        "en"
+      ],
+      "correctAnswer": "Je ne lui en ai pas parlé.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "COI (lui) перед en."
+    },
+    {
+      "id": "fr-q233",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "on",
+        "souvent.",
+        "dont",
+        "un",
+        "C'est",
+        "sujet",
+        "parle"
+      ],
+      "correctAnswer": "C'est un sujet dont on parle souvent.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Относительная конструкция с dont."
+    },
+    {
+      "id": "fr-q234",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "a",
+        "Ne",
+        "te",
+        "temps.",
+        "dépêche",
+        "on",
+        "pas,",
+        "le"
+      ],
+      "correctAnswer": "Ne te dépêche pas, on a le temps.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Отрицательный императив: te перед глаголом."
+    },
+    {
+      "id": "fr-q235",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "travaillant",
+        "En",
+        "nous",
+        "irons",
+        "vite.",
+        "ensemble,",
+        "plus"
+      ],
+      "correctAnswer": "En travaillant ensemble, nous irons plus vite.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Gérondif в начале фразы."
+    },
+    {
+      "id": "fr-q236",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "essentiel",
+        "ponctuel.",
+        "soyez",
+        "vous",
+        "est",
+        "que",
+        "Il"
+      ],
+      "correctAnswer": "Il est essentiel que vous soyez ponctuel.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Subjonctif после il est essentiel que."
+    },
+    {
+      "id": "fr-q237",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "y",
+        "Nous",
+        "mois.",
+        "plusieurs",
+        "depuis",
+        "pensons"
+      ],
+      "correctAnswer": "Nous y pensons depuis plusieurs mois.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "y перед глаголом."
+    },
+    {
+      "id": "fr-q238",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "en",
+        "mot.",
+        "vous",
+        "Je",
+        "un",
+        "dire",
+        "voudrais"
+      ],
+      "correctAnswer": "Je voudrais vous en dire un mot.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Местоимения перед инфинитивом."
+    },
+    {
+      "id": "fr-q239",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "sans",
+        "venue",
+        "Elle",
+        "dire.",
+        "est",
+        "rien"
+      ],
+      "correctAnswer": "Elle est venue sans rien dire.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "sans rien + infinitif."
+    },
+    {
+      "id": "fr-q240",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "reportée.",
+        "la",
+        "est",
+        "Par",
+        "conséquent,",
+        "réunion"
+      ],
+      "correctAnswer": "Par conséquent, la réunion est reportée.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Вводная связка следствия."
+    },
+    {
+      "id": "fr-q241",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "que",
+        "sonna.",
+        "le",
+        "peine",
+        "entré",
+        "À",
+        "téléphone",
+        "est-il"
+      ],
+      "correctAnswer": "À peine est-il entré que le téléphone sonna.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Инверсия после à peine."
+    },
+    {
+      "id": "fr-q242",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "sur",
+        "a-t-elle",
+        "Sans",
+        "raison",
+        "doute",
+        "point.",
+        "ce"
+      ],
+      "correctAnswer": "Sans doute a-t-elle raison sur ce point.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Официальная инверсия после sans doute."
+    },
+    {
+      "id": "fr-q243",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "Le",
+        "j'ai",
+        "est",
+        "dont",
+        "prêt.",
+        "dossier",
+        "besoin"
+      ],
+      "correctAnswer": "Le dossier dont j'ai besoin est prêt.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Relative clause с dont."
+    },
+    {
+      "id": "fr-q244",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "du",
+        "ne",
+        "tout.",
+        "Ils",
+        "pas",
+        "attendaient",
+        "s'y"
+      ],
+      "correctAnswer": "Ils ne s'y attendaient pas du tout.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "s'attendre à → ne s'y attendaient pas."
+    },
+    {
+      "id": "fr-q245",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "est",
+        "que",
+        "meilleur",
+        "l'autre.",
+        "film",
+        "bien",
+        "Ce"
+      ],
+      "correctAnswer": "Ce film est bien meilleur que l'autre.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Усиление сравнения: bien meilleur."
+    },
+    {
+      "id": "fr-q246",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "pourquoi",
+        "m'a",
+        "il",
+        "expliqué",
+        "partait.",
+        "Il"
+      ],
+      "correctAnswer": "Il m'a expliqué pourquoi il partait.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Косвенный вопрос с pourquoi."
+    },
+    {
+      "id": "fr-q247",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "Donne-le-lui",
+        "vois.",
+        "tu",
+        "le",
+        "dès",
+        "que"
+      ],
+      "correctAnswer": "Donne-le-lui dès que tu le vois.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Императив с двойным местоимением."
+    },
+    {
+      "id": "fr-q248",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "unis.",
+        "arrive,",
+        "Quoi",
+        "nous",
+        "qu'il",
+        "resterons",
+        "calmement"
+      ],
+      "correctAnswer": "Quoi qu'il arrive, nous resterons calmement unis.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "Quoi que + Subjonctif."
+    },
+    {
+      "id": "fr-q249",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "de",
+        "y",
+        "pas",
+        "avons",
+        "aller.",
+        "Nous",
+        "décidé",
+        "ne"
+      ],
+      "correctAnswer": "Nous avons décidé de ne pas y aller.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "ne pas перед y + infinitif."
+    },
+    {
+      "id": "fr-q250",
+      "language": "FR",
+      "trackIds": [
+        "delf",
+        "dalf"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное французское предложение:",
+      "tokens": [
+        "de",
+        "lisez",
+        "signer,",
+        "chaque",
+        "attentivement.",
+        "clause",
+        "Avant"
+      ],
+      "correctAnswer": "Avant de signer, lisez chaque clause attentivement.",
+      "hint": "Проверьте порядок местоимений и отрицания.",
+      "explanation": "avant de + infinitif."
     }
   ]
 }

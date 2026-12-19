@@ -2,158 +2,5438 @@
   "tracks": [
     {
       "id": "ielts",
-      "name": "IELTS Academic",
-      "subtitle": "Band 6.5–8.0+ · Grammar & Cohesion",
-      "levels": ["B2", "C1"]
+      "name": "IELTS Academic 7.5+",
+      "subtitle": "Band 7.5+ · Grammar, Lexis & Cohesion",
+      "levels": [
+        "B2",
+        "C1"
+      ]
     },
     {
       "id": "cambridge",
       "name": "Cambridge B2 / C1",
-      "subtitle": "Use of English · Accuracy",
-      "levels": ["B2", "C1"]
+      "subtitle": "Use of English · Precision",
+      "levels": [
+        "B2",
+        "C1"
+      ]
     },
     {
       "id": "general",
-      "name": "General B1–C1",
-      "subtitle": "Core tenses, syntax & prepositions",
-      "levels": ["B1", "B2", "C1"]
+      "name": "General B2–C1",
+      "subtitle": "Collocations, Syntax & Translation",
+      "levels": [
+        "B2",
+        "C1"
+      ]
     }
   ],
   "questions": [
     {
-      "id": "en-q1",
+      "id": "en-q001",
       "language": "EN",
-      "trackIds": ["ielts", "general"],
-      "level": "B1",
-      "category": "Tenses",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
       "type": "multiple-choice",
-      "prompt": "Выберите грамматически верную форму глагола:",
-      "sentence": "By the time we reached the station, the train ___.",
-      "options": ["already left", "has already left", "had already left", "was leaving"],
-      "correctAnswer": "had already left",
-      "hint": "Поезд ушел раньше момента приезда в прошлом.",
-      "explanation": "Для предпрошедшего действия используется Past Perfect (had + V3)."
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "aggravate",
+        "fabricate",
+        "mitigate",
+        "prolong"
+      ],
+      "correctAnswer": "mitigate",
+      "hint": "Нужно слово со значением «смягчать, ослаблять последствия».",
+      "explanation": "Верно: «mitigate» — смягчать, ослаблять последствия.",
+      "sentence": "The new emissions policy aims to ___ the environmental impact of long-haul aviation."
     },
     {
-      "id": "en-q2",
+      "id": "en-q002",
       "language": "EN",
-      "trackIds": ["ielts", "cambridge", "general"],
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "exacerbate",
+        "alleviate",
+        "reconcile",
+        "consolidate"
+      ],
+      "correctAnswer": "exacerbate",
+      "hint": "Нужно слово со значением «усугублять проблему».",
+      "explanation": "Верно: «exacerbate» — усугублять проблему.",
+      "sentence": "Unregulated urban sprawl can ___ existing housing shortages across major capitals."
+    },
+    {
+      "id": "en-q003",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "obsolete",
+        "erratic",
+        "ubiquitous",
+        "scarce"
+      ],
+      "correctAnswer": "ubiquitous",
+      "hint": "Нужно слово со значением «вездесущий, повсеместный».",
+      "explanation": "Верно: «ubiquitous» — вездесущий, повсеместный.",
+      "sentence": "Smartphones have become so ___ that few workplaces operate without instant messaging."
+    },
+    {
+      "id": "en-q004",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "trivial",
+        "lenient",
+        "unprecedented",
+        "redundant"
+      ],
+      "correctAnswer": "unprecedented",
+      "hint": "Нужно слово со значением «беспрецедентный».",
+      "explanation": "Верно: «unprecedented» — беспрецедентный.",
+      "sentence": "The central bank responded to the ___ surge in energy prices with emergency rate hikes."
+    },
+    {
+      "id": "en-q005",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
       "level": "B2",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "dormant",
+        "viable",
+        "arbitrary",
+        "futile"
+      ],
+      "correctAnswer": "viable",
+      "hint": "Нужно слово со значением «жизнеспособный, реализуемый».",
+      "explanation": "Верно: «viable» — жизнеспособный, реализуемый.",
+      "sentence": "Solar microgrids offer a financially ___ alternative for remote island communities."
+    },
+    {
+      "id": "en-q006",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "precedent",
+        "consensus",
+        "surplus",
+        "disparity"
+      ],
+      "correctAnswer": "disparity",
+      "hint": "Нужно слово со значением «неравенство, расхождение».",
+      "explanation": "Верно: «disparity» — неравенство, расхождение.",
+      "sentence": "Analysts highlighted a stark ___ in funding between urban and rural hospitals."
+    },
+    {
+      "id": "en-q007",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "trigger",
+        "intensify",
+        "neglect",
+        "alleviate"
+      ],
+      "correctAnswer": "alleviate",
+      "hint": "Нужно слово со значением «облегчать (нагрузку, боль)».",
+      "explanation": "Верно: «alleviate» — облегчать (нагрузку, боль).",
+      "sentence": "Targeted subsidies helped ___ the financial strain on low-income households."
+    },
+    {
+      "id": "en-q008",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "amplify",
+        "foster",
+        "curb",
+        "endorse"
+      ],
+      "correctAnswer": "curb",
+      "hint": "Нужно слово со значением «сдерживать, ограничивать».",
+      "explanation": "Верно: «curb» — сдерживать, ограничивать.",
+      "sentence": "Stricter zoning laws were introduced to ___ speculative property purchases."
+    },
+    {
+      "id": "en-q009",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "negligible",
+        "conducive",
+        "detrimental",
+        "beneficial"
+      ],
+      "correctAnswer": "detrimental",
+      "hint": "Нужно слово со значением «вредный, пагубный».",
+      "explanation": "Верно: «detrimental» — вредный, пагубный.",
+      "sentence": "Excessive screen exposure late at night is ___ to adolescent sleep quality."
+    },
+    {
+      "id": "en-q010",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "lax",
+        "arbitrary",
+        "vague",
+        "stringent"
+      ],
+      "correctAnswer": "stringent",
+      "hint": "Нужно слово со значением «строгий, жесткий».",
+      "explanation": "Верно: «stringent» — строгий, жесткий.",
+      "sentence": "Pharmaceutical companies must satisfy ___ safety protocols before releasing vaccines."
+    },
+    {
+      "id": "en-q011",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "fragile",
+        "indispensable",
+        "marginal",
+        "optional"
+      ],
+      "correctAnswer": "indispensable",
+      "hint": "Нужно слово со значением «незаменимый».",
+      "explanation": "Верно: «indispensable» — незаменимый.",
+      "sentence": "Statistical literacy has become ___ for evaluating modern journalism."
+    },
+    {
+      "id": "en-q012",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "undermine",
+        "distort",
+        "corroborate",
+        "conceal"
+      ],
+      "correctAnswer": "corroborate",
+      "hint": "Нужно слово со значением «подтверждать (фактами)».",
+      "explanation": "Верно: «corroborate» — подтверждать (фактами).",
+      "sentence": "Independent lab trials failed to ___ the startup's claims about battery longevity."
+    },
+    {
+      "id": "en-q013",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "validate",
+        "bolster",
+        "undermine",
+        "streamline"
+      ],
+      "correctAnswer": "undermine",
+      "hint": "Нужно слово со значением «подрывать (доверие, позиции)».",
+      "explanation": "Верно: «undermine» — подрывать (доверие, позиции).",
+      "sentence": "Frequent policy reversals ___ investor confidence in long-term infrastructure projects."
+    },
+    {
+      "id": "en-q014",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "biased",
+        "brittle",
+        "volatile",
+        "resilient"
+      ],
+      "correctAnswer": "resilient",
+      "hint": "Нужно слово со значением «устойчивый к потрясениям».",
+      "explanation": "Верно: «resilient» — устойчивый к потрясениям.",
+      "sentence": "Diversified supply chains proved remarkably ___ during the global shipping crisis."
+    },
+    {
+      "id": "en-q015",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "reckless",
+        "utopian",
+        "pragmatic",
+        "ambiguous"
+      ],
+      "correctAnswer": "pragmatic",
+      "hint": "Нужно слово со значением «прагматичный, практичный».",
+      "explanation": "Верно: «pragmatic» — прагматичный, практичный.",
+      "sentence": "Rather than chasing perfection, the committee adopted a ___ compromise."
+    },
+    {
+      "id": "en-q016",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "subside",
+        "withdraw",
+        "diminish",
+        "proliferate"
+      ],
+      "correctAnswer": "proliferate",
+      "hint": "Нужно слово со значением «быстро распространяться».",
+      "explanation": "Верно: «proliferate» — быстро распространяться.",
+      "sentence": "Misleading headlines tend to ___ faster than verified corrections on social platforms."
+    },
+    {
+      "id": "en-q017",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "averse",
+        "immune",
+        "conducive",
+        "hostile"
+      ],
+      "correctAnswer": "conducive",
+      "hint": "Нужно слово со значением «способствующий чему-либо».",
+      "explanation": "Верно: «conducive» — способствующий чему-либо.",
+      "sentence": "Open-plan offices are rarely ___ to sustained analytical concentration."
+    },
+    {
+      "id": "en-q018",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "amenities",
+        "ramifications",
+        "anomalies",
+        "incentives"
+      ],
+      "correctAnswer": "ramifications",
+      "hint": "Нужно слово со значением «последствия, разветвленные эффекты».",
+      "explanation": "Верно: «ramifications» — последствия, разветвленные эффекты.",
+      "sentence": "Lawmakers underestimated the long-term economic ___ of abrupt tariff changes."
+    },
+    {
+      "id": "en-q019",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "obstruct",
+        "incentivize",
+        "penalize",
+        "deter"
+      ],
+      "correctAnswer": "incentivize",
+      "hint": "Нужно слово со значением «стимулировать».",
+      "explanation": "Верно: «incentivize» — стимулировать.",
+      "sentence": "Tax rebates are designed to ___ homeowners to install heat pumps."
+    },
+    {
+      "id": "en-q020",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "scrutinize",
+        "skim",
+        "postpone",
+        "overlook"
+      ],
+      "correctAnswer": "scrutinize",
+      "hint": "Нужно слово со значением «тщательно изучать, проверять».",
+      "explanation": "Верно: «scrutinize» — тщательно изучать, проверять.",
+      "sentence": "Auditors will ___ every procurement contract signed during the previous quarter."
+    },
+    {
+      "id": "en-q021",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "tentative",
+        "illusory",
+        "abstract",
+        "tangible"
+      ],
+      "correctAnswer": "tangible",
+      "hint": "Нужно слово со значением «ощутимый, реальный».",
+      "explanation": "Верно: «tangible» — ощутимый, реальный.",
+      "sentence": "After two years of pilot testing, the program yielded ___ reductions in waste."
+    },
+    {
+      "id": "en-q022",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "trivial",
+        "imperative",
+        "spontaneous",
+        "accidental"
+      ],
+      "correctAnswer": "imperative",
+      "hint": "Нужно слово со значением «крайне необходимо, обязательно».",
+      "explanation": "Верно: «imperative» — крайне необходимо, обязательно.",
+      "sentence": "It is ___ that coastal cities reinforce flood defenses before the next storm season."
+    },
+    {
+      "id": "en-q023",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "prevalent",
+        "isolated",
+        "obscure",
+        "extinct"
+      ],
+      "correctAnswer": "prevalent",
+      "hint": "Нужно слово со значением «распространенный».",
+      "explanation": "Верно: «prevalent» — распространенный.",
+      "sentence": "Burnout is particularly ___ among junior doctors working rotating night shifts."
+    },
+    {
+      "id": "en-q024",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "suppress",
+        "disseminate",
+        "confiscate",
+        "monopolize"
+      ],
+      "correctAnswer": "disseminate",
+      "hint": "Нужно слово со значением «распространять информацию».",
+      "explanation": "Верно: «disseminate» — распространять информацию.",
+      "sentence": "Public broadcasters help ___ reliable health guidance during emergencies."
+    },
+    {
+      "id": "en-q025",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "absurd",
+        "plausible",
+        "static",
+        "implausible"
+      ],
+      "correctAnswer": "plausible",
+      "hint": "Нужно слово со значением «правдоподобный».",
+      "explanation": "Верно: «plausible» — правдоподобный.",
+      "sentence": "The economist proposed a ___ explanation for the sudden drop in retail turnover."
+    },
+    {
+      "id": "en-q026",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "uniform",
+        "rigid",
+        "volatile",
+        "predictable"
+      ],
+      "correctAnswer": "volatile",
+      "hint": "Нужно слово со значением «нестабильный, волатильный».",
+      "explanation": "Верно: «volatile» — нестабильный, волатильный.",
+      "sentence": "Cryptocurrency valuations remain notoriously ___ compared with government bonds."
+    },
+    {
+      "id": "en-q027",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "withhold",
+        "squander",
+        "allocate",
+        "revoke"
+      ],
+      "correctAnswer": "allocate",
+      "hint": "Нужно слово со значением «распределять, выделять ресурсы».",
+      "explanation": "Верно: «allocate» — распределять, выделять ресурсы.",
+      "sentence": "The ministry will ___ an extra billion euros to railway modernization."
+    },
+    {
+      "id": "en-q028",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "accelerate",
+        "hamper",
+        "streamline",
+        "facilitate"
+      ],
+      "correctAnswer": "hamper",
+      "hint": "Нужно слово со значением «препятствовать, тормозить».",
+      "explanation": "Верно: «hamper» — препятствовать, тормозить.",
+      "sentence": "Bureaucratic delays continue to ___ the rollout of rural broadband networks."
+    },
+    {
+      "id": "en-q029",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "stifle",
+        "bolster",
+        "erode",
+        "cripple"
+      ],
+      "correctAnswer": "bolster",
+      "hint": "Нужно слово со значением «укреплять, поддерживать».",
+      "explanation": "Верно: «bolster» — укреплять, поддерживать.",
+      "sentence": "Strong export demand helped ___ the manufacturing sector throughout the downturn."
+    },
+    {
+      "id": "en-q030",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "inflate",
+        "replicate",
+        "offset",
+        "accumulate"
+      ],
+      "correctAnswer": "offset",
+      "hint": "Нужно слово со значением «компенсировать, уравновешивать».",
+      "explanation": "Верно: «offset» — компенсировать, уравновешивать.",
+      "sentence": "Companies purchase carbon credits to ___ emissions they cannot yet eliminate."
+    },
+    {
+      "id": "en-q031",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "neutralize",
+        "avert",
+        "precipitate",
+        "postpone"
+      ],
+      "correctAnswer": "precipitate",
+      "hint": "Нужно слово со значением «спровоцировать, ускорить падение».",
+      "explanation": "Верно: «precipitate» — спровоцировать, ускорить падение.",
+      "sentence": "The sudden resignation of the CFO could ___ a sharp sell-off in shares."
+    },
+    {
+      "id": "en-q032",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "impede",
+        "catalyze",
+        "curtail",
+        "suspend"
+      ],
+      "correctAnswer": "catalyze",
+      "hint": "Нужно слово со значением «служить катализатором».",
+      "explanation": "Верно: «catalyze» — служить катализатором.",
+      "sentence": "Public investment in university labs often helps ___ private-sector innovation."
+    },
+    {
+      "id": "en-q033",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "deteriorate",
+        "recover",
+        "stabilize",
+        "flourish"
+      ],
+      "correctAnswer": "deteriorate",
+      "hint": "Нужно слово со значением «ухудшаться, разрушаться».",
+      "explanation": "Верно: «deteriorate» — ухудшаться, разрушаться.",
+      "sentence": "Without regular maintenance, aging water pipes rapidly ___ underground."
+    },
+    {
+      "id": "en-q034",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "fluctuate",
+        "stagnate",
+        "persist",
+        "plateau"
+      ],
+      "correctAnswer": "fluctuate",
+      "hint": "Нужно слово со значением «колебаться, меняться».",
+      "explanation": "Верно: «fluctuate» — колебаться, меняться.",
+      "sentence": "Seasonal tourism causes coastal employment rates to ___ dramatically."
+    },
+    {
+      "id": "en-q035",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "provoke",
+        "polarize",
+        "reconcile",
+        "abandon"
+      ],
+      "correctAnswer": "reconcile",
+      "hint": "Нужно слово со значением «примирять, согласовывать».",
+      "explanation": "Верно: «reconcile» — примирять, согласовывать.",
+      "sentence": "Mediators struggled to ___ the competing demands of unions and management."
+    },
+    {
+      "id": "en-q036",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "substantiate",
+        "speculate",
+        "fabricate",
+        "bypass"
+      ],
+      "correctAnswer": "substantiate",
+      "hint": "Нужно слово со значением «обосновывать, доказывать».",
+      "explanation": "Верно: «substantiate» — обосновывать, доказывать.",
+      "sentence": "Historians require primary archival evidence to ___ such sweeping claims."
+    },
+    {
+      "id": "en-q037",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "ameliorate",
+        "compound",
+        "entrench",
+        "worsen"
+      ],
+      "correctAnswer": "ameliorate",
+      "hint": "Нужно слово со значением «улучшать, смягчать ситуацию».",
+      "explanation": "Верно: «ameliorate» — улучшать, смягчать ситуацию.",
+      "sentence": "Better public transit would ___ chronic congestion in historic city centers."
+    },
+    {
+      "id": "en-q038",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "inadvertently",
+        "legitimately",
+        "deliberately",
+        "chronically"
+      ],
+      "correctAnswer": "inadvertently",
+      "hint": "Нужно слово со значением «непреднамеренно».",
+      "explanation": "Верно: «inadvertently» — непреднамеренно.",
+      "sentence": "Software developers can ___ introduce security flaws when rushing deployments."
+    },
+    {
+      "id": "en-q039",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "redundant",
+        "dubious",
+        "flimsy",
+        "compelling"
+      ],
+      "correctAnswer": "compelling",
+      "hint": "Нужно слово со значением «убедительный».",
+      "explanation": "Верно: «compelling» — убедительный.",
+      "sentence": "The panel presented a ___ argument for extending paid parental leave."
+    },
+    {
+      "id": "en-q040",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "coherent",
+        "arbitrary",
+        "equitable",
+        "systematic"
+      ],
+      "correctAnswer": "arbitrary",
+      "hint": "Нужно слово со значением «произвольный, необоснованный».",
+      "explanation": "Верно: «arbitrary» — произвольный, необоснованный.",
+      "sentence": "Critics dismissed the selection criteria as opaque and completely ___."
+    },
+    {
+      "id": "en-q041",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "obsolete",
+        "lucrative",
+        "pivotal",
+        "versatile"
+      ],
+      "correctAnswer": "obsolete",
+      "hint": "Нужно слово со значением «устаревший».",
+      "explanation": "Верно: «obsolete» — устаревший.",
+      "sentence": "Rapid automation has rendered several manual clerical tasks largely ___."
+    },
+    {
+      "id": "en-q042",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "empowering",
+        "marginalizing",
+        "integrating",
+        "subsidizing"
+      ],
+      "correctAnswer": "marginalizing",
+      "hint": "Нужно слово со значением «оттеснять на периферию».",
+      "explanation": "Верно: «marginalizing» — оттеснять на периферию.",
+      "sentence": "High tuition fees risk further ___ students from disadvantaged backgrounds."
+    },
+    {
+      "id": "en-q043",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "predominant",
+        "negligible",
+        "transient",
+        "residual"
+      ],
+      "correctAnswer": "predominant",
+      "hint": "Нужно слово со значением «преобладающий».",
+      "explanation": "Верно: «predominant» — преобладающий.",
+      "sentence": "Hydroelectric power remains the ___ source of electricity in Norway."
+    },
+    {
+      "id": "en-q044",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "stagnate",
+        "surge",
+        "escalate",
+        "diversify"
+      ],
+      "correctAnswer": "stagnate",
+      "hint": "Нужно слово со значением «застаиваться, стоять на месте».",
+      "explanation": "Верно: «stagnate» — застаиваться, стоять на месте.",
+      "sentence": "Wage growth began to ___ even as corporate profit margins hit record highs."
+    },
+    {
+      "id": "en-q045",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее точное академическое слово по контексту:",
+      "options": [
+        "boycott",
+        "refute",
+        "emulate",
+        "dismantle"
+      ],
+      "correctAnswer": "emulate",
+      "hint": "Нужно слово со значением «подражать, перенимать модель».",
+      "explanation": "Верно: «emulate» — подражать, перенимать модель.",
+      "sentence": "Several startups tried to ___ the subscription model pioneered by major publishers."
+    },
+    {
+      "id": "en-q046",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "The board decided to ___ an end to the unproductive merger talks.",
+      "correctAnswer": "put",
+      "hint": "Устойчивое выражение со значением «положить конец».",
+      "explanation": "Правильная коллокация: «put an end to» («положить конец»)."
+    },
+    {
+      "id": "en-q047",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Remote diagnostics can ___ a pivotal role in reducing hospital waiting times.",
+      "correctAnswer": "play",
+      "hint": "Устойчивое выражение со значением «играть ключевую роль».",
+      "explanation": "Правильная коллокация: «play a pivotal role» («играть ключевую роль»)."
+    },
+    {
+      "id": "en-q048",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Researchers must ___ into account seasonal variations when modeling demand.",
+      "correctAnswer": "take",
+      "hint": "Устойчивое выражение со значением «принимать во внимание».",
+      "explanation": "Правильная коллокация: «take into account» («принимать во внимание»)."
+    },
+    {
+      "id": "en-q049",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Overcrowding puts immense ___ on municipal waste management systems.",
+      "correctAnswer": "strain",
+      "hint": "Устойчивое выражение со значением «создавать нагрузку на».",
+      "explanation": "Правильная коллокация: «put strain on» («создавать нагрузку на»)."
+    },
+    {
+      "id": "en-q050",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "The new directive will ___ effect at the beginning of the fiscal year.",
+      "correctAnswer": "take",
+      "hint": "Устойчивое выражение со значением «вступить в силу».",
+      "explanation": "Правильная коллокация: «take effect» («вступить в силу»)."
+    },
+    {
+      "id": "en-q051",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Journalists were asked to ___ light on how public funds were distributed.",
+      "correctAnswer": "shed",
+      "hint": "Устойчивое выражение со значением «пролить свет на».",
+      "explanation": "Правильная коллокация: «shed light on» («пролить свет на»)."
+    },
+    {
+      "id": "en-q052",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "The committee failed to ___ a consensus before the midnight deadline.",
+      "correctAnswer": "reach",
+      "hint": "Устойчивое выражение со значением «достичь консенсуса».",
+      "explanation": "Правильная коллокация: «reach a consensus» («достичь консенсуса»)."
+    },
+    {
+      "id": "en-q053",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Rapid inflation tends to ___ away at household purchasing power.",
+      "correctAnswer": "eat",
+      "hint": "Устойчивое выражение со значением «постепенно разъедать / сокращать».",
+      "explanation": "Правильная коллокация: «eat away at» («постепенно разъедать / сокращать»)."
+    },
+    {
+      "id": "en-q054",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "The policy aims to ___ the gap between vocational training and employer needs.",
+      "correctAnswer": "bridge",
+      "hint": "Устойчивое выражение со значением «сократить разрыв».",
+      "explanation": "Правильная коллокация: «bridge the gap» («сократить разрыв»)."
+    },
+    {
+      "id": "en-q055",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Economists warn that tariffs could ___ rise to retaliatory trade barriers.",
+      "correctAnswer": "give",
+      "hint": "Устойчивое выражение со значением «породить, вызвать».",
+      "explanation": "Правильная коллокация: «give rise to» («породить, вызвать»)."
+    },
+    {
+      "id": "en-q056",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Candidates should ___ emphasis on measurable outcomes in their cover letters.",
+      "correctAnswer": "place",
+      "hint": "Устойчивое выражение со значением «делать акцент на».",
+      "explanation": "Правильная коллокация: «place emphasis on» («делать акцент на»)."
+    },
+    {
+      "id": "en-q057",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Regulators were criticized for turning a ___ eye to repeated safety violations.",
+      "correctAnswer": "blind",
+      "hint": "Устойчивое выражение со значением «закрывать глаза на».",
+      "explanation": "Правильная коллокация: «turn a blind eye» («закрывать глаза на»)."
+    },
+    {
+      "id": "en-q058",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Her report managed to ___ the foundations of the company's pricing strategy.",
+      "correctAnswer": "shake",
+      "hint": "Устойчивое выражение со значением «пошатнуть основы».",
+      "explanation": "Правильная коллокация: «shake the foundations» («пошатнуть основы»)."
+    },
+    {
+      "id": "en-q059",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Both nations agreed to ___ diplomatic ties after a decade of tension.",
+      "correctAnswer": "restore",
+      "hint": "Устойчивое выражение со значением «восстановить отношения».",
+      "explanation": "Правильная коллокация: «restore diplomatic ties» («восстановить отношения»)."
+    },
+    {
+      "id": "en-q060",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "fill-blank",
+      "prompt": "Впишите слово, завершающее устойчивое академическое словосочетание:",
+      "sentence": "Investing early in language skills can ___ dividends throughout one's career.",
+      "correctAnswer": "pay",
+      "hint": "Устойчивое выражение со значением «приносить плоды / дивиденды».",
+      "explanation": "Правильная коллокация: «pay dividends» («приносить плоды / дивиденды»)."
+    },
+    {
+      "id": "en-q061",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "cast",
+        "drop",
+        "push",
+        "throw"
+      ],
+      "correctAnswer": "cast",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: cast doubts on — посеять сомнения.",
+      "sentence": "The findings ___ serious doubts on the validity of the earlier survey."
+    },
+    {
+      "id": "en-q062",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "thin",
+        "mild",
+        "delicate",
+        "soft"
+      ],
+      "correctAnswer": "delicate",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: a delicate balance — хрупкий баланс.",
+      "sentence": "Managers must strike a ___ balance between autonomy and accountability."
+    },
+    {
+      "id": "en-q063",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "heated",
+        "warm",
+        "burned",
+        "boiling"
+      ],
+      "correctAnswer": "heated",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: a heated debate — жаркая дискуссия.",
+      "sentence": "The sudden ban sparked a ___ debate across academic departments."
+    },
+    {
+      "id": "en-q064",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "mild",
+        "blank",
+        "clean",
+        "stark"
+      ],
+      "correctAnswer": "stark",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: a stark warning — резкое предупреждение.",
+      "sentence": "The agency issued a ___ warning against traveling during the typhoon."
+    },
+    {
+      "id": "en-q065",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "wide",
+        "tall",
+        "heavy",
+        "grave"
+      ],
+      "correctAnswer": "grave",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: a grave threat — серьезная угроза.",
+      "sentence": "Long-term exposure poses a ___ threat to coastal biodiversity."
+    },
+    {
+      "id": "en-q066",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "spacious",
+        "tall",
+        "thick",
+        "substantial"
+      ],
+      "correctAnswer": "substantial",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: substantial savings — значительная экономия.",
+      "sentence": "The merger is expected to yield ___ savings over three years."
+    },
+    {
+      "id": "en-q067",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "border",
+        "distinction",
+        "gap",
+        "crack"
+      ],
+      "correctAnswer": "distinction",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: draw a sharp distinction — провести четкое различие.",
+      "sentence": "The author draws a sharp ___ between correlation and causation."
+    },
+    {
+      "id": "en-q068",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "shallow",
+        "marginal",
+        "slim",
+        "narrow"
+      ],
+      "correctAnswer": "marginal",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: marginal success — незначительный успех.",
+      "sentence": "The policy achieved only ___ success in curbing youth unemployment."
+    },
+    {
+      "id": "en-q069",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "hard",
+        "stiff",
+        "firm",
+        "dense"
+      ],
+      "correctAnswer": "firm",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: hold a firm view — придерживаться твердого мнения.",
+      "sentence": "She holds a ___ view that regulation stifles early-stage innovation."
+    },
+    {
+      "id": "en-q070",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Vocabulary · Collocations",
+      "type": "multiple-choice",
+      "prompt": "Выберите слово, образующее естественную коллокацию:",
+      "options": [
+        "squeezing",
+        "pushing",
+        "pressing",
+        "crowding"
+      ],
+      "correctAnswer": "pressing",
+      "hint": "Подберите академическую связку уровня IELTS 7.5+.",
+      "explanation": "Верно: a pressing need — острая необходимость.",
+      "sentence": "The report highlights the ___ need for affordable childcare options."
+    },
+    {
+      "id": "en-q071",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "New contractors must comply ___ all data-protection regulations.",
+      "correctAnswer": "with",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: comply with — соблюдать."
+    },
+    {
+      "id": "en-q072",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Historians attribute the rapid expansion ___ favorable trade routes.",
+      "correctAnswer": "to",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: attribute A to B — приписывать A причине B."
+    },
+    {
+      "id": "en-q073",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Older infrastructure is particularly susceptible ___ extreme weather.",
+      "correctAnswer": "to",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: susceptible to — подверженный."
+    },
+    {
+      "id": "en-q074",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "A quiet library is far more conducive ___ deep reading than a cafe.",
+      "correctAnswer": "to",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: conducive to — способствующий."
+    },
+    {
+      "id": "en-q075",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Witnesses were asked to refrain ___ commenting on the ongoing trial.",
+      "correctAnswer": "from",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: refrain from — воздерживаться от."
+    },
+    {
+      "id": "en-q076",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Most contemporary plastics derive ___ refined petroleum products.",
+      "correctAnswer": "from",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: derive from — происходить из."
+    },
+    {
+      "id": "en-q077",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Months of negotiation finally culminated ___ a binding trade treaty.",
+      "correctAnswer": "in",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: culminate in — завершиться (чем)."
+    },
+    {
+      "id": "en-q078",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The institute plans to embark ___ a five-year longitudinal study.",
+      "correctAnswer": "on",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: embark on — приступить к."
+    },
+    {
+      "id": "en-q079",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Critics argue that the subsidy relies too heavily ___ short-term metrics.",
+      "correctAnswer": "on",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: rely on — полагаться на."
+    },
+    {
+      "id": "en-q080",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Access to clean water should never be contingent ___ household income.",
+      "correctAnswer": "on",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: contingent on — зависящий от."
+    },
+    {
+      "id": "en-q081",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Economists differ sharply ___ the root causes of housing inflation.",
+      "correctAnswer": "on",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: differ on — расходиться во мнении о."
+    },
+    {
+      "id": "en-q082",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The legislation aims to shield whistleblowers ___ unfair dismissal.",
+      "correctAnswer": "from",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: shield from — защищать от."
+    },
+    {
+      "id": "en-q083",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Their marketing strategy hinges ___ customer referrals and trust.",
+      "correctAnswer": "on",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: hinge on — зависеть целиком от."
+    },
+    {
+      "id": "en-q084",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The final clause is compatible ___ international maritime law.",
+      "correctAnswer": "with",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: compatible with — совместимый с."
+    },
+    {
+      "id": "en-q085",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Investors remain wary ___ overly optimistic revenue forecasts.",
+      "correctAnswer": "of",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: wary of — настороженный по отношению к."
+    },
+    {
+      "id": "en-q086",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The agency is accountable ___ parliament for every budget overrun.",
+      "correctAnswer": "to",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: accountable to — подотчетный (кому)."
+    },
+    {
+      "id": "en-q087",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Her speech resonated ___ younger voters disillusioned by politics.",
+      "correctAnswer": "with",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: resonate with — находить отклик у."
+    },
+    {
+      "id": "en-q088",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Some rural clinics are deprived ___ reliable diagnostic equipment.",
+      "correctAnswer": "of",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: deprived of — лишенный."
+    },
+    {
+      "id": "en-q089",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The team is adept ___ translating dense data into clear visuals.",
+      "correctAnswer": "at",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: adept at — искусный в."
+    },
+    {
+      "id": "en-q090",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The proposal is fraught ___ legal and logistical complications.",
+      "correctAnswer": "with",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: fraught with — чреватый, полный."
+    },
+    {
+      "id": "en-q091",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Several cities are committed ___ achieving net-zero transit by 2040.",
+      "correctAnswer": "to",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: committed to + V-ing — приверженный."
+    },
+    {
+      "id": "en-q092",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The report warns against becoming complacent ___ cybersecurity risks.",
+      "correctAnswer": "about",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: complacent about — самоуспокоенный насчет."
+    },
+    {
+      "id": "en-q093",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Their conclusions are inconsistent ___ the official census figures.",
+      "correctAnswer": "with",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: inconsistent with — противоречащий."
+    },
+    {
+      "id": "en-q094",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Residents objected ___ the construction of a freight depot nearby.",
+      "correctAnswer": "to",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: object to + N/V-ing — возражать против."
+    },
+    {
+      "id": "en-q095",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Few scholars are exempt ___ occasional confirmation bias.",
+      "correctAnswer": "from",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: exempt from — освобожденный от."
+    },
+    {
+      "id": "en-q096",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The CEO apologized for presiding ___ a turbulent restructuring.",
+      "correctAnswer": "over",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: preside over — руководить / возглавлять."
+    },
+    {
+      "id": "en-q097",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "High interest rates tend to deter buyers ___ taking out mortgages.",
+      "correctAnswer": "from",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: deter from — удерживать / отпугивать от."
+    },
+    {
+      "id": "en-q098",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Strict oversight ensures the charity adheres ___ ethical standards.",
+      "correctAnswer": "to",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: adhere to — придерживаться."
+    },
+    {
+      "id": "en-q099",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "Many startups succumb ___ cash-flow pressure within two years.",
+      "correctAnswer": "to",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: succumb to — поддаться, пасть жертвой."
+    },
+    {
+      "id": "en-q100",
+      "language": "EN",
+      "trackIds": [
+        "cambridge",
+        "ielts",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Prepositions",
+      "type": "fill-blank",
+      "prompt": "Вставьте правильный зависимый предлог:",
+      "sentence": "The seminar equipped students ___ practical research methods.",
+      "correctAnswer": "with",
+      "hint": "Вспомните фиксированное управление слова.",
+      "explanation": "Верно: equip with — оснащать / вооружать."
+    },
+    {
+      "id": "en-q101",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
       "category": "Conditionals",
       "type": "multiple-choice",
-      "prompt": "Заполните пропуск в условном предложении 2-го типа:",
-      "sentence": "If the company ___ more remote roles, it would attract stronger talent.",
-      "options": ["offers", "offered", "would offer", "has offered"],
-      "correctAnswer": "offered",
-      "hint": "В if-части Type 2 не ставится would.",
-      "explanation": "Type 2: If + Past Simple (offered), Subject + would + V1."
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "would evacuate",
+        "would have evacuated",
+        "had evacuated",
+        "evacuated"
+      ],
+      "correctAnswer": "would have evacuated",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Инвертированный Type 3: Had + S + V3 → would have + V3.",
+      "sentence": "Had the warning arrived earlier, residents ___ the coastal zone in time."
     },
     {
-      "id": "en-q3",
+      "id": "en-q102",
       "language": "EN",
-      "trackIds": ["ielts", "general"],
-      "level": "B1",
-      "category": "Passive Voice",
-      "type": "fill-blank",
-      "prompt": "Впишите правильную форму глагола в скобках (Passive Past Simple):",
-      "sentence": "The final report was ___ (write) by the research team in 2024.",
-      "correctAnswer": "written",
-      "hint": "Нужна 3-я форма (V3) неправильного глагола write.",
-      "explanation": "В пассиве всегда используется V3: write → wrote → written."
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Conditionals",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "would be appointed",
+        "was appointed",
+        "had been appointed",
+        "will be appointed"
+      ],
+      "correctAnswer": "would be appointed",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Инвертированный Type 2: Were + S + to V → would + V.",
+      "sentence": "Were the minister to resign today, an interim cabinet ___ immediately."
     },
     {
-      "id": "en-q4",
+      "id": "en-q103",
       "language": "EN",
-      "trackIds": ["cambridge", "general"],
-      "level": "B2",
-      "category": "Prepositions",
-      "type": "fill-blank",
-      "prompt": "Вставьте подходящий предлог (since / for / during):",
-      "sentence": "She has been leading the engineering team ___ 2021.",
-      "correctAnswer": "since",
-      "hint": "Указана конкретная точка начала в прошлом.",
-      "explanation": "since употребляется с точкой старта (2021), а for — с длительностью."
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Conditionals",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "wouldn't have worked",
+        "wouldn't be working",
+        "won't work",
+        "hadn't worked"
+      ],
+      "correctAnswer": "wouldn't be working",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Смешанное условие (прошлое → настоящее): wouldn't be working.",
+      "sentence": "If she hadn't studied economics, she ___ as a senior analyst now."
     },
     {
-      "id": "en-q5",
+      "id": "en-q104",
       "language": "EN",
-      "trackIds": ["ielts", "cambridge"],
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
       "level": "C1",
       "category": "Syntax · Inversion",
-      "type": "word-order",
-      "prompt": "Соберите предложение с отрицательной инверсией:",
-      "tokens": ["early.", "did", "he", "Not only", "finish", "the exam"],
-      "correctAnswer": "Not only did he finish the exam early.",
-      "hint": "Начните с «Not only», затем вспомогательный глагол.",
-      "explanation": "После отрицательного наречия в начале фразы порядок слов вопросительный (did + Subject + V1)."
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "we witnessed",
+        "had witnessed we",
+        "have we witnessed",
+        "we have witnessed"
+      ],
+      "correctAnswer": "have we witnessed",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Отрицательное наречие Rarely в начале требует инверсии have we witnessed.",
+      "sentence": "Rarely ___ such remarkable consensus across competing parties."
     },
     {
-      "id": "en-q6",
+      "id": "en-q105",
       "language": "EN",
-      "trackIds": ["general", "ielts"],
-      "level": "B1",
-      "category": "Tenses",
-      "type": "error-correction",
-      "prompt": "Исправьте неверную глагольную конструкцию (впишите только правильное сказуемое):",
-      "sentence": "I have seen him at the conference yesterday.",
-      "correctAnswer": "saw",
-      "acceptedAnswers": ["i saw him at the conference yesterday", "saw him"],
-      "hint": "Маркер yesterday отрезает действие от настоящего.",
-      "explanation": "С точным указанием времени в прошлом нужен Past Simple (saw), а не Present Perfect."
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Inversion",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "did the director realize",
+        "the director realized",
+        "the director had realized",
+        "realized the director"
+      ],
+      "correctAnswer": "did the director realize",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Little в начале предложения запускает инверсию: did + S + V1.",
+      "sentence": "Little ___ that the draft memo would leak within an hour."
     },
     {
-      "id": "en-q7",
+      "id": "en-q106",
       "language": "EN",
-      "trackIds": ["cambridge", "ielts"],
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Inversion",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "did the board grasp",
+        "the board grasped",
+        "the board did grasp",
+        "grasped the board"
+      ],
+      "correctAnswer": "did the board grasp",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "После Only after ... нужна инверсия в главном предложении.",
+      "sentence": "Only after the audit finished ___ the scale of the deficit."
+    },
+    {
+      "id": "en-q107",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Inversion",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "when",
+        "then",
+        "than",
+        "that"
+      ],
+      "correctAnswer": "than",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Устойчивая пара: No sooner ... than ...",
+      "sentence": "No sooner had the server restarted ___ traffic spiked again."
+    },
+    {
+      "id": "en-q108",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Inversion",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "when",
+        "while",
+        "than",
+        "as"
+      ],
+      "correctAnswer": "when",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Устойчивая пара: Scarcely / Hardly ... when ...",
+      "sentence": "Scarcely had he begun his presentation ___ the projector failed."
+    },
+    {
+      "id": "en-q109",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Subjunctive",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "is",
+        "was",
+        "would be",
+        "be"
+      ],
+      "correctAnswer": "be",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Mandative subjunctive после recommend that: базовая форма be.",
+      "sentence": "The tribunal recommended that the contract ___ suspended pending review."
+    },
+    {
+      "id": "en-q110",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Subjunctive",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "submits",
+        "submitted",
+        "will submit",
+        "submit"
+      ],
+      "correctAnswer": "submit",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "После It is vital that употребляется инфинитив без to (submit).",
+      "sentence": "It is vital that every applicant ___ proof of residency."
+    },
+    {
+      "id": "en-q111",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Connectors",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "Because of",
+        "Although",
+        "Despite",
+        "In spite of"
+      ],
+      "correctAnswer": "Although",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Although работает перед сокращенным причастным оборотом (Although revised).",
+      "sentence": "___ thoroughly revised, the manuscript still contained two citation errors."
+    },
+    {
+      "id": "en-q112",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Connectors",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "Whereas",
+        "Despite",
+        "Although",
+        "Even though"
+      ],
+      "correctAnswer": "Despite",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Перед именной группой (the steep upfront cost) нужен предлог Despite.",
+      "sentence": "___ the steep upfront cost, geothermal heating reduces bills long term."
+    },
+    {
+      "id": "en-q113",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Purpose",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "so as not to",
+        "so that not",
+        "in order that not",
+        "for not to"
+      ],
+      "correctAnswer": "so as not to",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Отрицательная цель с инфинитивом: so as not to + V1.",
+      "sentence": "She took detailed notes ___ miss any technical specification."
+    },
+    {
+      "id": "en-q114",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Cleft",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "correctAnswer": "who",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Cleft sentence для одушевленного подлежащего: It was X who...",
+      "sentence": "It was the chief engineer ___ spotted the anomaly during testing."
+    },
+    {
+      "id": "en-q115",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Cleft",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have"
+      ],
+      "correctAnswer": "is",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Wh-cleft (What + clause) согласуется с глаголом в ед. числе (is).",
+      "sentence": "What the proposal lacks ___ a realistic implementation timeline."
+    },
+    {
+      "id": "en-q116",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Participles",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "Founded",
+        "To found",
+        "Having founded",
+        "Founding"
+      ],
+      "correctAnswer": "Founded",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Страдательное причастие Founded (= which was founded).",
+      "sentence": "___ in 1998, the archive now holds over two million scanned letters."
+    },
+    {
+      "id": "en-q117",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Participles",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "Having",
+        "Had",
+        "Being",
+        "To have"
+      ],
+      "correctAnswer": "Having",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Перфектное причастие Having finished подчеркивает предшествование.",
+      "sentence": "___ finished the pilot, the team published its preliminary findings."
+    },
+    {
+      "id": "en-q118",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Passive Reporting",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "having eased",
+        "to ease",
+        "eased",
+        "to have eased"
+      ],
+      "correctAnswer": "to have eased",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Пассивный оборот о прошлом: is believed to have + V3.",
+      "sentence": "The policy is widely believed ___ inflation over the past year."
+    },
+    {
+      "id": "en-q119",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Passive Reporting",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "have lived",
+        "living",
+        "to live",
+        "to have been living"
+      ],
+      "correctAnswer": "to have been living",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Процесс в прошлом после is thought: to have been V-ing.",
+      "sentence": "He is thought ___ in Zurich when the patent was filed."
+    },
+    {
+      "id": "en-q120",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
       "level": "B2",
       "category": "Modals",
       "type": "multiple-choice",
-      "prompt": "Выберите правильный модальный глагол предположения:",
-      "sentence": "The lights are off and the door is locked. They ___ be at home.",
-      "options": ["mustn't", "can't", "shouldn't", "needn't"],
-      "correctAnswer": "can't",
-      "hint": "mustn't означает запрет, а не уверенность в обратном.",
-      "explanation": "Для почти 100% отрицательного предположения используется can't."
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "mustn't have",
+        "can't have",
+        "needn't have",
+        "shouldn't have"
+      ],
+      "correctAnswer": "can't have",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Отрицательное предположение о прошлом: can't have + V3.",
+      "sentence": "You ___ left the confidential folder on the train — it's right here in my bag."
     },
     {
-      "id": "en-q8",
+      "id": "en-q121",
       "language": "EN",
-      "trackIds": ["cambridge", "general"],
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
       "level": "B2",
-      "category": "Tenses",
-      "type": "error-correction",
-      "prompt": "Исправьте ошибку со stative verb (впишите верную форму вместо выделенной части «have been knowing»):",
-      "sentence": "I have been knowing Anna for more than ten years.",
-      "correctAnswer": "have known",
-      "acceptedAnswers": ["i have known anna for more than ten years", "known"],
-      "hint": "know — глагол состояния.",
-      "explanation": "Глаголы состояния (know, believe, own) не употребляются в Continuous."
+      "category": "Modals",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "mustn't have",
+        "couldn't have",
+        "ought to have",
+        "would have"
+      ],
+      "correctAnswer": "couldn't have",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Невозможность события в прошлом: couldn't have + V3.",
+      "sentence": "She ___ forgotten the deadline; her report arrived ten minutes ago."
     },
     {
-      "id": "en-q9",
+      "id": "en-q122",
       "language": "EN",
-      "trackIds": ["ielts", "cambridge"],
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Modals",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "mustn't have",
+        "had better not",
+        "needn't have",
+        "couldn't have"
+      ],
+      "correctAnswer": "needn't have",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "needn't have + V3 — действие совершили, но оно оказалось ненужным.",
+      "sentence": "We ___ booked a taxi; the metro was running every three minutes."
+    },
+    {
+      "id": "en-q123",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Wish",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "would build",
+        "has built",
+        "had built",
+        "built"
+      ],
+      "correctAnswer": "had built",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Сожаление о прошлом после I wish: Past Perfect (had built).",
+      "sentence": "I wish the city council ___ more cycle lanes last year."
+    },
+    {
+      "id": "en-q124",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Unreal Past",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "has updated",
+        "updated",
+        "updates",
+        "will update"
+      ],
+      "correctAnswer": "updated",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "После It's high time всегда используется Past Simple (updated).",
+      "sentence": "It's high time the company ___ its outdated onboarding process."
+    },
+    {
+      "id": "en-q125",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Unreal Past",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "won't share",
+        "haven't shared",
+        "don't share",
+        "didn't share"
+      ],
+      "correctAnswer": "didn't share",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "I'd rather + другое лицо требует Past Simple (didn't share).",
+      "sentence": "I'd rather you ___ the budget figures before Friday's meeting."
+    },
+    {
+      "id": "en-q126",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Comparatives",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "the more",
+        "more",
+        "most",
+        "the most"
+      ],
+      "correctAnswer": "the more",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Двойной сравнительный оборот: The + comp., the + comp.",
+      "sentence": "The harder the negotiations became, ___ flexible both sides grew."
+    },
+    {
+      "id": "en-q127",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Comparatives",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "almost not",
+        "much less",
+        "nowhere near",
+        "far not"
+      ],
+      "correctAnswer": "nowhere near",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Усиление сравнения перед as...as: nowhere near as noisy as.",
+      "sentence": "Electric ferries are ___ as noisy as diesel vessels."
+    },
+    {
+      "id": "en-q128",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gerund/Infinitive",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "to have leak",
+        "to leak",
+        "leak",
+        "leaking"
+      ],
+      "correctAnswer": "leaking",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "После deny всегда используется герундий (V-ing).",
+      "sentence": "He denied ___ any confidential client records to third parties."
+    },
+    {
+      "id": "en-q129",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gerund/Infinitive",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "to recruit",
+        "recruiting",
+        "recruit",
+        "in recruiting"
+      ],
+      "correctAnswer": "to recruit",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "После reluctant ставится to-infinitive.",
+      "sentence": "The firm was reluctant ___ additional staff until demand stabilized."
+    },
+    {
+      "id": "en-q130",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gerund/Infinitive",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "turn",
+        "to turn",
+        "turned",
+        "turning"
+      ],
+      "correctAnswer": "turning",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "В opposed to «to» — предлог, поэтому далее нужен герундий (turning).",
+      "sentence": "Residents are strongly opposed to ___ the park into a parking lot."
+    },
+    {
+      "id": "en-q131",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gerund/Infinitive",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "present",
+        "presenting",
+        "have present",
+        "be presented"
+      ],
+      "correctAnswer": "presenting",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "look forward to + V-ing.",
+      "sentence": "She looked forward to ___ her thesis findings in Vienna."
+    },
+    {
+      "id": "en-q132",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Relative Clauses",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "whose",
+        "who",
+        "whom",
+        "which"
+      ],
+      "correctAnswer": "whom",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "После предлога of для людей обязательно используется whom.",
+      "sentence": "The committee interviewed five candidates, none of ___ had prior export experience."
+    },
+    {
+      "id": "en-q133",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Relative Clauses",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "whom",
+        "whose",
+        "which",
+        "where"
+      ],
+      "correctAnswer": "whose",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Притяжательная связь (patents belonging to the hub) требует whose.",
+      "sentence": "We visited a research hub ___ patents power three renewable grids."
+    },
+    {
+      "id": "en-q134",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Tenses",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "will conduct",
+        "have conducted",
+        "are conducting",
+        "will have been conducting"
+      ],
+      "correctAnswer": "will have been conducting",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Future Perfect Continuous: длительность к моменту в будущем.",
+      "sentence": "By December, the engineers ___ the bridge inspection for six months."
+    },
+    {
+      "id": "en-q135",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Comparatives",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "easiest",
+        "more easy",
+        "easy",
+        "easier"
+      ],
+      "correctAnswer": "easier",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "The fewer..., the easier... (короткое прилагательное + -er).",
+      "sentence": "The fewer assumptions a model relies on, the ___ it is to audit."
+    },
+    {
+      "id": "en-q136",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
       "level": "C1",
       "category": "Conditionals",
-      "type": "fill-blank",
-      "prompt": "Заполните пропуск в инвертированном 3-м типе условия:",
-      "sentence": "___ I known about the delay, I would have taken an earlier flight.",
-      "correctAnswer": "Had",
-      "hint": "Заменяет конструкцию «If I had known».",
-      "explanation": "В официальном стиле (C1) If I had known сокращается до инверсии Had I known."
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "Might",
+        "Would",
+        "Should",
+        "Could"
+      ],
+      "correctAnswer": "Should",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Официальный Type 1 с инверсией: Should you need = If you should need.",
+      "sentence": "___ you need clarification, please contact the admissions office."
     },
     {
-      "id": "en-q10",
+      "id": "en-q137",
       "language": "EN",
-      "trackIds": ["general", "cambridge"],
-      "level": "B1",
-      "category": "Syntax",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Result",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "that",
+        "so",
+        "which",
+        "as"
+      ],
+      "correctAnswer": "that",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Устойчивая конструкция результата: such + noun + that.",
+      "sentence": "He spoke with such clarity ___ even non-specialists followed the lecture."
+    },
+    {
+      "id": "en-q138",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Inversion",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "it was",
+        "was",
+        "had",
+        "were"
+      ],
+      "correctAnswer": "was",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Not until в начале предложения вызывает инверсию (was the error uncovered).",
+      "sentence": "Not until the votes were recounted ___ the error uncovered."
+    },
+    {
+      "id": "en-q139",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Idiomatic",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "to consider",
+        "considered",
+        "consider",
+        "considering"
+      ],
+      "correctAnswer": "considered",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Устойчивая абсолютная конструкция: All things considered.",
+      "sentence": "All things ___, the rollout exceeded our initial adoption targets."
+    },
+    {
+      "id": "en-q140",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Conditionals",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически точный вариант (B2–C1):",
+      "options": [
+        "If",
+        "Had",
+        "Were",
+        "Should"
+      ],
+      "correctAnswer": "Had",
+      "hint": "Обратите внимание на структуру предложения и формальный регистр.",
+      "explanation": "Инверсия Type 3 без if: Had I known...",
+      "sentence": "___ I known the flight would divert, I'd have booked the train."
+    },
+    {
+      "id": "en-q141",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Тем не менее (формальный союз в начале предложения)",
+      "correctAnswer": "Nevertheless",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Наречие-связка контраста уровня C1.",
+      "options": [
+        "Regardless",
+        "Nevertheless",
+        "However else",
+        "Despite of"
+      ]
+    },
+    {
+      "id": "en-q142",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Ввиду / вследствие того, что (формально)",
+      "correctAnswer": "Given that",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Given that + clause означает «учитывая, что».",
+      "options": [
+        "Seeing for",
+        "As long that",
+        "Despite that",
+        "Given that"
+      ]
+    },
+    {
+      "id": "en-q143",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "С другой стороны (для сопоставления фактов)",
+      "correctAnswer": "On the other hand",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Только предлог on + the other hand.",
+      "options": [
+        "On another side",
+        "In other hand",
+        "From another hand",
+        "On the other hand"
+      ]
+    },
+    {
+      "id": "en-q144",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Не говоря уже о том, что...",
+      "correctAnswer": "Not to mention the fact that",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Устойчивая связка для добавления аргумента.",
+      "options": [
+        "Not to mention the fact that",
+        "Without saying the fact",
+        "Not talking about that",
+        "Except mentioning that"
+      ]
+    },
+    {
+      "id": "en-q145",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "В той мере, в какой...",
+      "correctAnswer": "To the extent that",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Точный академический эквивалент для IELTS.",
+      "options": [
+        "By the level that",
+        "To the extent that",
+        "In such degree as",
+        "At the scale of"
+      ]
+    },
+    {
+      "id": "en-q146",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "При условии, что...",
+      "correctAnswer": "Provided that",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Provided that = if and only if.",
+      "options": [
+        "Conditioned if",
+        "Supposed of",
+        "Providing of",
+        "Provided that"
+      ]
+    },
+    {
+      "id": "en-q147",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Вне зависимости от...",
+      "correctAnswer": "Regardless of",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Всегда regardless of (не irregardless).",
+      "options": [
+        "Without regard to of",
+        "Regardless of",
+        "Irregardless from",
+        "Regardless on"
+      ]
+    },
+    {
+      "id": "en-q148",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Дойти до сути проблемы",
+      "correctAnswer": "Get to the heart of the matter",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Идиоматичное выражение для эссе/устной части.",
+      "options": [
+        "Touch the core point of",
+        "Get to the heart of the matter",
+        "Find the bottom of task",
+        "Come to the center of issue"
+      ]
+    },
+    {
+      "id": "en-q149",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Значительно перевешивать недостатки",
+      "correctAnswer": "Far outweigh the drawbacks",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Ключевая IELTS-фраза: far outweigh the drawbacks.",
+      "options": [
+        "Strongly overpass the minuses",
+        "Much overweigh disadvantages",
+        "Far outweigh the drawbacks",
+        "Largely win the drawbacks"
+      ]
+    },
+    {
+      "id": "en-q150",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "В обозримом будущем",
+      "correctAnswer": "In the foreseeable future",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Устойчивая академическая коллокация.",
+      "options": [
+        "In the foreseeable future",
+        "For the nearest seeing",
+        "At the predicted time",
+        "In the visible tomorrow"
+      ]
+    },
+    {
+      "id": "en-q151",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Пролить свет на проблему",
+      "correctAnswer": "Shed light on the issue",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Shed light on — стандартная метафора в академических текстах.",
+      "options": [
+        "Throw lamp on problem",
+        "Shed light on the issue",
+        "Bring sun to the topic",
+        "Drop light over the issue"
+      ]
+    },
+    {
+      "id": "en-q152",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Выдержать испытание временем",
+      "correctAnswer": "Stand the test of time",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Идиома stand the test of time.",
+      "options": [
+        "Stay the check of time",
+        "Keep the exam of years",
+        "Stand the test of time",
+        "Pass the race of age"
+      ]
+    },
+    {
+      "id": "en-q153",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "С другой точки зрения / напротив",
+      "correctAnswer": "Conversely",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Conversely вводит прямо противоположное утверждение.",
+      "options": [
+        "Opposite side",
+        "Backwardly",
+        "In contrary of",
+        "Conversely"
+      ]
+    },
+    {
+      "id": "en-q154",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "В результате (формальная связка)",
+      "correctAnswer": "Consequently",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Consequently — маркер следствия уровня B2–C1.",
+      "options": [
+        "By the result",
+        "In result",
+        "As consequence of",
+        "Consequently"
+      ]
+    },
+    {
+      "id": "en-q155",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Более того (в академическом эссе)",
+      "correctAnswer": "Furthermore",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Furthermore вводит дополнительный весомый аргумент.",
+      "options": [
+        "Furthermore",
+        "More than that of",
+        "In addition of",
+        "Beside that"
+      ]
+    },
+    {
+      "id": "en-q156",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Хотя и / несмотря на тот факт, что",
+      "correctAnswer": "Albeit",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Albeit = although (перед прилагательным или фразой).",
+      "options": [
+        "Albeit",
+        "Althrough",
+        "Though of",
+        "Despiting"
+      ]
+    },
+    {
+      "id": "en-q157",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Создавать прецедент",
+      "correctAnswer": "Set a precedent",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Устойчивый глагол — set (a precedent).",
+      "options": [
+        "Build an example rule",
+        "Make a prior case",
+        "Set a precedent",
+        "Put a precedent"
+      ]
+    },
+    {
+      "id": "en-q158",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Недостаточно просто сказать, что...",
+      "correctAnswer": "Suffice it to say that",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Формальный оборот suffice it to say.",
+      "options": [
+        "Suffice it to say that",
+        "Enough to tell that",
+        "Simple saying that",
+        "It suffices telling that"
+      ]
+    },
+    {
+      "id": "en-q159",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Вызывать бурные споры",
+      "correctAnswer": "Spark intense debate",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Spark intense debate — естественная коллокация.",
+      "options": [
+        "Light hot arguments",
+        "Shoot big discussion",
+        "Burn loud debates",
+        "Spark intense debate"
+      ]
+    },
+    {
+      "id": "en-q160",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Сократить разрыв между...",
+      "correctAnswer": "Bridge the gap between",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Метафора bridge the gap.",
+      "options": [
+        "Cut the distance among",
+        "Close the wall between",
+        "Bridge the gap between",
+        "Shorten the hole between"
+      ]
+    },
+    {
+      "id": "en-q161",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Двоякая проблема / палка о двух концах",
+      "correctAnswer": "A double-edged sword",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Точная идиома: a double-edged sword.",
+      "options": [
+        "A double-cut stick",
+        "A double-edged sword",
+        "A twin-sharp weapon",
+        "A two-sided knife blade"
+      ]
+    },
+    {
+      "id": "en-q162",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Неизбежно приводить к",
+      "correctAnswer": "Inevitably lead to",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "lead to — правильное управление.",
+      "options": [
+        "Inevitably lead to",
+        "Surely result with",
+        "Unavoidably bring for",
+        "Necessarily guide to"
+      ]
+    },
+    {
+      "id": "en-q163",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Нехватка квалифицированных кадров",
+      "correctAnswer": "A shortage of skilled labor",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "shortage of + неисчисляемое сущ.",
+      "options": [
+        "Few amount of expert staff",
+        "A lackness of trained workers",
+        "Shortness in skilled people",
+        "A shortage of skilled labor"
+      ]
+    },
+    {
+      "id": "en-q164",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Решительные меры",
+      "correctAnswer": "Decisive measures",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Коллокация decisive / stringent measures.",
+      "options": [
+        "Strong deciding ways",
+        "Determined steps of law",
+        "Firm choices",
+        "Decisive measures"
+      ]
+    },
+    {
+      "id": "en-q165",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Укреплять общественное доверие",
+      "correctAnswer": "Bolster public trust",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "bolster + trust / confidence / economy.",
+      "options": [
+        "Rise public belief",
+        "Enlarge citizen trust",
+        "Bolster public trust",
+        "Thicken social faith"
+      ]
+    },
+    {
+      "id": "en-q166",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Сдержать рост инфляции",
+      "correctAnswer": "Curb rising inflation",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "curb inflation — экономический стандарт.",
+      "options": [
+        "Hold back high costs",
+        "Brake growing prices",
+        "Curb rising inflation",
+        "Slow up the inflation"
+      ]
+    },
+    {
+      "id": "en-q167",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Оказывать пагубное влияние на",
+      "correctAnswer": "Have a detrimental effect on",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "have a detrimental effect ON.",
+      "options": [
+        "Make a bad impact in",
+        "Give harmful effect to",
+        "Do detrimental influence over",
+        "Have a detrimental effect on"
+      ]
+    },
+    {
+      "id": "en-q168",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Выделиться среди конкурентов",
+      "correctAnswer": "Stand out from the crowd",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Устойчивый фразовый глагол stand out.",
+      "options": [
+        "Stay up from others",
+        "Keep out of the group",
+        "Stand out from the crowd",
+        "Rise over the line"
+      ]
+    },
+    {
+      "id": "en-q169",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Подрывать авторитет",
+      "correctAnswer": "Undermine credibility",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "undermine credibility / authority.",
+      "options": [
+        "Dig under authority",
+        "Break down belief",
+        "Cut below trust",
+        "Undermine credibility"
+      ]
+    },
+    {
+      "id": "en-q170",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "В первую очередь / прежде всего",
+      "correctAnswer": "First and foremost",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Частая риторическая связка C1.",
+      "options": [
+        "First and foremost",
+        "Mostly and first",
+        "Prime and foremost",
+        "First and biggest"
+      ]
+    },
+    {
+      "id": "en-q171",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "По сути / фактически",
+      "correctAnswer": "Effectively",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Effectively = in effect, virtually.",
+      "options": [
+        "By the effect",
+        "Effectively",
+        "On the practice",
+        "Factually speaking of"
+      ]
+    },
+    {
+      "id": "en-q172",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Недооценивать масштаб проблемы",
+      "correctAnswer": "Underestimate the scale of the issue",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "scale of the issue — точная связка.",
+      "options": [
+        "Lower-count the issue scale",
+        "Underestimate the scale of the issue",
+        "Undervalue the size in problem",
+        "Miss the weight of matter"
+      ]
+    },
+    {
+      "id": "en-q173",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Взять на себя полную ответственность",
+      "correctAnswer": "Assume full responsibility",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Формал. вариант take → assume responsibility.",
+      "options": [
+        "Carry total charge",
+        "Take over full fault",
+        "Assume full responsibility",
+        "Hold entire duty"
+      ]
+    },
+    {
+      "id": "en-q174",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Быть готовым идти на компромисс",
+      "correctAnswer": "Be willing to compromise",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "willing to + V1.",
+      "options": [
+        "Be agreed to do middle",
+        "Be willing to compromise",
+        "Stay ready for dividing",
+        "Keep open for trading"
+      ]
+    },
+    {
+      "id": "en-q175",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный академический перевод (RU → EN):",
+      "sentence": "Прийти к обоснованному выводу",
+      "correctAnswer": "Draw a sound conclusion",
+      "hint": "Обратите внимание на регистр (IELTS / C1).",
+      "explanation": "Коллокация: draw a conclusion.",
+      "options": [
+        "Draw a sound conclusion",
+        "Make a deep ending",
+        "Pull a right ending",
+        "Catch a valid finish"
+      ]
+    },
+    {
+      "id": "en-q176",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "принять во внимание (3 слова)",
+      "correctAnswer": "take into account",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "take into account — принимать во внимание.",
+      "acceptedAnswers": [
+        "take in account",
+        "bear in mind"
+      ]
+    },
+    {
+      "id": "en-q177",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "способствовать чему-либо (2 слова, прилагат. + предлог)",
+      "correctAnswer": "conducive to",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "conducive to — способствующий.",
+      "acceptedAnswers": [
+        "contributing to"
+      ]
+    },
+    {
+      "id": "en-q178",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "несмотря на (1 слово, предлог перед сущ.)",
+      "correctAnswer": "despite",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "despite + noun (без предлога of!).",
+      "acceptedAnswers": [
+        "in spite of"
+      ]
+    },
+    {
+      "id": "en-q179",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "смягчить последствия (2 слова)",
+      "correctAnswer": "mitigate effects",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "mitigate (the) effects / consequences.",
+      "acceptedAnswers": [
+        "mitigate the effects",
+        "alleviate the effects",
+        "mitigate consequences"
+      ]
+    },
+    {
+      "id": "en-q180",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "достичь консенсуса (3 слова)",
+      "correctAnswer": "reach a consensus",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "reach a consensus.",
+      "acceptedAnswers": [
+        "achieve consensus",
+        "arrive at a consensus"
+      ]
+    },
+    {
+      "id": "en-q181",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "пролить свет на (3 слова)",
+      "correctAnswer": "shed light on",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "shed light on.",
+      "acceptedAnswers": [
+        "throw light on"
+      ]
+    },
+    {
+      "id": "en-q182",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "положить конец (4 слова)",
+      "correctAnswer": "put an end to",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "put an end to.",
+      "acceptedAnswers": [
+        "bring an end to"
+      ]
+    },
+    {
+      "id": "en-q183",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "незаменимый (1 слово)",
+      "correctAnswer": "indispensable",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "indispensable — незаменимый.",
+      "acceptedAnswers": [
+        "irreplaceable"
+      ]
+    },
+    {
+      "id": "en-q184",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "усугубить ситуацию (3 слова)",
+      "correctAnswer": "exacerbate the situation",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "exacerbate the situation.",
+      "acceptedAnswers": [
+        "worsen the situation",
+        "aggravate the situation"
+      ]
+    },
+    {
+      "id": "en-q185",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "подрывать доверие (2 слова)",
+      "correctAnswer": "undermine trust",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "undermine trust.",
+      "acceptedAnswers": [
+        "erode trust",
+        "undermine confidence"
+      ]
+    },
+    {
+      "id": "en-q186",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "нестабильный / изменчивый (1 слово, про рынок)",
+      "correctAnswer": "volatile",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "volatile — экономический термин.",
+      "acceptedAnswers": [
+        "unstable"
+      ]
+    },
+    {
+      "id": "en-q187",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "строгие правила (2 слова)",
+      "correctAnswer": "stringent rules",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "stringent rules / regulations.",
+      "acceptedAnswers": [
+        "strict rules",
+        "stringent regulations"
+      ]
+    },
+    {
+      "id": "en-q188",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "воздержаться от (2 слова)",
+      "correctAnswer": "refrain from",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "refrain from + V-ing.",
+      "acceptedAnswers": [
+        "abstain from"
+      ]
+    },
+    {
+      "id": "en-q189",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "вступить в силу (2 слова)",
+      "correctAnswer": "take effect",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "take effect.",
+      "acceptedAnswers": [
+        "come into effect",
+        "come into force"
+      ]
+    },
+    {
+      "id": "en-q190",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "зависеть от (2 слова, формально, не depend)",
+      "correctAnswer": "hinge on",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "hinge on — полностью зависеть от.",
+      "acceptedAnswers": [
+        "depend on",
+        "rely on",
+        "contingent on"
+      ]
+    },
+    {
+      "id": "en-q191",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "распространять информацию (2 слова, глагол C1)",
+      "correctAnswer": "disseminate information",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "disseminate information.",
+      "acceptedAnswers": [
+        "spread information"
+      ]
+    },
+    {
+      "id": "en-q192",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "в кратчайшие сроки (4 слова)",
+      "correctAnswer": "in the shortest possible time",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "at the earliest opportunity / asap.",
+      "acceptedAnswers": [
+        "as soon as possible",
+        "at the earliest opportunity"
+      ]
+    },
+    {
+      "id": "en-q193",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "ощутимый результат (2 слова)",
+      "correctAnswer": "tangible result",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "tangible result.",
+      "acceptedAnswers": [
+        "tangible outcome",
+        "concrete result"
+      ]
+    },
+    {
+      "id": "en-q194",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "сократить разрыв (3 слова)",
+      "correctAnswer": "bridge the gap",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "bridge the gap.",
+      "acceptedAnswers": [
+        "close the gap",
+        "narrow the gap"
+      ]
+    },
+    {
+      "id": "en-q195",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите ключевое выражение на английский:",
+      "sentence": "представлять угрозу (3 слова)",
+      "correctAnswer": "pose a threat",
+      "hint": "Используйте академическую лексику уровня B2–C1.",
+      "explanation": "pose a threat.",
+      "acceptedAnswers": [
+        "present a threat"
+      ]
+    },
+    {
+      "id": "en-q196",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "Despite of the heavy rain, the match continued.",
+      "correctAnswer": "Despite",
+      "acceptedAnswers": [
+        "despite the heavy rain, the match continued",
+        "in spite of"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "После despite предлог of не ставится."
+    },
+    {
+      "id": "en-q197",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "The research provides many useful advices for teachers.",
+      "correctAnswer": "advice",
+      "acceptedAnswers": [
+        "much useful advice",
+        "the research provides much useful advice for teachers"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "advice — неисчисляемое существительное (без -s)."
+    },
+    {
+      "id": "en-q198",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "Not only he passed the test, but he also scored 95%.",
+      "correctAnswer": "did he pass",
+      "acceptedAnswers": [
+        "not only did he pass"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "После Not only нужна инверсия (did he pass)."
+    },
+    {
+      "id": "en-q199",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "I look forward to hear from your department soon.",
+      "correctAnswer": "hearing",
+      "acceptedAnswers": [
+        "to hearing"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "look forward to + герундий (hearing)."
+    },
+    {
+      "id": "en-q200",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "She suggested me to revise the opening paragraph.",
+      "correctAnswer": "that I revise",
+      "acceptedAnswers": [
+        "revising",
+        "that i should revise"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "suggest не используется в схеме suggest someone to do."
+    },
+    {
+      "id": "en-q201",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "The number of international students have risen sharply.",
+      "correctAnswer": "has risen",
+      "acceptedAnswers": [
+        "has"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Подлежащее — The number (ед. число) → has risen."
+    },
+    {
+      "id": "en-q202",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "Scarcely we had landed when the storm hit.",
+      "correctAnswer": "had we landed",
+      "acceptedAnswers": [
+        "had we"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "После Scarcely обязательна инверсия (had we landed)."
+    },
+    {
+      "id": "en-q203",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "If I would have known earlier, I would have stayed.",
+      "correctAnswer": "had known",
+      "acceptedAnswers": [
+        "if i had known"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "В if-части Type 3 нельзя ставить would."
+    },
+    {
+      "id": "en-q204",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "This laptop is much more faster than the old one.",
+      "correctAnswer": "much faster",
+      "acceptedAnswers": [
+        "faster"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Двойная сравнительная степень (more faster) недопустима."
+    },
+    {
+      "id": "en-q205",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "He is married with a colleague from the Berlin office.",
+      "correctAnswer": "to",
+      "acceptedAnswers": [
+        "married to"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Устойчивый предлог: married to."
+    },
+    {
+      "id": "en-q206",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "The data shows a steady increase in recycling since 2018.",
+      "correctAnswer": "has shown",
+      "acceptedAnswers": [
+        "have shown"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "С since 2018 требуется Present Perfect (has shown / have shown)."
+    },
+    {
+      "id": "en-q207",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "I am used to wake up early during exam week.",
+      "correctAnswer": "waking",
+      "acceptedAnswers": [
+        "waking up"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "be used to + герундий (waking up)."
+    },
+    {
+      "id": "en-q208",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "Each of the applicants were notified by email.",
+      "correctAnswer": "was notified",
+      "acceptedAnswers": [
+        "was"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Each требует глагол в единственном числе (was)."
+    },
+    {
+      "id": "en-q209",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "She explained me the logic behind the formula.",
+      "correctAnswer": "to me",
+      "acceptedAnswers": [
+        "explained to me",
+        "explained the logic to me"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Правильно: explain something TO someone."
+    },
+    {
+      "id": "en-q210",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "There are less cars in the city center now.",
+      "correctAnswer": "fewer",
+      "acceptedAnswers": [
+        "fewer cars"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "С исчисляемым cars используется fewer, а не less."
+    },
+    {
+      "id": "en-q211",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "The report consists from four analytical chapters.",
+      "correctAnswer": "of",
+      "acceptedAnswers": [
+        "consists of"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Правильное управление: consist of."
+    },
+    {
+      "id": "en-q212",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "Had I saw the warning, I would have canceled.",
+      "correctAnswer": "seen",
+      "acceptedAnswers": [
+        "had i seen"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "После Had + Subject нужна 3-я форма глагола (seen)."
+    },
+    {
+      "id": "en-q213",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "They discussed about the proposed tax reform for hours.",
+      "correctAnswer": "discussed",
+      "acceptedAnswers": [
+        "discussed the proposed tax reform"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Глагол discuss переходный — предлог about не нужен."
+    },
+    {
+      "id": "en-q214",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "Hardly had she arrived than her phone rang.",
+      "correctAnswer": "when",
+      "acceptedAnswers": [
+        "hardly had she arrived when"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Пара для Hardly / Scarcely — when, а не than."
+    },
+    {
+      "id": "en-q215",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "We must avoid to repeat the same mistakes.",
+      "correctAnswer": "repeating",
+      "acceptedAnswers": [
+        "avoid repeating"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "После avoid ставится только герундий (V-ing)."
+    },
+    {
+      "id": "en-q216",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "The policy prevented residents to park overnight.",
+      "correctAnswer": "from parking",
+      "acceptedAnswers": [
+        "residents from parking"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Управление: prevent someone FROM doing something."
+    },
+    {
+      "id": "en-q217",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "He gave an exact informations about the shipment.",
+      "correctAnswer": "information",
+      "acceptedAnswers": [
+        "some exact information",
+        "exact information"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "information — неисчисляемое (без an и без -s)."
+    },
+    {
+      "id": "en-q218",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "Unless you don't hurry, we will miss the train.",
+      "correctAnswer": "you hurry",
+      "acceptedAnswers": [
+        "unless you hurry"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Unless уже содержит отрицание — don't лишнее."
+    },
+    {
+      "id": "en-q219",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "She is capable to manage complex cross-border deals.",
+      "correctAnswer": "of managing",
+      "acceptedAnswers": [
+        "capable of managing"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "capable требует предлога of + герундий."
+    },
+    {
+      "id": "en-q220",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "Neither the manager nor the analysts was informed.",
+      "correctAnswer": "were informed",
+      "acceptedAnswers": [
+        "were"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "С neither... nor глагол согласуется с ближайшим подлежащим (analysts → were)."
+    },
+    {
+      "id": "en-q221",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "This approach is superior than all previous models.",
+      "correctAnswer": "to",
+      "acceptedAnswers": [
+        "superior to"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "С латинскими сравнительными (superior/inferior) — предлог to."
+    },
+    {
+      "id": "en-q222",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "He demanded that the manager resigns immediately.",
+      "correctAnswer": "resign",
+      "acceptedAnswers": [
+        "should resign"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Subjunctive после demand that: базовая форма resign."
+    },
+    {
+      "id": "en-q223",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "I regret telling you that your application was rejected.",
+      "correctAnswer": "to tell",
+      "acceptedAnswers": [
+        "to inform"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Для сообщения плохой новости используется regret + to-infinitive (to tell)."
+    },
+    {
+      "id": "en-q224",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "She insisted to pay for the entire team dinner.",
+      "correctAnswer": "on paying",
+      "acceptedAnswers": [
+        "insisted on paying"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "insist on + герундий."
+    },
+    {
+      "id": "en-q225",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Error Correction",
+      "type": "error-correction",
+      "prompt": "Найдите и исправьте ошибку (впишите только исправленное слово или фрагмент):",
+      "sentence": "The lecture was so boring that half of the audience fell sleep.",
+      "correctAnswer": "asleep",
+      "acceptedAnswers": [
+        "fell asleep"
+      ],
+      "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
+      "explanation": "Устойчивое выражение: fall asleep."
+    },
+    {
+      "id": "en-q226",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
       "type": "word-order",
-      "prompt": "Расставьте слова в естественном порядке:",
-      "tokens": ["never", "to", "London.", "She", "been", "has"],
-      "correctAnswer": "She has never been to London.",
-      "hint": "Наречие never ставится между вспомогательным и смысловым глаголом.",
-      "explanation": "В Present Perfect частотное наречие стоит после have/has перед V3."
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "such",
+        "Never",
+        "had",
+        "seen",
+        "the",
+        "before",
+        "city",
+        "growth."
+      ],
+      "correctAnswer": "Never before had the city seen such growth.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после Never before."
+    },
+    {
+      "id": "en-q227",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "also",
+        "was",
+        "accurate,",
+        "fast.",
+        "it",
+        "but",
+        "Not",
+        "only"
+      ],
+      "correctAnswer": "Not only was it accurate, but also fast.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после Not only."
+    },
+    {
+      "id": "en-q228",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "ignore",
+        "Rarely",
+        "investors",
+        "do",
+        "rising",
+        "rates.",
+        "interest"
+      ],
+      "correctAnswer": "Rarely do investors ignore rising interest rates.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия с do после Rarely."
+    },
+    {
+      "id": "en-q229",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "Under",
+        "circumstances",
+        "be",
+        "shared.",
+        "passwords",
+        "should",
+        "no"
+      ],
+      "correctAnswer": "Under no circumstances should passwords be shared.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после Under no circumstances."
+    },
+    {
+      "id": "en-q230",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "losses",
+        "smaller.",
+        "Had",
+        "sooner,",
+        "acted",
+        "we",
+        "would",
+        "be"
+      ],
+      "correctAnswer": "Had we acted sooner, losses would be smaller.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инвертированный mixed conditional."
+    },
+    {
+      "id": "en-q231",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "most",
+        "matters",
+        "practice.",
+        "What",
+        "is",
+        "daily",
+        "consistent"
+      ],
+      "correctAnswer": "What matters most is consistent daily practice.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Wh-cleft sentence."
+    },
+    {
+      "id": "en-q232",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "It",
+        "board.",
+        "convinced",
+        "the",
+        "that",
+        "his",
+        "was",
+        "analysis"
+      ],
+      "correctAnswer": "It was his analysis that convinced the board.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Cleft sentence с It was... that..."
+    },
+    {
+      "id": "en-q233",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "did",
+        "it",
+        "how",
+        "know",
+        "Little",
+        "vital",
+        "she",
+        "was."
+      ],
+      "correctAnswer": "Little did she know how vital it was.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после Little."
+    },
+    {
+      "id": "en-q234",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "rained.",
+        "No",
+        "sooner",
+        "it",
+        "we",
+        "had",
+        "than",
+        "left"
+      ],
+      "correctAnswer": "No sooner had we left than it rained.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Парная конструкция No sooner ... than."
+    },
+    {
+      "id": "en-q235",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "Only",
+        "by",
+        "can",
+        "solve",
+        "together",
+        "we",
+        "this.",
+        "working"
+      ],
+      "correctAnswer": "Only by working together can we solve this.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после Only by..."
+    },
+    {
+      "id": "en-q236",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "talk",
+        "questions",
+        "began.",
+        "ended",
+        "when",
+        "Hardly",
+        "had",
+        "the"
+      ],
+      "correctAnswer": "Hardly had the talk ended when questions began.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Парная конструкция Hardly ... when."
+    },
+    {
+      "id": "en-q237",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "is",
+        "widely",
+        "proposal",
+        "to",
+        "pass",
+        "expected",
+        "The",
+        "soon."
+      ],
+      "correctAnswer": "The proposal is widely expected to pass soon.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Passive reporting structure."
+    },
+    {
+      "id": "en-q238",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "they",
+        "demand",
+        "surge.",
+        "to",
+        "prices,",
+        "cut",
+        "Were",
+        "would"
+      ],
+      "correctAnswer": "Were they to cut prices, demand would surge.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инвертированный Type 2."
+    },
+    {
+      "id": "en-q239",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "report.",
+        "a",
+        "have",
+        "Seldom",
+        "such",
+        "I",
+        "clear",
+        "read"
+      ],
+      "correctAnswer": "Seldom have I read such a clear report.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после Seldom."
+    },
+    {
+      "id": "en-q240",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "it",
+        "better",
+        "more",
+        "data",
+        "The",
+        "we",
+        "collect,",
+        "is.",
+        "the"
+      ],
+      "correctAnswer": "The more data we collect, the better it is.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Двойной сравнительный оборот."
+    },
+    {
+      "id": "en-q241",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "they",
+        "Having",
+        "completed",
+        "the",
+        "audit,",
+        "released",
+        "the",
+        "summary."
+      ],
+      "correctAnswer": "Having completed the audit, they released the summary.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Перфектный причастный оборот."
+    },
+    {
+      "id": "en-q242",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "was",
+        "everyone",
+        "that",
+        "paused.",
+        "memo",
+        "the",
+        "urgent",
+        "So"
+      ],
+      "correctAnswer": "So urgent was the memo that everyone paused.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после So + прилагательное."
+    },
+    {
+      "id": "en-q243",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "At",
+        "witness",
+        "time",
+        "no",
+        "story.",
+        "did",
+        "change",
+        "her",
+        "the"
+      ],
+      "correctAnswer": "At no time did the witness change her story.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после At no time."
+    },
+    {
+      "id": "en-q244",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "later",
+        "Only",
+        "researchers",
+        "the",
+        "flaw.",
+        "did",
+        "discover"
+      ],
+      "correctAnswer": "Only later did researchers discover the flaw.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после Only later."
+    },
+    {
+      "id": "en-q245",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "any",
+        "contact",
+        "issue",
+        "Should",
+        "desk",
+        "our",
+        "immediately.",
+        "arise,"
+      ],
+      "correctAnswer": "Should any issue arise, contact our desk immediately.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инвертированный Type 1."
+    },
+    {
+      "id": "en-q246",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "believed",
+        "The",
+        "waste.",
+        "to",
+        "have",
+        "policy",
+        "is",
+        "reduced"
+      ],
+      "correctAnswer": "The policy is believed to have reduced waste.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Passive reporting о прошлом."
+    },
+    {
+      "id": "en-q247",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "until",
+        "the",
+        "resolved.",
+        "outage",
+        "fully",
+        "was",
+        "Not",
+        "midnight"
+      ],
+      "correctAnswer": "Not until midnight was the outage fully resolved.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Инверсия после Not until."
+    },
+    {
+      "id": "en-q248",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "vote",
+        "would",
+        "today.",
+        "rather",
+        "we",
+        "the",
+        "postponed",
+        "She"
+      ],
+      "correctAnswer": "She would rather we postponed the vote today.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "would rather + Subject + Past Simple."
+    },
+    {
+      "id": "en-q249",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "retained.",
+        "all",
+        "is",
+        "essential",
+        "be",
+        "It",
+        "records",
+        "that"
+      ],
+      "correctAnswer": "It is essential that all records be retained.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Subjunctive в официальном стиле."
+    },
+    {
+      "id": "en-q250",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите грамматически корректное предложение:",
+      "tokens": [
+        "Despite",
+        "its",
+        "met",
+        "opposition,",
+        "the",
+        "deadline.",
+        "facing",
+        "team"
+      ],
+      "correctAnswer": "Despite facing opposition, the team met its deadline.",
+      "hint": "Обратите внимание на инверсию или вводную конструкцию.",
+      "explanation": "Despite + герундий."
     }
   ]
 }

@@ -29,7 +29,7 @@ from db import (
     upsert_error,
 )
 
-LanguageCode = Literal["EN", "DE", "FR"]
+LanguageCode = Literal["EN", "DE", "FR", "BG"]
 ErrorSource = Literal["exams", "writing", "speaking"]
 
 

@@ -2,158 +2,5545 @@
   "tracks": [
     {
       "id": "goethe",
-      "name": "Goethe-Zertifikat",
-      "subtitle": "A2 / B1 / B2 · Grammatik & Satzbau",
-      "levels": ["A2", "B1", "B2"]
+      "name": "Goethe-Zertifikat B1",
+      "subtitle": "B1 · Rektion, Satzbau & Wortschatz",
+      "levels": [
+        "B1"
+      ]
     },
     {
       "id": "osd",
-      "name": "ÖSD",
-      "subtitle": "A2–B2 · Sprachbausteine",
-      "levels": ["A2", "B1", "B2"]
+      "name": "ÖSD B1",
+      "subtitle": "B1 · Sprachbausteine & Grammatik",
+      "levels": [
+        "B1"
+      ]
     },
     {
       "id": "telc",
-      "name": "Telc Deutsch",
-      "subtitle": "B1 / B2 · Prüfungstraining",
-      "levels": ["A2", "B1", "B2"]
+      "name": "Telc Deutsch B1",
+      "subtitle": "B1 · Alltag, Beruf & Prüfung",
+      "levels": [
+        "B1"
+      ]
     }
   ],
   "questions": [
     {
-      "id": "de-q1",
+      "id": "de-q001",
       "language": "DE",
-      "trackIds": ["goethe", "osd", "telc"],
-      "level": "A2",
-      "category": "Perfekt",
-      "type": "fill-blank",
-      "prompt": "Впишите правильный вспомогательный глагол (habe / bin):",
-      "sentence": "Letztes Wochenende ___ ich mit dem Zug nach Hamburg gefahren.",
-      "correctAnswer": "bin",
-      "hint": "fahren обозначает перемещение в пространстве.",
-      "explanation": "Глаголы движения и смены состояния образуют Perfekt с sein (ich bin gefahren)."
-    },
-    {
-      "id": "de-q2",
-      "language": "DE",
-      "trackIds": ["goethe", "osd", "telc"],
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
       "level": "B1",
-      "category": "Nebensatz",
-      "type": "word-order",
-      "prompt": "Соберите придаточное предложение с союзом weil:",
-      "tokens": ["keine", "weil", "habe.", "Zeit", "ich"],
-      "correctAnswer": "weil ich keine Zeit habe.",
-      "hint": "После weil спрягаемый глагол уходит в самый конец.",
-      "explanation": "Подчинительный союз weil формирует Nebensatz: глагол (habe) стоит последним."
-    },
-    {
-      "id": "de-q3",
-      "language": "DE",
-      "trackIds": ["goethe", "telc"],
-      "level": "B1",
-      "category": "TeKaMoLo",
-      "type": "word-order",
-      "prompt": "Расставьте обстоятельства по правилу TeKaMoLo:",
-      "tokens": ["nach München.", "Ich", "wegen der Arbeit", "morgen", "fahre"],
-      "correctAnswer": "Ich fahre morgen wegen der Arbeit nach München.",
-      "hint": "Temporal (когда) → Kausal (почему) → Lokal (куда).",
-      "explanation": "По TeKaMoLo: время (morgen) → причина (wegen der Arbeit) → место (nach München)."
-    },
-    {
-      "id": "de-q4",
-      "language": "DE",
-      "trackIds": ["goethe", "osd"],
-      "level": "A2",
-      "category": "Wechselpräpositionen",
+      "category": "Grammar · Rektion",
       "type": "multiple-choice",
-      "prompt": "Выберите правильный артикль:",
-      "sentence": "Das Buch liegt auf ___ Tisch.",
-      "options": ["den", "dem", "der", "das"],
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "auf",
+        "an",
+        "für"
+      ],
+      "correctAnswer": "auf",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich freuen auf + Akk. (ожидание будущего)",
+      "sentence": "Ich freue mich schon sehr ___ das Wochenende in München."
+    },
+    {
+      "id": "de-q002",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "auf",
+        "mit",
+        "für",
+        "über"
+      ],
+      "correctAnswer": "über",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich freuen über + Akk. (радость от случившегося)",
+      "sentence": "Vielen Dank! Ich habe mich sehr ___ dein Geschenk gefreut."
+    },
+    {
+      "id": "de-q003",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "auf",
+        "an",
+        "um",
+        "für"
+      ],
+      "correctAnswer": "auf",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "warten auf + Akk. — ждать кого/что",
+      "sentence": "Wir warten schon seit zwanzig Minuten ___ den Bus."
+    },
+    {
+      "id": "de-q004",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "für",
+        "an",
+        "über",
+        "auf"
+      ],
+      "correctAnswer": "für",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich interessieren für + Akk.",
+      "sentence": "Er interessiert sich besonders ___ moderne Architektur."
+    },
+    {
+      "id": "de-q005",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "zu",
+        "in",
+        "mit",
+        "an"
+      ],
+      "correctAnswer": "an",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "teilnehmen an + Dat.",
+      "sentence": "Anna nimmt nächste Woche ___ einem Sprachkurs teil."
+    },
+    {
+      "id": "de-q006",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "für",
+        "zu",
+        "bei",
+        "mit"
+      ],
+      "correctAnswer": "bei",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "helfen bei + Dat.",
+      "sentence": "Kannst du mir bitte ___ den Hausaufgaben helfen?"
+    },
+    {
+      "id": "de-q007",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "von",
+        "über",
+        "auf",
+        "an"
+      ],
+      "correctAnswer": "an",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "denken an + Akk.",
+      "sentence": "Ich denke oft ___ meine Schulzeit in Berlin."
+    },
+    {
+      "id": "de-q008",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "für",
+        "auf",
+        "um",
+        "über"
+      ],
+      "correctAnswer": "um",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "bitten um + Akk.",
+      "sentence": "Er hat mich ___ einen guten Rat gebeten."
+    },
+    {
+      "id": "de-q009",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "an",
+        "über",
+        "von",
+        "auf"
+      ],
+      "correctAnswer": "von",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "träumen von + Dat.",
+      "sentence": "Sie träumt schon lange ___ einer Reise nach Japan."
+    },
+    {
+      "id": "de-q010",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "um",
+        "mit",
+        "auf",
+        "über"
+      ],
+      "correctAnswer": "auf",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich einigen auf + Akk.",
+      "sentence": "Wir müssen uns unbedingt ___ den Termin einigen."
+    },
+    {
+      "id": "de-q011",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "bei",
+        "an",
+        "über",
+        "von"
+      ],
+      "correctAnswer": "von",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "abhängen von + Dat.",
+      "sentence": "Die Reise hängt ganz ___ dem Wetter ab."
+    },
+    {
+      "id": "de-q012",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "auf",
+        "für",
+        "um",
+        "über"
+      ],
+      "correctAnswer": "für",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich entschuldigen für + Akk.",
+      "sentence": "Er hat sich bei der Lehrerin ___ die Verspätung entschuldigt."
+    },
+    {
+      "id": "de-q013",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "an",
+        "zu",
+        "bei",
+        "mit"
+      ],
+      "correctAnswer": "mit",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "anfangen mit + Dat.",
+      "sentence": "Am Montag fangen wir ___ dem neuen Projekt an."
+    },
+    {
+      "id": "de-q014",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "an",
+        "auf",
+        "über",
+        "für"
+      ],
+      "correctAnswer": "auf",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "achten auf + Akk.",
+      "sentence": "Bitte achtet genau ___ die richtige Rechtschreibung."
+    },
+    {
+      "id": "de-q015",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "mit",
+        "über",
+        "für",
+        "von"
+      ],
+      "correctAnswer": "mit",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "zufrieden sein mit + Dat.",
+      "sentence": "Ich bin ___ dem Ergebnis wirklich zufrieden."
+    },
+    {
+      "id": "de-q016",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "auf",
+        "für",
+        "an",
+        "über"
+      ],
+      "correctAnswer": "über",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich ärgern über + Akk.",
+      "sentence": "Sie ärgert sich jeden Morgen ___ den starken Verkehr."
+    },
+    {
+      "id": "de-q017",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "an",
+        "über",
+        "von",
+        "um"
+      ],
+      "correctAnswer": "von",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "handeln von + Dat.",
+      "sentence": "Der Film handelt ___ einer jungen Ärztin in Wien."
+    },
+    {
+      "id": "de-q018",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "von",
+        "an",
+        "über",
+        "auf"
+      ],
+      "correctAnswer": "an",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich erinnern an + Akk.",
+      "sentence": "Er erinnert sich noch gut ___ unseren ersten Tag im Büro."
+    },
+    {
+      "id": "de-q019",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "um",
+        "über",
+        "für",
+        "mit"
+      ],
+      "correctAnswer": "für",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich bedanken für + Akk.",
+      "sentence": "Ich bedanke mich herzlich ___ Ihre schnelle Hilfe."
+    },
+    {
+      "id": "de-q020",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "für",
+        "um",
+        "auf",
+        "zu"
+      ],
+      "correctAnswer": "um",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich bewerben um + Akk.",
+      "sentence": "Sie hat sich gestern ___ eine Stelle als Designerin beworben."
+    },
+    {
+      "id": "de-q021",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "für",
+        "auf",
+        "von"
+      ],
+      "correctAnswer": "über",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "diskutieren über + Akk.",
+      "sentence": "Wir haben lange ___ die beste Lösung diskutiert."
+    },
+    {
+      "id": "de-q022",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "für",
+        "mit",
+        "über",
+        "an"
+      ],
+      "correctAnswer": "mit",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich beschäftigen mit + Dat.",
+      "sentence": "Er beschäftigt sich beruflich ___ künstlicher Intelligenz."
+    },
+    {
+      "id": "de-q023",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "an",
+        "mit",
+        "auf"
+      ],
+      "correctAnswer": "mit",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "vertraut machen mit + Dat.",
+      "sentence": "Können Sie mich ___ dem neuen System vertraut machen?"
+    },
+    {
+      "id": "de-q024",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "auf",
+        "an",
+        "von"
+      ],
+      "correctAnswer": "an",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "zweifeln an + Dat.",
+      "sentence": "Sie zweifelt noch ___ seiner Entscheidung."
+    },
+    {
+      "id": "de-q025",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "um",
+        "auf",
+        "für",
+        "über"
+      ],
+      "correctAnswer": "um",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich kümmern um + Akk.",
+      "sentence": "Bitte kümmern Sie sich heute ___ die neuen Kunden."
+    },
+    {
+      "id": "de-q026",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "von",
+        "aus",
+        "mit",
+        "in"
+      ],
+      "correctAnswer": "aus",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "bestehen aus + Dat.",
+      "sentence": "Das Buch besteht ___ fünf spannenden Kapiteln."
+    },
+    {
+      "id": "de-q027",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "in",
+        "auf",
+        "mit",
+        "an"
+      ],
+      "correctAnswer": "an",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich gewöhnen an + Akk.",
+      "sentence": "Hast du dich schon ___ das neue Klima gewöhnt?"
+    },
+    {
+      "id": "de-q028",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "für",
+        "auf",
+        "in",
+        "an"
+      ],
+      "correctAnswer": "auf",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "bestehen auf + Dat. — настаивать на",
+      "sentence": "Die Chefin besteht ___ einer schriftlichen Bestätigung."
+    },
+    {
+      "id": "de-q029",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "in",
+        "auf",
+        "zu",
+        "für"
+      ],
+      "correctAnswer": "zu",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "einladen zu + Dat.",
+      "sentence": "Er hat mich ___ das Konzert am Freitag eingeladen."
+    },
+    {
+      "id": "de-q030",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "bei",
+        "an",
+        "zu",
+        "mit"
+      ],
+      "correctAnswer": "mit",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sprechen mit + Dat.",
+      "sentence": "Ich habe schon gestern ___ dem Chef gesprochen."
+    },
+    {
+      "id": "de-q031",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "an",
+        "auf",
+        "in",
+        "mit"
+      ],
+      "correctAnswer": "auf",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich verlassen auf + Akk.",
+      "sentence": "Wir verlassen uns komplett ___ deine Unterstützung."
+    },
+    {
+      "id": "de-q032",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "auf",
+        "zu",
+        "an"
+      ],
+      "correctAnswer": "auf",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich beziehen auf + Akk.",
+      "sentence": "Der Text bezieht sich ___ eine aktuelle Umfrage."
+    },
+    {
+      "id": "de-q033",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "um",
+        "von",
+        "auf",
+        "über"
+      ],
+      "correctAnswer": "über",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "klagen über + Akk.",
+      "sentence": "Viele Studenten klagen ___ zu hohe Mieten."
+    },
+    {
+      "id": "de-q034",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "an",
+        "um",
+        "für"
+      ],
+      "correctAnswer": "um",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich sorgen um + Akk.",
+      "sentence": "Er sorgt sich sehr ___ die Gesundheit seiner Eltern."
+    },
+    {
+      "id": "de-q035",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "auf",
+        "für",
+        "an"
+      ],
+      "correctAnswer": "auf",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "hoffen auf + Akk.",
+      "sentence": "Sie hofft ___ eine schnelle Antwort der Firma."
+    },
+    {
+      "id": "de-q036",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "auf",
+        "bei",
+        "in",
+        "an"
+      ],
+      "correctAnswer": "in",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "liegen in + Dat.",
+      "sentence": "Der Unterschied liegt ___ der besseren Qualität."
+    },
+    {
+      "id": "de-q037",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "als",
+        "zu",
+        "für"
+      ],
+      "correctAnswer": "für",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "halten für + Akk.",
+      "sentence": "Ich halte diesen Vorschlag ___ sehr sinnvoll."
+    },
+    {
+      "id": "de-q038",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "für",
+        "an",
+        "zu",
+        "auf"
+      ],
+      "correctAnswer": "zu",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "neigen zu + Dat.",
+      "sentence": "Er neigt ___ schnellen Entscheidungen unter Druck."
+    },
+    {
+      "id": "de-q039",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "auf",
+        "an",
+        "für",
+        "um"
+      ],
+      "correctAnswer": "für",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "sich anmelden für + Akk.",
+      "sentence": "Wir haben uns rechtzeitig ___ das Seminar angemeldet."
+    },
+    {
+      "id": "de-q040",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Rektion",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный предлог:",
+      "options": [
+        "über",
+        "für",
+        "von",
+        "vor"
+      ],
+      "correctAnswer": "vor",
+      "hint": "Вспомните управление глагола / прилагательного.",
+      "explanation": "Angst haben vor + Dat.",
+      "sentence": "Mein kleiner Bruder hat große Angst ___ großen Hunden."
+    },
+    {
+      "id": "de-q041",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Ich warte auf ___ (der) Techniker aus Stuttgart.",
+      "correctAnswer": "den",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "warten auf + Akk.: der → den"
+    },
+    {
+      "id": "de-q042",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Sie hilft ___ (der) neuen Kollegin im Büro.",
+      "correctAnswer": "der",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "helfen + Dat. (f): die → der"
+    },
+    {
+      "id": "de-q043",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Er spricht mit ___ (ein) erfahrenen Arzt.",
+      "correctAnswer": "einem",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "mit + Dat. (m): ein → einem"
+    },
+    {
+      "id": "de-q044",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Wir freuen uns auf ___ (die) nächste Woche.",
+      "correctAnswer": "die",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "sich freuen auf + Akk. (f): die → die"
+    },
+    {
+      "id": "de-q045",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Die Lampe hängt über ___ (der) Esstisch.",
       "correctAnswer": "dem",
-      "hint": "Глагол liegen отвечает на вопрос Wo? (где?).",
-      "explanation": "Статика (Wo?) требует Dativ: der Tisch → dem Tisch."
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "Wo? → über + Dat. (m): der → dem"
     },
     {
-      "id": "de-q5",
+      "id": "de-q046",
       "language": "DE",
-      "trackIds": ["goethe", "osd", "telc"],
-      "level": "B2",
-      "category": "Konjunktiv II",
-      "type": "multiple-choice",
-      "prompt": "Выберите корректную форму Konjunktiv II:",
-      "sentence": "Wenn ich mehr Zeit ___, käme ich gern mit.",
-      "options": ["würde haben", "hätte", "habe", "hatte"],
-      "correctAnswer": "hätte",
-      "hint": "С глаголом haben предпочитают прямую форму вместо würde + Infinitiv.",
-      "explanation": "Прямая форма Konjunktiv II от haben — hätte."
-    },
-    {
-      "id": "de-q6",
-      "language": "DE",
-      "trackIds": ["goethe", "telc"],
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
       "level": "B1",
-      "category": "Passiv",
-      "type": "error-correction",
-      "prompt": "Исправьте последнее слово в Perfekt Passiv:",
-      "sentence": "Das neue Gebäude ist 2023 gebaut geworden.",
-      "correctAnswer": "worden",
-      "acceptedAnswers": ["das neue gebäude ist 2023 gebaut worden"],
-      "hint": "В пассиве причастие от werden теряет приставку ge-.",
-      "explanation": "Perfekt Passiv всегда строится с краткой формой worden (не geworden)."
-    },
-    {
-      "id": "de-q7",
-      "language": "DE",
-      "trackIds": ["osd", "telc"],
-      "level": "B2",
-      "category": "Plusquamperfekt",
+      "category": "Grammar · Kasus",
       "type": "fill-blank",
-      "prompt": "Впишите недостающую форму для Plusquamperfekt:",
-      "sentence": "Nachdem wir gegessen ___, gingen wir spazieren.",
-      "correctAnswer": "hatten",
-      "hint": "Нужно прошедшее время от haben в форме wir.",
-      "explanation": "После nachdem для предшествующего действия нужен Plusquamperfekt (hatten gegessen)."
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Stell die Flasche bitte auf ___ (der) Tisch!",
+      "correctAnswer": "den",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "Wohin? → auf + Akk. (m): der → den"
     },
     {
-      "id": "de-q8",
+      "id": "de-q047",
       "language": "DE",
-      "trackIds": ["goethe", "osd", "telc"],
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
       "level": "B1",
-      "category": "Nebensatz",
-      "type": "word-order",
-      "prompt": "Соберите часть предложения после союза obwohl:",
-      "tokens": ["es", "obwohl", "stark", "regnete."],
-      "correctAnswer": "obwohl es stark regnete.",
-      "hint": "Глагол regnete завершает придаточное.",
-      "explanation": "obwohl — подчинительный союз, отправляющий глагол в конец."
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Das Fahrrad steht vor ___ (das) Haus.",
+      "correctAnswer": "dem",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "Wo? → vor + Dat. (n): das → dem"
     },
     {
-      "id": "de-q9",
+      "id": "de-q048",
       "language": "DE",
-      "trackIds": ["goethe", "osd"],
-      "level": "A2",
-      "category": "Wechselpräpositionen",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Ich lege meinen Pass in ___ (die) Tasche.",
+      "correctAnswer": "die",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "Wohin? → in + Akk. (f): die → die"
+    },
+    {
+      "id": "de-q049",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Seit ___ (ein) Jahr wohne ich in Österreich.",
+      "correctAnswer": "einem",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "seit + Dat. (n): ein → einem"
+    },
+    {
+      "id": "de-q050",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Nach ___ (die) Arbeit gehe ich oft joggen.",
+      "correctAnswer": "der",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "nach + Dat. (f): die → der"
+    },
+    {
+      "id": "de-q051",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Ohne ___ (dein) Hilfe schaffe ich das nicht.",
+      "correctAnswer": "deine",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "ohne + Akk. (f): deine"
+    },
+    {
+      "id": "de-q052",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Für ___ (unser) Team ist dieser Termin wichtig.",
+      "correctAnswer": "unser",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "für + Akk. (n): unser"
+    },
+    {
+      "id": "de-q053",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Aus ___ (der) Bahnhof gehen wir links.",
+      "correctAnswer": "dem",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "aus + Dat. (m): der → dem"
+    },
+    {
+      "id": "de-q054",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Gegenüber ___ (die) Apotheke gibt es ein Café.",
+      "correctAnswer": "der",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "gegenüber + Dat. (f): die → der"
+    },
+    {
+      "id": "de-q055",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Trotz ___ (der) Regen fahren wir mit dem Rad.",
+      "correctAnswer": "des Regens",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "trotz + Genitiv: des Regens",
+      "acceptedAnswers": [
+        "des"
+      ]
+    },
+    {
+      "id": "de-q056",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Wegen ___ (der) Stau bin ich zu spät gekommen.",
+      "correctAnswer": "des Staus",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "wegen + Genitiv: des Staus",
+      "acceptedAnswers": [
+        "dem",
+        "des"
+      ]
+    },
+    {
+      "id": "de-q057",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Er dankt ___ (seine) Lehrerin für die Tipps.",
+      "correctAnswer": "seiner",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "danken + Dat. (f): seine → seiner"
+    },
+    {
+      "id": "de-q058",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Das Buch gehört ___ (mein) jüngeren Bruder.",
+      "correctAnswer": "meinem",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "gehören + Dat. (m): mein → meinem"
+    },
+    {
+      "id": "de-q059",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Wir fahren durch ___ (der) langen Tunnel.",
+      "correctAnswer": "den",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "durch + Akk. (m): der → den"
+    },
+    {
+      "id": "de-q060",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Kasus",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный артикль / местоимение в нужном падеже:",
+      "sentence": "Bei ___ (das) schönen Wetter sitzen wir draußen.",
+      "correctAnswer": "dem",
+      "hint": "Проверьте, какой падеж требует глагол или предлог.",
+      "explanation": "bei + Dat. (n): das → dem"
+    },
+    {
+      "id": "de-q061",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Gestern ___ ich mit dem ICE nach Frankfurt gefahren.",
+      "correctAnswer": "bin",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "fahren (движение) → sein (ich bin)"
+    },
+    {
+      "id": "de-q062",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Am Wochenende ___ wir den ganzen Film gesehen.",
+      "correctAnswer": "haben",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "sehen (переходный) → haben (wir haben)"
+    },
+    {
+      "id": "de-q063",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Wann ___ du gestern Abend nach Hause gekommen?",
+      "correctAnswer": "bist",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "kommen (движение) → sein (du bist)"
+    },
+    {
+      "id": "de-q064",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Er ___ lange in Hamburg geblieben.",
+      "correctAnswer": "ist",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "bleiben — исключение с sein"
+    },
+    {
+      "id": "de-q065",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Wir ___ um sieben Uhr früh aufgestanden.",
+      "correctAnswer": "sind",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "aufstehen (смена состояния) → sein"
+    },
+    {
+      "id": "de-q066",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Sie ___ mir schon eine E-Mail geschrieben.",
+      "correctAnswer": "hat",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "schreiben → haben (sie hat)"
+    },
+    {
+      "id": "de-q067",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Mein Großvater ___ leider früh gestorben.",
+      "correctAnswer": "ist",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "sterben (смена состояния) → sein"
+    },
+    {
+      "id": "de-q068",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Hast du deinen Schlüssel schon ___ (finden)?",
+      "correctAnswer": "gefunden",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "Partizip II от finden — gefunden"
+    },
+    {
+      "id": "de-q069",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Wir haben das Formular gestern ___ (unterschreiben).",
+      "correctAnswer": "unterschrieben",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "Неотделяемая приставка unter- → без ge-: unterschrieben"
+    },
+    {
+      "id": "de-q070",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Sie hat den Zug leider ___ (verpassen).",
+      "correctAnswer": "verpasst",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "Приставка ver- → без ge-: verpasst"
+    },
+    {
+      "id": "de-q071",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Ich habe das Fenster schnell ___ (aufmachen).",
+      "correctAnswer": "aufgemacht",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "Отделяемая приставка auf- → auf-ge-macht"
+    },
+    {
+      "id": "de-q072",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Er hat zwei Jahre in Basel ___ (studieren).",
+      "correctAnswer": "studiert",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "Глаголы на -ieren → без ge-: studiert"
+    },
+    {
+      "id": "de-q073",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Habt ihr die Tickets schon ___ (bestellen)?",
+      "correctAnswer": "bestellt",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "Приставка be- → без ge-: bestellt"
+    },
+    {
+      "id": "de-q074",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Die Kinder sind schnell ___ (einschlafen).",
+      "correctAnswer": "eingeschlafen",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "ein- + ge- + schlafen → eingeschlafen"
+    },
+    {
+      "id": "de-q075",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Ich habe gestern meine Oma ___ (anrufen).",
+      "correctAnswer": "angerufen",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "an- + ge- + rufen → angerufen"
+    },
+    {
+      "id": "de-q076",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Was ___ am Samstag eigentlich passiert?",
+      "correctAnswer": "ist",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "passieren — всегда с sein"
+    },
+    {
+      "id": "de-q077",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Wir haben den ganzen Abend laut ___ (lachen).",
+      "correctAnswer": "gelacht",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "lachen → gelacht"
+    },
+    {
+      "id": "de-q078",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Er hat das Problem sofort ___ (verstehen).",
+      "correctAnswer": "verstanden",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "verstehen → verstanden"
+    },
+    {
+      "id": "de-q079",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Ich bin vor einer Stunde im Büro ___ (ankommen).",
+      "correctAnswer": "angekommen",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "ankommen → angekommen (с sein)"
+    },
+    {
+      "id": "de-q080",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Tenses · Perfekt",
+      "type": "fill-blank",
+      "prompt": "Впишите правильный вспомогательный глагол или Partizip II:",
+      "sentence": "Sie hat die Rechnung sofort ___ (bezahlen).",
+      "correctAnswer": "bezahlt",
+      "hint": "Обратите внимание на движение/состояние (sein) и приставку.",
+      "explanation": "bezahlen → bezahlt (без ge-)"
+    },
+    {
+      "id": "de-q081",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
       "type": "multiple-choice",
-      "prompt": "Выберите правильную форму (Wohin?):",
-      "sentence": "Ich stelle die Lampe neben ___ Sofa.",
-      "options": ["dem", "das", "der", "den"],
-      "correctAnswer": "das",
-      "hint": "stellen обозначает направление движения (Wohin?).",
-      "explanation": "Направление (Wohin?) требует Akkusativ: das Sofa → das Sofa."
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "aber",
+        "trotzdem",
+        "weil",
+        "deshalb"
+      ],
+      "correctAnswer": "weil",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "weil вводит причину и отправляет глагол в конец.",
+      "sentence": "Ich lerne jeden Tag Deutsch, ___ ich in Wien arbeiten möchte."
     },
     {
-      "id": "de-q10",
+      "id": "de-q082",
       "language": "DE",
-      "trackIds": ["goethe", "telc"],
-      "level": "B2",
-      "category": "Präteritum",
-      "type": "error-correction",
-      "prompt": "Исправьте форму модального глагола können в Präteritum:",
-      "sentence": "Gestern kannte ich leider nicht kommen.",
-      "correctAnswer": "konnte",
-      "acceptedAnswers": ["gestern konnte ich leider nicht kommen"],
-      "hint": "kannte — это от kennen (знать).",
-      "explanation": "От können (мочь) форма Präteritum — konnte."
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "weil",
+        "obwohl",
+        "trotzdem",
+        "damit"
+      ],
+      "correctAnswer": "trotzdem",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "trotzdem — наречие-связка (уступка) на позиции 1.",
+      "sentence": "Es regnet stark, ___ gehe ich ohne Schirm spazieren."
+    },
+    {
+      "id": "de-q083",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "Trotzdem",
+        "Deshalb",
+        "Weil",
+        "Obwohl"
+      ],
+      "correctAnswer": "Obwohl",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "Obwohl — подчинительный союз уступки.",
+      "sentence": "___ es sehr kalt war, haben wir draußen gefrühstückt."
+    },
+    {
+      "id": "de-q084",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "weil",
+        "als",
+        "obwohl",
+        "damit"
+      ],
+      "correctAnswer": "damit",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "damit выражает цель.",
+      "sentence": "Ich nehme ein Taxi, ___ ich nicht zu spät komme."
+    },
+    {
+      "id": "de-q085",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "dass",
+        "deshalb",
+        "weil",
+        "obwohl"
+      ],
+      "correctAnswer": "deshalb",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "deshalb выражает следствие; глагол сразу после него.",
+      "sentence": "Der Zug hatte Verspätung, ___ habe ich den Termin verpasst."
+    },
+    {
+      "id": "de-q086",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "Während",
+        "Seitdem",
+        "Wenn",
+        "Als"
+      ],
+      "correctAnswer": "Als",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "Als — для однократного события/периода в прошлом.",
+      "sentence": "___ ich ein Kind war, wohnten wir auf dem Land."
+    },
+    {
+      "id": "de-q087",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "wenn",
+        "als",
+        "nachdem",
+        "ob"
+      ],
+      "correctAnswer": "wenn",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "wenn — для повторяющихся событий и настоящего/будущего.",
+      "sentence": "Immer ___ ich Zeit habe, lese ich deutsche Zeitungen."
+    },
+    {
+      "id": "de-q088",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "Nachdem",
+        "Weil",
+        "Bevor",
+        "Während"
+      ],
+      "correctAnswer": "Nachdem",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "Nachdem + Plusquamperfekt → прошедшее действие.",
+      "sentence": "___ ich gegessen hatte, räumte ich die Küche auf."
+    },
+    {
+      "id": "de-q089",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "dass",
+        "wenn",
+        "ob",
+        "weil"
+      ],
+      "correctAnswer": "ob",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "ob = «ли» в косвенном вопросе.",
+      "sentence": "Ich weiß noch nicht, ___ ich am Samstag kommen kann."
+    },
+    {
+      "id": "de-q090",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "Bevor",
+        "Während",
+        "Seitdem",
+        "Nachdem"
+      ],
+      "correctAnswer": "Während",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "Während — одновременность двух действий.",
+      "sentence": "___ ich koche, hört mein Mann einen Podcast."
+    },
+    {
+      "id": "de-q091",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "Bevor",
+        "Seitdem",
+        "Obwohl",
+        "Damit"
+      ],
+      "correctAnswer": "Seitdem",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "Seitdem = с тех пор как.",
+      "sentence": "___ ich nach Deutschland gezogen bin, fahre ich oft Zug."
+    },
+    {
+      "id": "de-q092",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "sodass",
+        "ob",
+        "während",
+        "trotzdem"
+      ],
+      "correctAnswer": "sodass",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "sodass = так что (следствие).",
+      "sentence": "Du solltest lernen, ___ du die Prüfung sicher bestehst."
+    },
+    {
+      "id": "de-q093",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "trotzdem",
+        "deshalb",
+        "obwohl",
+        "falls"
+      ],
+      "correctAnswer": "falls",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "falls = в случае если.",
+      "sentence": "Wir fahren an den See, ___ die Sonne scheint."
+    },
+    {
+      "id": "de-q094",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "ob",
+        "bevor",
+        "denn",
+        "nachdem"
+      ],
+      "correctAnswer": "bevor",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "bevor = прежде чем.",
+      "sentence": "Ruf mich an, ___ du aus dem Büro gehst!"
+    },
+    {
+      "id": "de-q095",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Konnektoren",
+      "type": "multiple-choice",
+      "prompt": "Выберите подходящий союз или наречие-связку:",
+      "options": [
+        "entweder",
+        "nicht",
+        "sowohl",
+        "weder"
+      ],
+      "correctAnswer": "weder",
+      "hint": "Проверьте смысл (причина, уступка, цель, время) и позицию глагола.",
+      "explanation": "Парный союз: weder ... noch (ни ... ни).",
+      "sentence": "Ich trinke ___ Kaffee noch Tee am Abend."
+    },
+    {
+      "id": "de-q096",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "dem",
+        "den",
+        "dessen",
+        "der"
+      ],
+      "correctAnswer": "der",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Relativsatz: Nom. m (wer hat geholfen?) → der",
+      "sentence": "Das ist der Kollege, ___ mir gestern geholfen hat."
+    },
+    {
+      "id": "de-q097",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "des",
+        "der",
+        "den",
+        "dem"
+      ],
+      "correctAnswer": "den",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Relativsatz: Akk. m (was habe ich verloren?) → den",
+      "sentence": "Ich suche den Schlüssel, ___ ich verloren habe."
+    },
+    {
+      "id": "de-q098",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "deren",
+        "die",
+        "dessen",
+        "der"
+      ],
+      "correctAnswer": "deren",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Притяжательный Relativsatz для f → deren",
+      "sentence": "Die Frau, ___ Auto vor der Tür steht, ist unsere Nachbarin."
+    },
+    {
+      "id": "de-q099",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "die",
+        "deren",
+        "denen",
+        "dem"
+      ],
+      "correctAnswer": "denen",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "mit + Dat. Plural → denen",
+      "sentence": "Das sind die Freunde, mit ___ wir in den Urlaub fahren."
+    },
+    {
+      "id": "de-q100",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "dessen",
+        "der",
+        "den",
+        "dem"
+      ],
+      "correctAnswer": "dem",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "schicken + Dat. m → dem",
+      "sentence": "Der Mann, ___ ich die E-Mail geschickt habe, antwortet sofort."
+    },
+    {
+      "id": "de-q101",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "dem",
+        "deren",
+        "dessen",
+        "das"
+      ],
+      "correctAnswer": "dessen",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Притяжательный для n/m → dessen",
+      "sentence": "Das Buch, ___ Titel ich vergessen habe, war sehr spannend."
+    },
+    {
+      "id": "de-q102",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "war",
+        "wäre",
+        "würde sein",
+        "bin"
+      ],
+      "correctAnswer": "wäre",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Konjunktiv II от sein → wäre",
+      "sentence": "Wenn ich reich ___, würde ich ein Haus am Meer kaufen."
+    },
+    {
+      "id": "de-q103",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "Könnten",
+        "Können Sie bitte",
+        "Würden",
+        "Konnten"
+      ],
+      "correctAnswer": "Könnten",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Вежливая просьба: Könnten Sie ...?",
+      "sentence": "___ Sie mir bitte kurz das Fenster öffnen?"
+    },
+    {
+      "id": "de-q104",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "hatte",
+        "war",
+        "würde",
+        "werde"
+      ],
+      "correctAnswer": "würde",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Совет: An deiner Stelle würde ich ...",
+      "sentence": "An deiner Stelle ___ ich sofort zum Arzt gehen."
+    },
+    {
+      "id": "de-q105",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "hätte",
+        "hat",
+        "hatte",
+        "würde haben"
+      ],
+      "correctAnswer": "hätte",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Konjunktiv II от haben → hätte",
+      "sentence": "Er ___ gern einen besseren Job in seiner Stadt."
+    },
+    {
+      "id": "de-q106",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "wird",
+        "wurde",
+        "ist",
+        "hat"
+      ],
+      "correctAnswer": "wurde",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Passiv Präteritum → wurde + Partizip II",
+      "sentence": "Dieses Gebäude ___ vor zehn Jahren renoviert."
+    },
+    {
+      "id": "de-q107",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "haben",
+        "wird",
+        "werden",
+        "sind"
+      ],
+      "correctAnswer": "werden",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Passiv Präsens (Plural) → werden",
+      "sentence": "Die Pakete ___ jeden Morgen um acht Uhr geliefert."
+    },
+    {
+      "id": "de-q108",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "worden",
+        "werden",
+        "wurde",
+        "geworden"
+      ],
+      "correctAnswer": "worden",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Perfekt Passiv → Partizip II + worden",
+      "sentence": "Der Brief ist schon gestern abgeschickt ___."
+    },
+    {
+      "id": "de-q109",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "muss",
+        "darf",
+        "braucht",
+        "sollte nicht"
+      ],
+      "correctAnswer": "darf",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Запрет: nicht dürfen → darf",
+      "sentence": "Hier ___ man nicht rauchen."
+    },
+    {
+      "id": "de-q110",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "musst",
+        "willst",
+        "sollst",
+        "darfst"
+      ],
+      "correctAnswer": "musst",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Отсутствие необходимости: nicht müssen → musst",
+      "sentence": "Du ___ nicht kommen, wenn du müde bist."
+    },
+    {
+      "id": "de-q111",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "spannendes",
+        "spannende",
+        "spannenden",
+        "spannender"
+      ],
+      "correctAnswer": "spannender",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Неопределенный артикль ein (Nom. m) → -er",
+      "sentence": "Das ist ein ___ Film für den Freitagabend."
+    },
+    {
+      "id": "de-q112",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "schwarzer",
+        "schwarzes",
+        "schwarzem",
+        "schwarzen"
+      ],
+      "correctAnswer": "schwarzen",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Без артикля (Akk. m) → -en",
+      "sentence": "Ich trinke morgens gern ___ Kaffee."
+    },
+    {
+      "id": "de-q113",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "ruhigen",
+        "ruhige",
+        "ruhiger",
+        "ruhiges"
+      ],
+      "correctAnswer": "ruhigen",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "После einer (Dat. f) → -en",
+      "sentence": "Wir wohnen in einer ___ Straße im Zentrum."
+    },
+    {
+      "id": "de-q114",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "ein",
+        "einen",
+        "einer",
+        "einem"
+      ],
+      "correctAnswer": "ein",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Handy — средний род (das), Akk. → ein",
+      "sentence": "Er hat sich gestern ___ neues Handy gekauft."
+    },
+    {
+      "id": "de-q115",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "am",
+        "auf",
+        "im",
+        "ins"
+      ],
+      "correctAnswer": "im",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Wo? in + dem = im",
+      "sentence": "Die Kinder spielen gerade ___ Garten."
+    },
+    {
+      "id": "de-q116",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "am",
+        "im",
+        "ins",
+        "bei"
+      ],
+      "correctAnswer": "ins",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Wohin? in + das = ins",
+      "sentence": "Am Samstag gehen wir zusammen ___ Kino."
+    },
+    {
+      "id": "de-q117",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "am",
+        "im",
+        "zu",
+        "um"
+      ],
+      "correctAnswer": "am",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Дни недели: am Montag",
+      "sentence": "Mein Termin ist genau ___ Montag um zehn."
+    },
+    {
+      "id": "de-q118",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "um",
+        "am",
+        "im",
+        "in den"
+      ],
+      "correctAnswer": "im",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Месяцы: im September",
+      "sentence": "Der Kurs beginnt ___ September."
+    },
+    {
+      "id": "de-q119",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "oder",
+        "als",
+        "wie",
+        "dann"
+      ],
+      "correctAnswer": "als",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Сравнительная степень lieber → als",
+      "sentence": "Ich arbeite lieber hier ___ in der lauten Fabrik."
+    },
+    {
+      "id": "de-q120",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "wie",
+        "so",
+        "denn",
+        "als"
+      ],
+      "correctAnswer": "wie",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Равное сравнение genauso ... wie",
+      "sentence": "Der Zug ist genauso schnell ___ das Auto."
+    },
+    {
+      "id": "de-q121",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "zu",
+        "mit",
+        "damit",
+        "für"
+      ],
+      "correctAnswer": "zu",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Конструкция цели: um ... zu + Infinitiv",
+      "sentence": "Er hat keine Zeit, um ins Kino ___ gehen."
+    },
+    {
+      "id": "de-q122",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "zu",
+        "um",
+        "mit",
+        "dass"
+      ],
+      "correctAnswer": "zu",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "ohne ... zu + Infinitiv",
+      "sentence": "Ohne ___ fragen, nahm er meinen Laptop."
+    },
+    {
+      "id": "de-q123",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "auf",
+        "zu",
+        "um",
+        "für"
+      ],
+      "correctAnswer": "zu",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Простое дополнение с глаголом → zu + Infinitiv",
+      "sentence": "Wir vergessen oft, die Blumen ___ gießen."
+    },
+    {
+      "id": "de-q124",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "nach",
+        "bei",
+        "zu",
+        "in"
+      ],
+      "correctAnswer": "zu",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "К человеку (направление) → zu + Dat.",
+      "sentence": "Sie fährt morgen ___ ihrer Tante nach Graz."
+    },
+    {
+      "id": "de-q125",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму:",
+      "options": [
+        "nach",
+        "zu",
+        "in",
+        "auf"
+      ],
+      "correctAnswer": "nach",
+      "hint": "Проверьте род, падеж, наклонение или предлог.",
+      "explanation": "Страна без артикля → nach Spanien",
+      "sentence": "Wir fliegen im August ___ Spanien."
+    },
+    {
+      "id": "de-q126",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "verschieben",
+        "empfehlen",
+        "beweisen",
+        "abschließen"
+      ],
+      "correctAnswer": "verschieben",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "verschieben — переносить срок",
+      "sentence": "Ich muss meinen Zahnarzttermin leider auf nächste Woche ___."
+    },
+    {
+      "id": "de-q127",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Verspätung",
+        "Laufzeit",
+        "Erlaubnis",
+        "Wahl"
+      ],
+      "correctAnswer": "Laufzeit",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Laufzeit — срок действия договора",
+      "sentence": "Die ___ des Vertrags beginnt am ersten Mai."
+    },
+    {
+      "id": "de-q128",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Lebenslauf",
+        "Fahrplan",
+        "Führerschein",
+        "Einkauf"
+      ],
+      "correctAnswer": "Lebenslauf",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Lebenslauf — резюме",
+      "sentence": "Bitte schicken Sie mir Ihren ___ mit Foto bis Freitag."
+    },
+    {
+      "id": "de-q129",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "gefallen",
+        "vergessen",
+        "geblieben",
+        "gestiegen"
+      ],
+      "correctAnswer": "gestiegen",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "steigen — расти (цены)",
+      "sentence": "Die Miete in der Innenstadt ist in den letzten Jahren stark ___."
+    },
+    {
+      "id": "de-q130",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Gerät",
+        "Werkzeug",
+        "Gepäck",
+        "Medikament"
+      ],
+      "correctAnswer": "Medikament",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Medikament — лекарство",
+      "sentence": "Können Sie mir das Rezept für dieses ___ aufschreiben?"
+    },
+    {
+      "id": "de-q131",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Ermäßigung",
+        "Bewerbung",
+        "Anleitung",
+        "Verspätung"
+      ],
+      "correctAnswer": "Verspätung",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Verspätung — опоздание, задержка",
+      "sentence": "Wegen eines Sturms haben viele Flüge große ___."
+    },
+    {
+      "id": "de-q132",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Erfahrung",
+        "Verbindung",
+        "Ermäßigung",
+        "Einladung"
+      ],
+      "correctAnswer": "Ermäßigung",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Ermäßigung — скидка",
+      "sentence": "Studenten bekommen im Museum eine ___ von fünfzig Prozent."
+    },
+    {
+      "id": "de-q133",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Gleis",
+        "Ticket",
+        "Treppe",
+        "Koffer"
+      ],
+      "correctAnswer": "Gleis",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Gleis — железнодорожный путь/платформа",
+      "sentence": "Der Zug fährt heute ausnahmsweise von ___ 7 ab."
+    },
+    {
+      "id": "de-q134",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Rechnung",
+        "Garantie",
+        "Quittung",
+        "Werbung"
+      ],
+      "correctAnswer": "Garantie",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Garantie — гарантия",
+      "sentence": "Das Gerät hat eine zweijährige ___ vom Hersteller."
+    },
+    {
+      "id": "de-q135",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Reise",
+        "Wohnung",
+        "Stelle",
+        "Quittung"
+      ],
+      "correctAnswer": "Quittung",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Quittung — чек",
+      "sentence": "Haben Sie eine ___ für den Kauf? Sonst kann ich die Jacke nicht umtauschen."
+    },
+    {
+      "id": "de-q136",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Drucker",
+        "Aufzug",
+        "Heizkörper",
+        "Fernseher"
+      ],
+      "correctAnswer": "Heizkörper",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Heizkörper — батарея/обогреватель",
+      "sentence": "Mein ___ ist kaputt, deshalb kommt kein warmes Wasser."
+    },
+    {
+      "id": "de-q137",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Balkon",
+        "Keller",
+        "Parkplatz",
+        "Aufzug"
+      ],
+      "correctAnswer": "Aufzug",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Aufzug — лифт",
+      "sentence": "Der ___ ist außer Betrieb, wir müssen die Treppe nehmen."
+    },
+    {
+      "id": "de-q138",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "ausruhen",
+        "anmelden",
+        "umziehen",
+        "beschweren"
+      ],
+      "correctAnswer": "anmelden",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "sich anmelden — прописаться/зарегистрироваться",
+      "sentence": "Nach dem Umzug müssen wir uns beim Einwohnermeldeamt ___."
+    },
+    {
+      "id": "de-q139",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Prüfungen",
+        "Arbeitszeiten",
+        "Urlaube",
+        "Pausenräume"
+      ],
+      "correctAnswer": "Arbeitszeiten",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Arbeitszeiten — рабочие часы",
+      "sentence": "Die Firma bietet flexible ___ und Homeoffice an."
+    },
+    {
+      "id": "de-q140",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "mieten",
+        "beachten",
+        "verlieren",
+        "kündigen"
+      ],
+      "correctAnswer": "beachten",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "beachten — соблюдать, учитывать",
+      "sentence": "Es ist wichtig, die Mülltrennung im Alltag zu ___."
+    },
+    {
+      "id": "de-q141",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "speichern",
+        "übersetzen",
+        "kündigen",
+        "gründen"
+      ],
+      "correctAnswer": "kündigen",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "kündigen — расторгнуть договор/уволиться",
+      "sentence": "Leider muss ich meine Wohnung zum Ende des Monats ___."
+    },
+    {
+      "id": "de-q142",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Anleitung",
+        "Rechnung",
+        "Ausstellung",
+        "Nachricht"
+      ],
+      "correctAnswer": "Anleitung",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Anleitung — инструкция",
+      "sentence": "Bevor du das Programm installierst, lies bitte die ___."
+    },
+    {
+      "id": "de-q143",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Fachkraft",
+        "Freizeit",
+        "Mahlzeit",
+        "Landschaft"
+      ],
+      "correctAnswer": "Fachkraft",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Fachkraft — специалист",
+      "sentence": "Unsere Abteilung sucht ab sofort eine ___ für Vollzeit."
+    },
+    {
+      "id": "de-q144",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Ausweis",
+        "Vertrag",
+        "Konto",
+        "Angebot"
+      ],
+      "correctAnswer": "Angebot",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "im Angebot — по акции/скидке",
+      "sentence": "Im Supermarkt gibt es diese Woche frisches Obst im ___."
+    },
+    {
+      "id": "de-q145",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Bahnhof",
+        "Schrank",
+        "Internet",
+        "Kalender"
+      ],
+      "correctAnswer": "Internet",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "im Internet — в интернете",
+      "sentence": "Um Geld zu sparen, vergleichen wir die Preise im ___."
+    },
+    {
+      "id": "de-q146",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "buchen",
+        "putzen",
+        "speichern",
+        "liefern"
+      ],
+      "correctAnswer": "speichern",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "speichern — сохранить файл",
+      "sentence": "Bitte ___ Sie die Datei zuerst auf Ihrem Computer."
+    },
+    {
+      "id": "de-q147",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "nervös",
+        "laut",
+        "sachlich",
+        "leer"
+      ],
+      "correctAnswer": "sachlich",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "sachlich — по делу, объективно",
+      "sentence": "Er hat das Problem ruhig und ___ gelöst."
+    },
+    {
+      "id": "de-q148",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Zugverbindung",
+        "Schulaufgabe",
+        "Wetterlage",
+        "Hausarbeit"
+      ],
+      "correctAnswer": "Zugverbindung",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Zugverbindung — железнодорожное сообщение",
+      "sentence": "Die ___ zwischen den zwei Städten dauert nur eine Stunde."
+    },
+    {
+      "id": "de-q149",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "kochen",
+        "empfangen",
+        "bezahlen",
+        "informieren"
+      ],
+      "correctAnswer": "informieren",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "informieren — информировать",
+      "sentence": "Wir müssen alle Gäste rechtzeitig über die Änderung ___."
+    },
+    {
+      "id": "de-q150",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Schirm",
+        "Mantel",
+        "Helm",
+        "Koffer"
+      ],
+      "correctAnswer": "Helm",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Helm — шлем",
+      "sentence": "Sie trägt immer einen ___, wenn sie mit dem Fahrrad fährt."
+    },
+    {
+      "id": "de-q151",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "kurzen",
+        "lauten",
+        "hellen",
+        "ruhigen"
+      ],
+      "correctAnswer": "lauten",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "laut — громкий",
+      "sentence": "Die Nachbarn haben sich wegen der ___ Musik beschwert."
+    },
+    {
+      "id": "de-q152",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Einkaufsliste",
+        "Fahrtkarte",
+        "Berufserfahrung",
+        "Hausordnung"
+      ],
+      "correctAnswer": "Berufserfahrung",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Berufserfahrung — опыт работы",
+      "sentence": "Nach dem Studium möchte er ___ im Ausland sammeln."
+    },
+    {
+      "id": "de-q153",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Teppich",
+        "Löffel",
+        "Ausweis",
+        "Spiegel"
+      ],
+      "correctAnswer": "Ausweis",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Ausweis — удостоверение личности",
+      "sentence": "Am Schalter müssen Sie Ihren gültigen ___ zeigen."
+    },
+    {
+      "id": "de-q154",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Lied",
+        "Konto",
+        "Heft",
+        "Zimmer"
+      ],
+      "correctAnswer": "Konto",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "ein Konto eröffnen — открыть счет",
+      "sentence": "Er möchte ein neues ___ bei dieser Bank eröffnen."
+    },
+    {
+      "id": "de-q155",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Preis",
+        "Takt",
+        "Grund",
+        "Platz"
+      ],
+      "correctAnswer": "Takt",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "im Zehn-Minuten-Takt — каждые 10 минут",
+      "sentence": "Die Straßenbahn fährt im Zehn-Minuten-___."
+    },
+    {
+      "id": "de-q156",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "geben",
+        "treffen",
+        "halten",
+        "machen"
+      ],
+      "correctAnswer": "treffen",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "eine Entscheidung treffen — принять решение",
+      "sentence": "Wir müssen bis Freitag eine wichtige Entscheidung ___."
+    },
+    {
+      "id": "de-q157",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "spielen",
+        "stehen",
+        "nehmen",
+        "setzen"
+      ],
+      "correctAnswer": "spielen",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "eine Rolle spielen — играть роль",
+      "sentence": "Sport und Schlaf ___ eine große Rolle für die Gesundheit."
+    },
+    {
+      "id": "de-q158",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "geben",
+        "stellen",
+        "nehmen",
+        "treffen"
+      ],
+      "correctAnswer": "geben",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "einen Rat geben — дать совет",
+      "sentence": "Können Sie mir bitte einen kurzen Rat ___?"
+    },
+    {
+      "id": "de-q159",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "führen",
+        "ziehen",
+        "machen",
+        "stellen"
+      ],
+      "correctAnswer": "stellen",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "eine Frage stellen — задать вопрос",
+      "sentence": "Er möchte heute eine Frage zum Vertrag ___."
+    },
+    {
+      "id": "de-q160",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "nehmen",
+        "bringen",
+        "ziehen",
+        "legen"
+      ],
+      "correctAnswer": "ziehen",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "in Betracht ziehen — рассмотреть/учесть",
+      "sentence": "Wir sollten diese Lösung auch in Betracht ___."
+    },
+    {
+      "id": "de-q161",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "halten",
+        "machen",
+        "geben",
+        "führen"
+      ],
+      "correctAnswer": "halten",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "eine Rede halten — произнести речь",
+      "sentence": "Die Direktorin wird morgen eine lange Rede ___."
+    },
+    {
+      "id": "de-q162",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Platz",
+        "Rücksicht",
+        "Abschied",
+        "Teil"
+      ],
+      "correctAnswer": "Rücksicht",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Rücksicht nehmen auf — проявлять уважение/внимание",
+      "sentence": "Bitte nehmen Sie ___ auf den älteren Fahrgast!"
+    },
+    {
+      "id": "de-q163",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Sitz",
+        "Platz",
+        "Raum",
+        "Stuhl"
+      ],
+      "correctAnswer": "Platz",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Platz nehmen — садиться",
+      "sentence": "Vielen Dank, dass Sie heute hier ___ nehmen."
+    },
+    {
+      "id": "de-q164",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "gezogen",
+        "gestellt",
+        "gemacht",
+        "geleistet"
+      ],
+      "correctAnswer": "geleistet",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Hilfe leisten — оказать помощь",
+      "sentence": "Er hat mir bei der Arbeit große Hilfe ___."
+    },
+    {
+      "id": "de-q165",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "stellen",
+        "führen",
+        "geben",
+        "machen"
+      ],
+      "correctAnswer": "führen",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "ein Gespräch führen — вести беседу",
+      "sentence": "Wir müssen endlich das Gespräch mit dem Vermieter ___."
+    },
+    {
+      "id": "de-q166",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "gespielt",
+        "gezogen",
+        "gemacht",
+        "gestellt"
+      ],
+      "correctAnswer": "gemacht",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "einen Eindruck machen — произвести впечатление",
+      "sentence": "Die Firma hat einen guten Eindruck auf mich ___."
+    },
+    {
+      "id": "de-q167",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "teil",
+        "auf",
+        "mit",
+        "an"
+      ],
+      "correctAnswer": "teil",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "teilnehmen — принимать участие",
+      "sentence": "Ich nehme morgen an dem Workshop ___."
+    },
+    {
+      "id": "de-q168",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "Aufgabe",
+        "Pause",
+        "Rechnung",
+        "Diskussion"
+      ],
+      "correctAnswer": "Diskussion",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "zur Diskussion stehen — обсуждаться",
+      "sentence": "Das Thema steht heute nicht zur ___."
+    },
+    {
+      "id": "de-q169",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "gegeben",
+        "gemacht",
+        "gehalten",
+        "gestellt"
+      ],
+      "correctAnswer": "gemacht",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "einen Ausflug machen — съездить на экскурсию",
+      "sentence": "Wir haben gestern einen schönen Ausflug ___."
+    },
+    {
+      "id": "de-q170",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Vocabulary · Wortschatz",
+      "type": "multiple-choice",
+      "prompt": "Выберите наиболее подходящее слово по смыслу:",
+      "options": [
+        "gemacht",
+        "gehalten",
+        "gestellt",
+        "übernommen"
+      ],
+      "correctAnswer": "übernommen",
+      "hint": "Уровень Goethe / ÖSD / Telc B1.",
+      "explanation": "Verantwortung übernehmen — взять ответственность",
+      "sentence": "Er hat sofort die Verantwortung für den Fehler ___."
+    },
+    {
+      "id": "de-q171",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Несмотря на то что идет дождь...",
+      "correctAnswer": "Obwohl es regnet...",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Obwohl + Nebensatz (глагол в конце).",
+      "options": [
+        "Weil es regnet...",
+        "Trotzdem es regnet...",
+        "Obwohl es regnet...",
+        "Damit es regnet..."
+      ]
+    },
+    {
+      "id": "de-q172",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Поэтому я остаюсь дома.",
+      "correctAnswer": "Deshalb bleibe ich zu Hause.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "После deshalb сразу идет глагол.",
+      "options": [
+        "Weil bleibe ich zu Hause.",
+        "Trotzdem bleibe ich zu Hause.",
+        "Deshalb ich bleibe zu Hause.",
+        "Deshalb bleibe ich zu Hause."
+      ]
+    },
+    {
+      "id": "de-q173",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Я с нетерпением жду отпуска.",
+      "correctAnswer": "Ich freue mich auf den Urlaub.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "sich freuen auf — ожидание будущего.",
+      "options": [
+        "Ich warte für den Urlaub.",
+        "Ich denke an den Urlaub.",
+        "Ich freue mich auf den Urlaub.",
+        "Ich freue mich über den Urlaub."
+      ]
+    },
+    {
+      "id": "de-q174",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Принять решение",
+      "correctAnswer": "eine Entscheidung treffen",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Устойчивая Nomen-Verb-Verbindung.",
+      "options": [
+        "eine Entscheidung machen",
+        "eine Entscheidung stellen",
+        "eine Entscheidung treffen",
+        "eine Entscheidung geben"
+      ]
+    },
+    {
+      "id": "de-q175",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "У меня нет времени, потому что я много работаю.",
+      "correctAnswer": "Ich habe keine Zeit, weil ich viel arbeite.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "weil отправляет arbeite в конец.",
+      "options": [
+        "Ich habe keine Zeit, trotzdem ich viel arbeite.",
+        "Ich habe keine Zeit, weil ich arbeite viel.",
+        "Ich habe keine Zeit, weil ich viel arbeite.",
+        "Ich habe keine Zeit, denn ich viel arbeite."
+      ]
+    },
+    {
+      "id": "de-q176",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Я бы охотно поехал в Берлин.",
+      "correctAnswer": "Ich würde gern nach Berlin fahren.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "würde gern + Infinitiv (Konjunktiv II).",
+      "options": [
+        "Ich würde gern nach Berlin fahren.",
+        "Ich wollte gern nach Berlin gefahren.",
+        "Ich werde gern nach Berlin fahren.",
+        "Ich fahre gern nach Berlin."
+      ]
+    },
+    {
+      "id": "de-q177",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Записаться на прием к врачу",
+      "correctAnswer": "einen Termin vereinbaren",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "einen Termin vereinbaren / ausmachen.",
+      "options": [
+        "einen Termin sitzen",
+        "einen Termin vereinbaren",
+        "einen Termin lernen",
+        "einen Termin kaufen"
+      ]
+    },
+    {
+      "id": "de-q178",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Мне нужно перенести встречу.",
+      "correctAnswer": "Ich muss das Treffen verschieben.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "verschieben — переносить срок.",
+      "options": [
+        "Ich muss das Treffen vergessen.",
+        "Ich muss das Treffen verschieben.",
+        "Ich muss das Treffen bestellen.",
+        "Ich muss das Treffen schließen."
+      ]
+    },
+    {
+      "id": "de-q179",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "К сожалению, я опоздаю на 15 минут.",
+      "correctAnswer": "Leider verspäte ich mich um 15 Minuten.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "sich verspäten um + Akk.",
+      "options": [
+        "Leider verspäte ich mich um 15 Minuten.",
+        "Leider verspäte ich mich für 15 Minuten.",
+        "Leider ich verspäte mich.",
+        "Leider bin ich 15 Minuten spät."
+      ]
+    },
+    {
+      "id": "de-q180",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Участвовать в курсе",
+      "correctAnswer": "an einem Kurs teilnehmen",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "teilnehmen an + Dat.",
+      "options": [
+        "mit einem Kurs teilnehmen",
+        "an einem Kurs teilnehmen",
+        "in einem Kurs teilnehmen",
+        "für einen Kurs teilnehmen"
+      ]
+    },
+    {
+      "id": "de-q181",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Он интересуется спортом.",
+      "correctAnswer": "Er interessiert sich für Sport.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "sich interessieren für + Akk.",
+      "options": [
+        "Er interessiert sich mit Sport.",
+        "Er interessiert sich an Sport.",
+        "Er interessiert sich über Sport.",
+        "Er interessiert sich für Sport."
+      ]
+    },
+    {
+      "id": "de-q182",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Это зависит от цены.",
+      "correctAnswer": "Das hängt vom Preis ab.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "abhängen von + Dat.",
+      "options": [
+        "Das hängt am Preis ab.",
+        "Das hängt vom Preis ab.",
+        "Das hängt über den Preis ab.",
+        "Das hängt mit dem Preis ab."
+      ]
+    },
+    {
+      "id": "de-q183",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "По моему мнению...",
+      "correctAnswer": "Meiner Meinung nach...",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Meiner Meinung nach (Dativ).",
+      "options": [
+        "Meiner Meinung nach...",
+        "Nach meiner Meinung nach...",
+        "Zu meiner Meinung...",
+        "In meiner Meinung..."
+      ]
+    },
+    {
+      "id": "de-q184",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "С одной стороны — с другой стороны",
+      "correctAnswer": "einerseits — andererseits",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Парная связка контраста.",
+      "options": [
+        "einerseits — andererseits",
+        "entweder — oder",
+        "sowohl — als auch",
+        "erstens — letztens"
+      ]
+    },
+    {
+      "id": "de-q185",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Помогать с переездом",
+      "correctAnswer": "beim Umzug helfen",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "helfen bei + Dat. (bei + dem = beim).",
+      "options": [
+        "beim Umzug helfen",
+        "an den Umzug helfen",
+        "über den Umzug helfen",
+        "für den Umzug helfen"
+      ]
+    },
+    {
+      "id": "de-q186",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Одолжить другу книгу",
+      "correctAnswer": "einem Freund ein Buch leihen",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "leihen + Dat. (кому) + Akk. (что).",
+      "options": [
+        "einem Freund ein Buch leihen",
+        "einen Freund ein Buch leihen",
+        "bei einem Freund ein Buch leihen",
+        "ein Freund ein Buch leihen"
+      ]
+    },
+    {
+      "id": "de-q187",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Соблюдать правила",
+      "correctAnswer": "die Regeln beachten",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "beachten / einhalten.",
+      "options": [
+        "die Regeln beachten",
+        "die Regeln kündigen",
+        "die Regeln mieten",
+        "die Regeln verlieren"
+      ]
+    },
+    {
+      "id": "de-q188",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Вчера я ездил в Вену.",
+      "correctAnswer": "Gestern bin ich nach Wien gefahren.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Perfekt с sein для fahren.",
+      "options": [
+        "Gestern bin ich nach Wien gefahren.",
+        "Gestern war ich nach Wien gefahren.",
+        "Gestern bin ich zu Wien gefahren.",
+        "Gestern habe ich nach Wien gefahren."
+      ]
+    },
+    {
+      "id": "de-q189",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Расторгнуть договор",
+      "correctAnswer": "einen Vertrag kündigen",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "kündigen — расторгать договор.",
+      "options": [
+        "einen Vertrag kündigen",
+        "einen Vertrag treffen",
+        "einen Vertrag gründen",
+        "einen Vertrag öffnen"
+      ]
+    },
+    {
+      "id": "de-q190",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Поздравляю с днем рождения!",
+      "correctAnswer": "Herzlichen Glückwunsch zum Geburtstag!",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Устойчивое поздравление: zum Geburtstag.",
+      "options": [
+        "Herzlichen Glückwunsch zum Geburtstag!",
+        "Viel Glück zu dem Geburtstag!",
+        "Schöne Glückwünsche an Geburtstag!",
+        "Herzlichen Glückwunsch für Geburtstag!"
+      ]
+    },
+    {
+      "id": "de-q191",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Мне очень понравилось в Гамбурге.",
+      "correctAnswer": "Es hat mir in Hamburg sehr gefallen.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "gefallen + Dat. (mir).",
+      "options": [
+        "Ich habe in Hamburg sehr gefallen.",
+        "Es hat mir in Hamburg sehr gefallen.",
+        "Es gefiel mich in Hamburg.",
+        "Mir war in Hamburg sehr gefallen."
+      ]
+    },
+    {
+      "id": "de-q192",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Заботиться о детях",
+      "correctAnswer": "sich um die Kinder kümmern",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "sich kümmern um + Akk.",
+      "options": [
+        "sich um die Kinder kümmern",
+        "sich über die Kinder kümmern",
+        "sich an die Kinder kümmern",
+        "sich für die Kinder kümmern"
+      ]
+    },
+    {
+      "id": "de-q193",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Тем не менее я пойду туда.",
+      "correctAnswer": "Trotzdem gehe ich dorthin.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Trotzdem на 1 позиции + глагол на 2.",
+      "options": [
+        "Trotzdem gehe ich dorthin.",
+        "Trotzdem ich gehe dorthin.",
+        "Obwohl gehe ich dorthin.",
+        "Weil gehe ich dorthin."
+      ]
+    },
+    {
+      "id": "de-q194",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Подать заявку на работу",
+      "correctAnswer": "sich um eine Stelle bewerben",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "sich bewerben um + Akk.",
+      "options": [
+        "sich an eine Stelle bewerben",
+        "sich für eine Arbeit nehmen",
+        "sich mit einer Stelle anmelden",
+        "sich um eine Stelle bewerben"
+      ]
+    },
+    {
+      "id": "de-q195",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Я уверен, что это сработает.",
+      "correctAnswer": "Ich bin sicher, dass es klappt.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "dass + глагол в конце.",
+      "options": [
+        "Ich bin sicher, dass klappt es.",
+        "Ich bin sicher, weil es klappt.",
+        "Ich bin sicher, ob es klappt.",
+        "Ich bin sicher, dass es klappt."
+      ]
+    },
+    {
+      "id": "de-q196",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Забыл, где положил ключи.",
+      "correctAnswer": "Ich habe vergessen, wo ich die Schlüssel hingelegt habe.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Косвенный вопрос — глагол в конце.",
+      "options": [
+        "Ich habe vergessen, wo die Schlüssel ich gelegt.",
+        "Ich habe vergessen, wo ich die Schlüssel hingelegt habe.",
+        "Ich habe vergessen, wo habe ich die Schlüssel gelegt.",
+        "Ich bin vergessen, wo ich die Schlüssel hingelegt habe."
+      ]
+    },
+    {
+      "id": "de-q197",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Это занимает около получаса.",
+      "correctAnswer": "Das dauert ungefähr eine halbe Stunde.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "dauern — длиться, занимать время.",
+      "options": [
+        "Das nimmt ungefähr eine halbe Stunde.",
+        "Das wartet ungefähr eine halbe Stunde.",
+        "Das bleibt ungefähr eine halbe Stunde.",
+        "Das dauert ungefähr eine halbe Stunde."
+      ]
+    },
+    {
+      "id": "de-q198",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Какое у тебя хобби?",
+      "correctAnswer": "Was ist dein Hobby?",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Was ist ...?",
+      "options": [
+        "Wo ist dein Hobby?",
+        "Wie ist dein Hobby?",
+        "Was ist dein Hobby?",
+        "Wer ist dein Hobby?"
+      ]
+    },
+    {
+      "id": "de-q199",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Поскольку я болен, я не могу прийти.",
+      "correctAnswer": "Da ich krank bin, kann ich nicht kommen.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Verb-Verb: bin, kann.",
+      "options": [
+        "Da ich krank bin, ich kann nicht kommen.",
+        "Da ich krank bin, kann ich nicht kommen.",
+        "Weil ich bin krank, kann ich nicht kommen.",
+        "Da ich bin krank, kann ich nicht kommen."
+      ]
+    },
+    {
+      "id": "de-q200",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Проверить счет",
+      "correctAnswer": "die Rechnung prüfen",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "prüfen — проверять.",
+      "options": [
+        "die Rechnung prüfen",
+        "die Rechnung schlafen",
+        "die Rechnung kochen",
+        "die Rechnung reisen"
+      ]
+    },
+    {
+      "id": "de-q201",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Стать дороже",
+      "correctAnswer": "teurer werden",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "werden + Komparativ.",
+      "options": [
+        "teurer machen",
+        "teurer gehen",
+        "teurer bleiben",
+        "teurer werden"
+      ]
+    },
+    {
+      "id": "de-q202",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Обратить внимание на детали",
+      "correctAnswer": "auf die Details achten",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "achten auf + Akk.",
+      "options": [
+        "für die Details achten",
+        "an die Details achten",
+        "auf die Details achten",
+        "über die Details achten"
+      ]
+    },
+    {
+      "id": "de-q203",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Прежде чем мы начнем...",
+      "correctAnswer": "Bevor wir anfangen...",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Bevor — прежде чем.",
+      "options": [
+        "Trotzdem wir anfangen...",
+        "Nachdem wir anfangen...",
+        "Bevor wir anfangen...",
+        "Deshalb wir anfangen..."
+      ]
+    },
+    {
+      "id": "de-q204",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "У меня болит голова.",
+      "correctAnswer": "Ich habe Kopfschmerzen.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "haben + Schmerzen.",
+      "options": [
+        "Ich mache Kopfschmerzen.",
+        "Mir sind Kopfschmerzen.",
+        "Ich bin Kopfschmerzen.",
+        "Ich habe Kopfschmerzen."
+      ]
+    },
+    {
+      "id": "de-q205",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Выберите точный перевод (RU → DE):",
+      "sentence": "Спасибо за быстрый ответ.",
+      "correctAnswer": "Vielen Dank für die schnelle Antwort.",
+      "hint": "Обратите внимание на порядок слов и предлог.",
+      "explanation": "Vielen Dank für + Akk.",
+      "options": [
+        "Vielen Dank für die schnelle Antwort.",
+        "Vielen Dank über die schnelle Antwort.",
+        "Vielen Dank um die schnelle Antwort.",
+        "Vielen Dank mit der schnellen Antwort."
+      ]
+    },
+    {
+      "id": "de-q206",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "ждать автобус (глагол + предлог + артикль + сущ.)",
+      "correctAnswer": "auf den Bus warten",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "warten auf + Akk.",
+      "acceptedAnswers": [
+        "warten auf den Bus"
+      ]
+    },
+    {
+      "id": "de-q207",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "мечтать о море (глагол + предлог)",
+      "correctAnswer": "vom Meer träumen",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "träumen von + Dat.",
+      "acceptedAnswers": [
+        "von dem Meer träumen"
+      ]
+    },
+    {
+      "id": "de-q208",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "к сожалению (1 слово)",
+      "correctAnswer": "leider",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "leider"
+    },
+    {
+      "id": "de-q209",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "поэтому (1 слово, союзное наречие)",
+      "correctAnswer": "deshalb",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "deshalb / deswegen / darum",
+      "acceptedAnswers": [
+        "deswegen",
+        "darum"
+      ]
+    },
+    {
+      "id": "de-q210",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "несмотря на это (1 слово, наречие)",
+      "correctAnswer": "trotzdem",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "trotzdem"
+    },
+    {
+      "id": "de-q211",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "пожалуйста (в просьбе или в ответ на спасибо)",
+      "correctAnswer": "bitte",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "bitte"
+    },
+    {
+      "id": "de-q212",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "согласовать встречу (3 слова, инфинитив)",
+      "correctAnswer": "einen Termin vereinbaren",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "einen Termin vereinbaren",
+      "acceptedAnswers": [
+        "einen Termin ausmachen"
+      ]
+    },
+    {
+      "id": "de-q213",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "принимать участие (1 слово с отделяемой приставкой)",
+      "correctAnswer": "teilnehmen",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "teilnehmen"
+    },
+    {
+      "id": "de-q214",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "скидка (1 слово, с артиклем die)",
+      "correctAnswer": "die Ermäßigung",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "die Ermäßigung / der Rabatt",
+      "acceptedAnswers": [
+        "Ermäßigung",
+        "der Rabatt"
+      ]
+    },
+    {
+      "id": "de-q215",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "резюме (1 слово, без артикля)",
+      "correctAnswer": "Lebenslauf",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "der Lebenslauf",
+      "acceptedAnswers": [
+        "der Lebenslauf"
+      ]
+    },
+    {
+      "id": "de-q216",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "опыт работы (1 слово, без артикля)",
+      "correctAnswer": "Berufserfahrung",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "die Berufserfahrung",
+      "acceptedAnswers": [
+        "die Berufserfahrung"
+      ]
+    },
+    {
+      "id": "de-q217",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "по моему мнению (3 слова)",
+      "correctAnswer": "meiner Meinung nach",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "meiner Meinung nach"
+    },
+    {
+      "id": "de-q218",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "зависеть от (глагол + предлог, инф.)",
+      "correctAnswer": "abhängen von",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "abhängen von + Dat."
+    },
+    {
+      "id": "de-q219",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "проверить (1 слово, инф.)",
+      "correctAnswer": "prüfen",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "prüfen / überprüfen",
+      "acceptedAnswers": [
+        "kontrollieren",
+        "überprüfen"
+      ]
+    },
+    {
+      "id": "de-q220",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Translation",
+      "type": "translation",
+      "prompt": "Переведите на немецкий (B1):",
+      "sentence": "перенести (срок/встречу, 1 слово, инф.)",
+      "correctAnswer": "verschieben",
+      "hint": "Учитывайте артикли и управление, если указано.",
+      "explanation": "verschieben"
+    },
+    {
+      "id": "de-q221",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "heute,",
+        "bleibe",
+        "weil",
+        "Ich",
+        "bin.",
+        "krank",
+        "ich"
+      ],
+      "correctAnswer": "Ich bleibe heute, weil ich krank bin.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Nebensatz с weil."
+    },
+    {
+      "id": "de-q222",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Obwohl",
+        "spazieren.",
+        "regnet,",
+        "wir",
+        "es",
+        "gehen"
+      ],
+      "correctAnswer": "Obwohl es regnet, gehen wir spazieren.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Verb-Verb: regnet, gehen."
+    },
+    {
+      "id": "de-q223",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "nach",
+        "Ich",
+        "fahre",
+        "morgen",
+        "Arbeit",
+        "Köln.",
+        "wegen",
+        "der"
+      ],
+      "correctAnswer": "Ich fahre morgen wegen der Arbeit nach Köln.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "TeKaMoLo: Temporal → Kausal → Lokal."
+    },
+    {
+      "id": "de-q224",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Er",
+        "hat",
+        "angerufen.",
+        "Mutter",
+        "gestern",
+        "seine"
+      ],
+      "correctAnswer": "Er hat gestern seine Mutter angerufen.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Perfekt Satzklammer."
+    },
+    {
+      "id": "de-q225",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "nach",
+        "Woche",
+        "sind",
+        "letzte",
+        "Wien",
+        "Wir",
+        "gefahren."
+      ],
+      "correctAnswer": "Wir sind letzte Woche nach Wien gefahren.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Perfekt с sein."
+    },
+    {
+      "id": "de-q226",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Deshalb",
+        "ich",
+        "habe",
+        "Zeit.",
+        "keine",
+        "leider"
+      ],
+      "correctAnswer": "Deshalb habe ich leider keine Zeit.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Инверсия после deshalb."
+    },
+    {
+      "id": "de-q227",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Trotzdem",
+        "bestanden.",
+        "hat",
+        "sie",
+        "die",
+        "Prüfung"
+      ],
+      "correctAnswer": "Trotzdem hat sie die Prüfung bestanden.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Инверсия после trotzdem."
+    },
+    {
+      "id": "de-q228",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "gesund",
+        "du",
+        "wirst.",
+        "hoffe,",
+        "dass",
+        "bald",
+        "Ich"
+      ],
+      "correctAnswer": "Ich hoffe, dass du bald gesund wirst.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Nebensatz с dass."
+    },
+    {
+      "id": "de-q229",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "damit",
+        "hier",
+        "lernt",
+        "arbeiten",
+        "kann.",
+        "Deutsch,",
+        "sie",
+        "Sie"
+      ],
+      "correctAnswer": "Sie lernt Deutsch, damit sie hier arbeiten kann.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Модальный в самом конце."
+    },
+    {
+      "id": "de-q230",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "er",
+        "Nachdem",
+        "er",
+        "ging",
+        "hatte,",
+        "gegessen",
+        "weg."
+      ],
+      "correctAnswer": "Nachdem er gegessen hatte, ging er weg.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Plusquamperfekt + Verb-Verb."
+    },
+    {
+      "id": "de-q231",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "ich",
+        "lese",
+        "Buch.",
+        "ein",
+        "Zeit",
+        "ich",
+        "Wenn",
+        "habe,"
+      ],
+      "correctAnswer": "Wenn ich Zeit habe, lese ich ein Buch.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Verb-Verb: habe, lese."
+    },
+    {
+      "id": "de-q232",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "ob",
+        "fragt,",
+        "der",
+        "kommt.",
+        "Zug",
+        "Er",
+        "pünktlich"
+      ],
+      "correctAnswer": "Er fragt, ob der Zug pünktlich kommt.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Косвенный вопрос с ob."
+    },
+    {
+      "id": "de-q233",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "nach",
+        "würde",
+        "Ich",
+        "gern",
+        "einmal",
+        "reisen.",
+        "Japan"
+      ],
+      "correctAnswer": "Ich würde gern einmal nach Japan reisen.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Konjunktiv II Satzklammer."
+    },
+    {
+      "id": "de-q234",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "neun",
+        "wir",
+        "treffen",
+        "Morgen",
+        "uns",
+        "Uhr.",
+        "um"
+      ],
+      "correctAnswer": "Morgen treffen wir uns um neun Uhr.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Время на позиции 1 → глагол на 2."
+    },
+    {
+      "id": "de-q235",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Brief",
+        "wurde",
+        "schon",
+        "verschickt.",
+        "Der",
+        "gestern"
+      ],
+      "correctAnswer": "Der Brief wurde schon gestern verschickt.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Passiv Präteritum."
+    },
+    {
+      "id": "de-q236",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "sehr",
+        "Das",
+        "ich",
+        "ist",
+        "mag.",
+        "ein",
+        "den",
+        "Film,"
+      ],
+      "correctAnswer": "Das ist ein Film, den ich sehr mag.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Relativsatz Akk. m."
+    },
+    {
+      "id": "de-q237",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Rad",
+        "heute",
+        "dem",
+        "Arbeit.",
+        "geht",
+        "Er",
+        "mit",
+        "zur"
+      ],
+      "correctAnswer": "Er geht heute mit dem Rad zur Arbeit.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "TeKaMoLo: Temporal → Modal → Lokal."
+    },
+    {
+      "id": "de-q238",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Musik.",
+        "lerne,",
+        "ruhige",
+        "ich",
+        "höre",
+        "ich",
+        "Während"
+      ],
+      "correctAnswer": "Während ich lerne, höre ich ruhige Musik.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Nebensatz с während."
+    },
+    {
+      "id": "de-q239",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "beginnt.",
+        "der",
+        "Kurs",
+        "wann",
+        "nicht,",
+        "Ich",
+        "weiß"
+      ],
+      "correctAnswer": "Ich weiß nicht, wann der Kurs beginnt.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Косвенный вопрос с wann."
+    },
+    {
+      "id": "de-q240",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "bis",
+        "Wir",
+        "müssen",
+        "abgeben.",
+        "Formular",
+        "das",
+        "Freitag"
+      ],
+      "correctAnswer": "Wir müssen das Formular bis Freitag abgeben.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Рамочная конструкция с модальным."
+    },
+    {
+      "id": "de-q241",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Problem",
+        "zu",
+        "hat",
+        "lösen.",
+        "sofort",
+        "das",
+        "versucht,",
+        "Er"
+      ],
+      "correctAnswer": "Er hat versucht, das Problem sofort zu lösen.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "zu + Infinitiv в конце."
+    },
+    {
+      "id": "de-q242",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Hause.",
+        "nach",
+        "Sie",
+        "Tag",
+        "jeden",
+        "fährt",
+        "schnell"
+      ],
+      "correctAnswer": "Sie fährt jeden Tag schnell nach Hause.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Temporal → Modal → Lokal."
+    },
+    {
+      "id": "de-q243",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "danke",
+        "Ihre",
+        "Ich",
+        "für",
+        "Hilfe.",
+        "sehr",
+        "Ihnen"
+      ],
+      "correctAnswer": "Ich danke Ihnen sehr für Ihre Hilfe.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "danken + Dat. + für + Akk."
+    },
+    {
+      "id": "de-q244",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Am",
+        "haben",
+        "wir",
+        "Samstag",
+        "Ausflug",
+        "einen",
+        "gemacht."
+      ],
+      "correctAnswer": "Am Samstag haben wir einen Ausflug gemacht.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Обстоятельство на 1 месте → инверсия."
+    },
+    {
+      "id": "de-q245",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "er",
+        "wohnt,",
+        "hier",
+        "spricht",
+        "Seitdem",
+        "besser.",
+        "er"
+      ],
+      "correctAnswer": "Seitdem er hier wohnt, spricht er besser.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Nebensatz с seitdem."
+    },
+    {
+      "id": "de-q246",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Party",
+        "nicht",
+        "leider",
+        "Ich",
+        "zur",
+        "kann",
+        "kommen."
+      ],
+      "correctAnswer": "Ich kann leider nicht zur Party kommen.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Рамка können ... kommen."
+    },
+    {
+      "id": "de-q247",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "das",
+        "gehst,",
+        "schließe",
+        "Fenster.",
+        "Bevor",
+        "bitte",
+        "du"
+      ],
+      "correctAnswer": "Bevor du gehst, schließe bitte das Fenster.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Nebensatz с bevor + императив."
+    },
+    {
+      "id": "de-q248",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Tür",
+        "Arbeiter",
+        "Die",
+        "von",
+        "repariert.",
+        "wurde",
+        "dem"
+      ],
+      "correctAnswer": "Die Tür wurde von dem Arbeiter repariert.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Passiv с von + Dat."
+    },
+    {
+      "id": "de-q249",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "Café",
+        "treffen.",
+        "wollte",
+        "Gestern",
+        "Freundin",
+        "ich",
+        "meine",
+        "im"
+      ],
+      "correctAnswer": "Gestern wollte ich meine Freundin im Café treffen.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Präteritum модального глагола."
+    },
+    {
+      "id": "de-q250",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Syntax · Word Order",
+      "type": "word-order",
+      "prompt": "Соберите правильное немецкое предложение:",
+      "tokens": [
+        "dass",
+        "kommst.",
+        "Ich",
+        "mich",
+        "du",
+        "freue",
+        "darüber,"
+      ],
+      "correctAnswer": "Ich freue mich darüber, dass du kommst.",
+      "hint": "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).",
+      "explanation": "Korrelat darüber + dass."
     }
   ]
 }

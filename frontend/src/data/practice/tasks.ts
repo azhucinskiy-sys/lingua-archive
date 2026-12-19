@@ -73,6 +73,30 @@ export const WRITING_TASKS_BY_LANGUAGE: Record<Language, WritingTask[]> = {
       durationMinutes: 20,
     },
   ],
+  BG: [
+    {
+      id: 'bg-w-b1-letter',
+      language: 'BG',
+      exam: 'Изпит B1 Писмо',
+      title: 'Среща с приятел',
+      level: 'B1',
+      prompt:
+        'Напишете кратко писмо до приятел: обяснете защо не можете да дойдете на срещата в събота, извинете се и предложете нов ден и място.',
+      minWords: 80,
+      durationMinutes: 15,
+    },
+    {
+      id: 'bg-w-b2-essay',
+      language: 'BG',
+      exam: 'Изпит B2 Есе',
+      title: 'Дистанционната работа',
+      level: 'B2',
+      prompt:
+        'Какви са предимствата и недостатъците на работата от вкъщи? Представете две гледни точки и изразете личното си мнение.',
+      minWords: 120,
+      durationMinutes: 20,
+    },
+  ],
 };
 
 export const SPEAKING_CARDS_BY_LANGUAGE: Record<Language, SpeakingCard[]> = {
@@ -133,6 +157,26 @@ export const SPEAKING_CARDS_BY_LANGUAGE: Record<Language, SpeakingCard[]> = {
       level: 'B2',
       question: 'Les réseaux sociaux facilitent-ils vraiment la communication ?',
       bullets: ['Avantages pratiques', 'Limites et superficialité', 'Votre opinion'],
+      prepSeconds: 60,
+    },
+  ],
+  BG: [
+    {
+      id: 'bg-s-1',
+      language: 'BG',
+      exam: 'Изпит B1 Говорене',
+      level: 'B1',
+      question: 'Разкажете за любим град или пътуване в България.',
+      bullets: ['Къде и кога бяхте', 'Какво видяхте', 'Защо ви хареса'],
+      prepSeconds: 60,
+    },
+    {
+      id: 'bg-s-2',
+      language: 'BG',
+      exam: 'Изпит B2 Говорене',
+      level: 'B2',
+      question: 'Помагат ли мобилните приложения за по-бързо учене на чужд език?',
+      bullets: ['Личен опит', 'Предимства и ограничения', 'Вашето заключение'],
       prepSeconds: 60,
     },
   ],
