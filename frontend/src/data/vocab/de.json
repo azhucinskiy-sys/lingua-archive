@@ -1,0 +1,3282 @@
+[
+  {
+    "id": "de-v-001",
+    "term": "sich freuen auf (+ Akk.)",
+    "translation": "радоваться (будущему событию)",
+    "example": "Ich freue mich auf den Urlaub im Sommer.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-002",
+    "term": "sich freuen über (+ Akk.)",
+    "translation": "радоваться (тому, что уже есть/случилось)",
+    "example": "Sie freut sich über das schöne Geschenk.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-003",
+    "term": "warten auf (+ Akk.)",
+    "translation": "ждать (кого-либо/чего-либо)",
+    "example": "Wir warten seit zehn Minuten auf den Bus.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-004",
+    "term": "denken an (+ Akk.)",
+    "translation": "думать о",
+    "example": "Denk bitte an den Termin morgen früh!",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-005",
+    "term": "sich erinnern an (+ Akk.)",
+    "translation": "вспоминать о",
+    "example": "Er erinnert sich gern an seine Schulzeit.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-006",
+    "term": "glauben an (+ Akk.)",
+    "translation": "верить в",
+    "example": "Ich glaube fest an deinen Erfolg.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-007",
+    "term": "teilnehmen an (+ Dat.)",
+    "translation": "участвовать в",
+    "example": "Viele Studierende nehmen an dem Kurs teil.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-008",
+    "term": "sich gewöhnen an (+ Akk.)",
+    "translation": "привыкать к",
+    "example": "Ich habe mich schnell an das Klima gewöhnt.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-009",
+    "term": "zweifeln an (+ Dat.)",
+    "translation": "сомневаться в",
+    "example": "Niemand zweifelt an seiner Ehrlichkeit.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-010",
+    "term": "arbeiten an (+ Dat.)",
+    "translation": "работать над",
+    "example": "Unser Team arbeitet an einem neuen Projekt.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-011",
+    "term": "sprechen über (+ Akk.)",
+    "translation": "говорить о",
+    "example": "Wir sprechen heute über die Hausaufgaben.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-012",
+    "term": "sprechen mit (+ Dat.)",
+    "translation": "разговаривать с",
+    "example": "Ich muss kurz mit dem Chef sprechen.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-013",
+    "term": "sich unterhalten über (+ Akk.)",
+    "translation": "беседовать о",
+    "example": "Sie unterhalten sich über den neuen Film.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-014",
+    "term": "diskutieren über (+ Akk.)",
+    "translation": "обсуждать, дискутировать о",
+    "example": "Die Klasse diskutiert über das Thema Umwelt.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-015",
+    "term": "sich interessieren für (+ Akk.)",
+    "translation": "интересоваться",
+    "example": "Mein Bruder interessiert sich für Architektur.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-016",
+    "term": "danken für (+ Akk.)",
+    "translation": "благодарить за",
+    "example": "Ich danke dir herzlich für deine Hilfe.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-017",
+    "term": "sich entschuldigen für (+ Akk.)",
+    "translation": "извиняться за",
+    "example": "Er entschuldigt sich für die Verspätung.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-018",
+    "term": "sich entschuldigen bei (+ Dat.)",
+    "translation": "извиняться перед",
+    "example": "Sie hat sich bei ihrer Nachbarin entschuldigt.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-019",
+    "term": "sich bewerben um (+ Akk.)",
+    "translation": "претендовать, подавать заявку на (работу)",
+    "example": "Er bewirbt sich um eine Stelle als Ingenieur.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-020",
+    "term": "sich kümmern um (+ Akk.)",
+    "translation": "заботиться о",
+    "example": "Wer kümmert sich im Urlaub um die Blumen?",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-021",
+    "term": "bitten um (+ Akk.)",
+    "translation": "просить о",
+    "example": "Darf ich Sie um einen kleinen Gefallen bitten?",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-022",
+    "term": "es geht um (+ Akk.)",
+    "translation": "речь идёт о",
+    "example": "In dem Artikel geht es um gesunde Ernährung.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-023",
+    "term": "sich treffen mit (+ Dat.)",
+    "translation": "встречаться с",
+    "example": "Am Freitag treffe ich mich mit Anna im Café.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-024",
+    "term": "abhängen von (+ Dat.)",
+    "translation": "зависеть от",
+    "example": "Der Preis hängt von der Saison ab.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-025",
+    "term": "träumen von (+ Dat.)",
+    "translation": "мечтать о",
+    "example": "Viele träumen von einem Haus am Meer.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-026",
+    "term": "erzählen von (+ Dat.)",
+    "translation": "рассказывать о",
+    "example": "Opa erzählt oft von seiner Reise nach Wien.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-027",
+    "term": "sich verabschieden von (+ Dat.)",
+    "translation": "прощаться с",
+    "example": "Wir haben uns am Bahnhof von ihnen verabschiedet.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-028",
+    "term": "helfen bei (+ Dat.)",
+    "translation": "помогать с/в",
+    "example": "Kannst du mir bei dieser Aufgabe helfen?",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-029",
+    "term": "anfangen mit (+ Dat.)",
+    "translation": "начинать с",
+    "example": "Wir fangen pünktlich mit dem Unterricht an.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-030",
+    "term": "aufhören mit (+ Dat.)",
+    "translation": "прекращать, бросать",
+    "example": "Er will endlich mit dem Rauchen aufhören.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-031",
+    "term": "zufrieden sein mit (+ Dat.)",
+    "translation": "быть довольным чем-либо",
+    "example": "Bist du mit dem Ergebnis zufrieden?",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-032",
+    "term": "sich beschäftigen mit (+ Dat.)",
+    "translation": "заниматься чем-либо",
+    "example": "Sie beschäftigt sich gern mit Fotografie.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-033",
+    "term": "sich streiten mit (+ Dat.)",
+    "translation": "ссориться с",
+    "example": "Ich will mich nicht wegen Kleinigkeiten mit dir streiten.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-034",
+    "term": "rechnen mit (+ Dat.)",
+    "translation": "рассчитывать на, ожидать",
+    "example": "Wir rechnen heute mit starkem Regen.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-035",
+    "term": "gratulieren zu (+ Dat.)",
+    "translation": "поздравлять с",
+    "example": "Ich gratuliere dir herzlich zum Geburtstag!",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-036",
+    "term": "passen zu (+ Dat.)",
+    "translation": "подходить к",
+    "example": "Diese Schuhe passen perfekt zu deinem Mantel.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-037",
+    "term": "gehören zu (+ Dat.)",
+    "translation": "принадлежать к, относиться к",
+    "example": "Geduld gehört zu den wichtigsten Stärken.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-038",
+    "term": "führen zu (+ Dat.)",
+    "translation": "приводить к",
+    "example": "Schlafmangel kann zu Konzentrationsproblemen führen.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-039",
+    "term": "sich entscheiden für (+ Akk.)",
+    "translation": "решиться на, выбрать",
+    "example": "Wir haben uns für die grüne Küche entschieden.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-040",
+    "term": "sich beschweren über (+ Akk.)",
+    "translation": "жаловаться на",
+    "example": "Der Gast beschwerte sich über den kalten Kaffee.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-041",
+    "term": "achten auf (+ Akk.)",
+    "translation": "обращать внимание на",
+    "example": "Bitte achten Sie auf den Verkehr!",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-042",
+    "term": "aufpassen auf (+ Akk.)",
+    "translation": "присматривать за",
+    "example": "Abends passt die Oma auf die Kinder auf.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-043",
+    "term": "antworten auf (+ Akk.)",
+    "translation": "отвечать на",
+    "example": "Hast du schon auf ihre E-Mail geantwortet?",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-044",
+    "term": "reagieren auf (+ Akk.)",
+    "translation": "реагировать на",
+    "example": "Wie haben die Kollegen auf die Idee reagiert?",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-045",
+    "term": "sich konzentrieren auf (+ Akk.)",
+    "translation": "сосредотачиваться на",
+    "example": "Hier kann ich mich gut auf das Lesen konzentrieren.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-046",
+    "term": "sich vorbereiten auf (+ Akk.)",
+    "translation": "готовиться к",
+    "example": "Er bereitet sich intensiv auf die B1-Prüfung vor.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-047",
+    "term": "verzichten auf (+ Akk.)",
+    "translation": "отказываться от",
+    "example": "Ich versuche, auf zu viel Zucker zu verzichten.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-048",
+    "term": "hoffen auf (+ Akk.)",
+    "translation": "надеяться на",
+    "example": "Alle hoffen auf besseres Wetter am Wochenende.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-049",
+    "term": "bestehen aus (+ Dat.)",
+    "translation": "состоять из",
+    "example": "Die Prüfung besteht aus vier Teilen.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-050",
+    "term": "bestehen in (+ Dat.)",
+    "translation": "заключаться в",
+    "example": "Das Problem besteht in den hohen Kosten.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-051",
+    "term": "sich fürchten vor (+ Dat.)",
+    "translation": "бояться",
+    "example": "Das Kind fürchtet sich vor großen Hunden.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-052",
+    "term": "warnen vor (+ Dat.)",
+    "translation": "предупреждать о",
+    "example": "Der Wetterbericht warnt vor Glatteis.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-053",
+    "term": "schützen vor (+ Dat.)",
+    "translation": "защищать от",
+    "example": "Ein Hut schützt im Sommer vor der Sonne.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-054",
+    "term": "angst haben vor (+ Dat.)",
+    "translation": "испытывать страх перед",
+    "example": "Viele haben Angst vor dem Zahnarzt.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-055",
+    "term": "fragen nach (+ Dat.)",
+    "translation": "спрашивать о",
+    "example": "Der Tourist hat nach dem Hauptbahnhof gefragt.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-056",
+    "term": "suchen nach (+ Dat.)",
+    "translation": "искать",
+    "example": "Ich suche schon lange nach meinem Schlüssel.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-057",
+    "term": "riechen nach (+ Dat.)",
+    "translation": "пахнуть чем-либо",
+    "example": "Es riecht in der Küche nach frischem Brot.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-058",
+    "term": "schmecken nach (+ Dat.)",
+    "translation": "иметь вкус чего-либо",
+    "example": "Die Suppe schmeckt ein bisschen nach Knoblauch.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-059",
+    "term": "einladen zu (+ Dat.)",
+    "translation": "приглашать на",
+    "example": "Ich lade dich am Samstag zum Abendessen ein.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-060",
+    "term": "lachen über (+ Akk.)",
+    "translation": "смеяться над",
+    "example": "Wir haben laut über seinen Witz gelacht.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-061",
+    "term": "sich ärgern über (+ Akk.)",
+    "translation": "злиться из-за",
+    "example": "Ärgere dich nicht über den kleinen Fehler!",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-062",
+    "term": "empfehlen (empfahl, empfohlen)",
+    "translation": "рекомендовать",
+    "example": "Können Sie mir ein gutes Restaurant empfehlen?",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-063",
+    "term": "entscheiden (entschied, entschieden)",
+    "translation": "решать",
+    "example": "Das Gericht wird nächste Woche darüber entscheiden.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-064",
+    "term": "vergessen (vergaß, vergessen)",
+    "translation": "забывать",
+    "example": "Ich habe meinen Regenschirm im Büro vergessen.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-065",
+    "term": "verlieren (verlor, verloren)",
+    "translation": "терять; проигрывать",
+    "example": "Er hat gestern leider seinen Ausweis verloren.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-066",
+    "term": "gewinnen (gewann, gewonnen)",
+    "translation": "выигрывать",
+    "example": "Unsere Mannschaft hat das Spiel klar gewonnen.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-067",
+    "term": "anbieten (bot an, angeboten)",
+    "translation": "предлагать",
+    "example": "Der Verkäufer hat uns einen Tee angeboten.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-068",
+    "term": "bitten (bat, gebeten)",
+    "translation": "просить",
+    "example": "Sie hat mich um eine schnelle Antwort gebeten.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-069",
+    "term": "leihen (lieh, geliehen)",
+    "translation": "одалживать, брать/давать взаймы",
+    "example": "Kannst du mir dein Fahrrad für morgen leihen?",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-070",
+    "term": "schließen (schloss, geschlossen)",
+    "translation": "закрывать",
+    "example": "Die Bibliothek schließt heute um achtzehn Uhr.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-071",
+    "term": "ziehen (zog, gezogen)",
+    "translation": "тянуть; переезжать",
+    "example": "Wir sind letzten Monat nach Hamburg gezogen.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-072",
+    "term": "fliegen (flog, geflogen)",
+    "translation": "лететь",
+    "example": "Am Montag fliege ich geschäftlich nach München.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-073",
+    "term": "bleiben (blieb, geblieben)",
+    "translation": "оставаться",
+    "example": "Wegen der Erkältung bin ich zu Hause geblieben.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-074",
+    "term": "beginnen (begann, begonnen)",
+    "translation": "начинать(ся)",
+    "example": "Der Film beginnt genau um zwanzig Uhr.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-075",
+    "term": "bekommen (bekam, bekommen)",
+    "translation": "получать",
+    "example": "Ich habe heute ein wichtiges Paket bekommen.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-076",
+    "term": "nehmen (nahm, genommen)",
+    "translation": "брать",
+    "example": "Für die Arbeit nehme ich meistens die U-Bahn.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-077",
+    "term": "rufen (rief, gerufen)",
+    "translation": "звать, кричать",
+    "example": "Der Arzt hat den nächsten Patienten gerufen.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-078",
+    "term": "scheinen (schien, geschienen)",
+    "translation": "светить; казаться",
+    "example": "Heute scheint endlich wieder die Sonne.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-079",
+    "term": "steigen (stieg, gestiegen)",
+    "translation": "подниматься, расти",
+    "example": "Die Mieten sind in diesem Jahr stark gestiegen.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-080",
+    "term": "sinken (sank, gesunken)",
+    "translation": "опускаться, падать",
+    "example": "Nachts sinkt die Temperatur unter null Grad.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-081",
+    "term": "tragen (trug, getragen)",
+    "translation": "носить, нести",
+    "example": "Er trägt im Winter immer einen warmen Schal.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-082",
+    "term": "treffen (traf, getroffen)",
+    "translation": "встречать; попадать",
+    "example": "Ich habe meinen Nachbarn im Supermarkt getroffen.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-083",
+    "term": "verschwinden (verschwand, verschwunden)",
+    "translation": "исчезать",
+    "example": "Der Nebel ist am Mittag langsam verschwunden.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-084",
+    "term": "verstehen (verstand, verstanden)",
+    "translation": "понимать",
+    "example": "Entschuldigung, ich habe die Frage nicht verstanden.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-085",
+    "term": "wachsen (wuchs, gewachsen)",
+    "translation": "расти",
+    "example": "Die Kinder sind in einem Jahr sehr gewachsen.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-086",
+    "term": "werfen (warf, geworfen)",
+    "translation": "бросать",
+    "example": "Bitte wirf das Papier in den blauen Korb.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-087",
+    "term": "vergleichen (verglich, verglichen)",
+    "translation": "сравнивать",
+    "example": "Vor dem Kauf vergleiche ich immer die Preise.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-088",
+    "term": "untersuchen (untersuchte, untersucht)",
+    "translation": "обследовать, исследовать",
+    "example": "Der Arzt untersucht meinen Hals sehr genau.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-089",
+    "term": "vorschlagen (schlug vor, vorgeschlagen)",
+    "translation": "предлагать (идею/план)",
+    "example": "Ich schlage vor, dass wir eine Pause machen.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-090",
+    "term": "zustimmen (stimmte zu, zugestimmt)",
+    "translation": "соглашаться",
+    "example": "Fast alle Mitglieder haben dem Plan zugestimmt.",
+    "level": "B1",
+    "category": "verbs"
+  },
+  {
+    "id": "de-v-091",
+    "term": "der Alltag",
+    "translation": "повседневность, быт",
+    "example": "Sport hilft mir, Stress im Alltag abzubauen.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-092",
+    "term": "die Gewohnheit",
+    "translation": "привычка",
+    "example": "Tägliches Lesen ist eine sehr gute Gewohnheit.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-093",
+    "term": "der Termin",
+    "translation": "встреча, запись, назначенное время",
+    "example": "Ich habe um zehn Uhr einen Termin beim Arzt.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-094",
+    "term": "die Verspätung",
+    "translation": "опоздание",
+    "example": "Der Zug hat heute leider zwanzig Minuten Verspätung.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-095",
+    "term": "der Schlüssel",
+    "translation": "ключ",
+    "example": "Hast du meinen Wohnungsschlüssel gesehen?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-096",
+    "term": "die Miete",
+    "translation": "аренда, квартплата",
+    "example": "Die Miete für diese Wohnung ist ziemlich hoch.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-097",
+    "term": "der Nachbar",
+    "translation": "сосед",
+    "example": "Unser neuer Nachbar ist sehr freundlich und hilfsbereit.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-098",
+    "term": "die Nachbarschaft",
+    "translation": "соседство, район",
+    "example": "Wir leben in einer ruhigen Nachbarschaft.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-099",
+    "term": "der Haushalt",
+    "translation": "домашнее хозяйство",
+    "example": "Mein Partner und ich teilen den Haushalt fair auf.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-100",
+    "term": "die Wäsche",
+    "translation": "бельё, стирка",
+    "example": "Am Sonntag wasche ich immer die dunkle Wäsche.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-101",
+    "term": "der Müll",
+    "translation": "мусор",
+    "example": "Bitte trennen Sie den Müll nach Papier und Plastik.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-102",
+    "term": "die Rechnung",
+    "translation": "счёт, квитанция",
+    "example": "Herr Ober, die Rechnung bitte!",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-103",
+    "term": "das Bargeld",
+    "translation": "наличные деньги",
+    "example": "In dieser kleinen Bäckerei braucht man Bargeld.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-104",
+    "term": "die Quittung",
+    "translation": "чек",
+    "example": "Heben Sie die Quittung für die Garantie auf.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-105",
+    "term": "das Angebot",
+    "translation": "предложение, скидка",
+    "example": "Diese Äpfel sind diese Woche im Angebot.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-106",
+    "term": "der Rabatt",
+    "translation": "скидка",
+    "example": "Studierende bekommen im Museum zwanzig Prozent Rabatt.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-107",
+    "term": "die Größe",
+    "translation": "размер",
+    "example": "Haben Sie dieses Hemd auch in Größe M?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-108",
+    "term": "die Umkleidekabine",
+    "translation": "примерочная",
+    "example": "Die Umkleidekabine finden Sie hinten links.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-109",
+    "term": "das Rezept",
+    "translation": "рецепт (врачебный/кулинарный)",
+    "example": "Ich brauche ein Rezept für die Apotheke.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-110",
+    "term": "die Apotheke",
+    "translation": "аптека",
+    "example": "Die Apotheke an der Ecke hat bis zwanzig Uhr offen.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-111",
+    "term": "die Erkältung",
+    "translation": "простуда",
+    "example": "Wegen einer starken Erkältung bleibe ich im Bett.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-112",
+    "term": "das Fieber",
+    "translation": "высокая температура, жар",
+    "example": "Das Kind hat leichtes Fieber und trinkt viel Tee.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-113",
+    "term": "die Tablette",
+    "translation": "таблетка",
+    "example": "Nehmen Sie eine Tablette nach dem Essen.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-114",
+    "term": "die Ernährung",
+    "translation": "питание",
+    "example": "Eine ausgewogene Ernährung gibt mehr Energie.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-115",
+    "term": "die Gesundheit",
+    "translation": "здоровье",
+    "example": "Gesundheit ist wichtiger als Geld.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-116",
+    "term": "der Schlaf",
+    "translation": "сон",
+    "example": "Guter Schlaf verbessert die Konzentration am Morgen.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-117",
+    "term": "die Ruhe",
+    "translation": "покой, тишина",
+    "example": "Nach der Arbeit brauche ich eine halbe Stunde Ruhe.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-118",
+    "term": "die Freizeit",
+    "translation": "свободное время",
+    "example": "In meiner Freizeit fahre ich gern Fahrrad.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-119",
+    "term": "das Wetter",
+    "translation": "погода",
+    "example": "Das Wetter wird morgen endlich sonnig und warm.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-120",
+    "term": "der Regenschirm",
+    "translation": "зонт",
+    "example": "Nimm lieber einen Regenschirm mit!",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-121",
+    "term": "die Sonne",
+    "translation": "солнце",
+    "example": "Im Frühling scheint die Sonne wieder länger.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-122",
+    "term": "die Wolke",
+    "translation": "облако, туча",
+    "example": "Dunkle Wolken ziehen über die Stadt.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-123",
+    "term": "die Jacke",
+    "translation": "куртка",
+    "example": "Zieh dir eine warme Jacke an, es ist kalt.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-124",
+    "term": "die Kleidung",
+    "translation": "одежда",
+    "example": "Für die Wanderung brauchen wir bequeme Kleidung.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-125",
+    "term": "das Möbelstück",
+    "translation": "предмет мебели",
+    "example": "Dieses alte Möbelstück stammt von meiner Großmutter.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-126",
+    "term": "der Kühlschrank",
+    "translation": "холодильник",
+    "example": "Im Kühlschrank gibt es noch Milch und Käse.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-127",
+    "term": "der Herd",
+    "translation": "плита",
+    "example": "Pass auf, der Herd ist noch sehr heiß!",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-128",
+    "term": "die Lampe",
+    "translation": "лампа",
+    "example": "Die neue Lampe macht das Zimmer viel gemütlicher.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-129",
+    "term": "der Balkon",
+    "translation": "балкон",
+    "example": "Im Sommer frühstücken wir immer auf dem Balkon.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-130",
+    "term": "die Treppe",
+    "translation": "лестница",
+    "example": "Der Aufzug ist kaputt, wir nehmen die Treppe.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-131",
+    "term": "der Aufzug",
+    "translation": "лифт",
+    "example": "Die Wohnung liegt im vierten Stock mit Aufzug.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-132",
+    "term": "die Briefmarke",
+    "translation": "почтовая марка",
+    "example": "Ich kaufe eine Briefmarke für die Postkarte.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-133",
+    "term": "das Paket",
+    "translation": "посылка",
+    "example": "Der Postbote hat das Paket beim Nachbarn abgegeben.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-134",
+    "term": "die Adresse",
+    "translation": "адрес",
+    "example": "Schreib mir bitte deine neue Adresse auf.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-135",
+    "term": "der Ausweis",
+    "translation": "удостоверение личности",
+    "example": "Für die Anmeldung brauche ich Ihren Ausweis.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-136",
+    "term": "die Unterschrift",
+    "translation": "подпись",
+    "example": "Hier unten fehlt noch Ihre Unterschrift.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-137",
+    "term": "das Formular",
+    "translation": "бланк, анкета",
+    "example": "Bitte füllen Sie das Formular in Druckbuchstaben aus.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-138",
+    "term": "die Gebühr",
+    "translation": "сбор, пошлина, плата",
+    "example": "Für den Ausweis zahlt man eine kleine Gebühr.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-139",
+    "term": "die Nachricht",
+    "translation": "сообщение, новость",
+    "example": "Ich schicke dir später eine kurze Nachricht.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-140",
+    "term": "der Anruf",
+    "translation": "телефонный звонок",
+    "example": "Danke für Ihren schnellen Anruf!",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-141",
+    "term": "das Handy",
+    "translation": "мобильный телефон",
+    "example": "Bitte schalten Sie Ihr Handy im Kurs lautlos.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-142",
+    "term": "das Ladegerät",
+    "translation": "зарядное устройство",
+    "example": "Darf ich kurz dein Ladegerät benutzen?",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-143",
+    "term": "der Akku",
+    "translation": "аккумулятор, батарея",
+    "example": "Mein Akku hat nur noch zehn Prozent.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-144",
+    "term": "das Passwort",
+    "translation": "пароль",
+    "example": "Wählen Sie ein sicheres Passwort mit Zahlen.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-145",
+    "term": "der Einkauf",
+    "translation": "покупка",
+    "example": "Nach der Arbeit muss ich noch den Einkauf erledigen.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-146",
+    "term": "die Einkaufsliste",
+    "translation": "список покупок",
+    "example": "Ohne Einkaufsliste vergesse ich immer das Salz.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-147",
+    "term": "der Supermarkt",
+    "translation": "супермаркет",
+    "example": "Der Supermarkt hat bis zweiundzwanzig Uhr geöffnet.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-148",
+    "term": "die Bäckerei",
+    "translation": "пекарня",
+    "example": "Morgens duftet es in der Bäckerei wunderbar.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-149",
+    "term": "das Gemüse",
+    "translation": "овощи",
+    "example": "Wir kaufen frisches Gemüse direkt auf dem Markt.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-150",
+    "term": "das Obst",
+    "translation": "фрукты",
+    "example": "Ich esse jeden Tag mindestens zwei Stück Obst.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-151",
+    "term": "das Frühstück",
+    "translation": "завтрак",
+    "example": "Zum Frühstück gibt es Brötchen, Butter und Marmelade.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-152",
+    "term": "das Abendessen",
+    "translation": "ужин",
+    "example": "Das Abendessen ist in einer Viertelstunde fertig.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-153",
+    "term": "der Löffel",
+    "translation": "ложка",
+    "example": "Ich brauche noch einen kleinen Löffel für den Kaffee.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-154",
+    "term": "die Gabel",
+    "translation": "вилка",
+    "example": "Die Gabel liegt links neben dem Teller.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-155",
+    "term": "das Messer",
+    "translation": "нож",
+    "example": "Dieses Messer ist sehr scharf.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-156",
+    "term": "die Flasche",
+    "translation": "бутылка",
+    "example": "Bitte bring eine Flasche Wasser mit.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-157",
+    "term": "das Glas",
+    "translation": "стакан; стекло",
+    "example": "Trink doch noch ein Glas Apfelsaft!",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-158",
+    "term": "die Tasse",
+    "translation": "чашка",
+    "example": "Eine Tasse heißer Tee tut jetzt gut.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-159",
+    "term": "die Erinnerung",
+    "translation": "воспоминание",
+    "example": "Das Foto weckt schöne Erinnerungen an Berlin.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-160",
+    "term": "die Hoffnung",
+    "translation": "надежда",
+    "example": "Gib die Hoffnung nicht zu früh auf!",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-161",
+    "term": "der Fehler",
+    "translation": "ошибка",
+    "example": "Aus Fehlern lernt man meistens am schnellsten.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-162",
+    "term": "die Lösung",
+    "translation": "решение (проблемы/задачи)",
+    "example": "Zusammen finden wir bestimmt eine gute Lösung.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-163",
+    "term": "die Idee",
+    "translation": "идея",
+    "example": "Das ist eine wirklich praktische Idee.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-164",
+    "term": "der Grund",
+    "translation": "причина",
+    "example": "Was ist der Grund für deine Entscheidung?",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-165",
+    "term": "das Ziel",
+    "translation": "цель",
+    "example": "Mein Ziel ist es, dieses Jahr B1 zu schaffen.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-166",
+    "term": "die Geduld",
+    "translation": "терпение",
+    "example": "Beim Sprachenlernen braucht man viel Geduld.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-167",
+    "term": "die Freude",
+    "translation": "радость",
+    "example": "Lernen kann auch viel Freude machen.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-168",
+    "term": "die Angst",
+    "translation": "страх",
+    "example": "Ich habe keine Angst vor Prüfungen mehr.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-169",
+    "term": "der Vorteil",
+    "translation": "преимущество",
+    "example": "Ein großer Vorteil der App ist der Offline-Modus.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-170",
+    "term": "der Nachteil",
+    "translation": "недостаток",
+    "example": "Der einzige Nachteil ist die lange Fahrtzeit.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-171",
+    "term": "der Unterschied",
+    "translation": "разница, отличие",
+    "example": "Kennst du den Unterschied zwischen Dativ und Akkusativ?",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-172",
+    "term": "die Entscheidung",
+    "translation": "решение (выбор)",
+    "example": "Das war eine schwierige, aber richtige Entscheidung.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-173",
+    "term": "der Rat",
+    "translation": "совет",
+    "example": "Vielen Dank für deinen ehrlichen Rat.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-174",
+    "term": "die Hilfe",
+    "translation": "помощь",
+    "example": "Brauchst du Hilfe beim Tragen der Koffer?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-175",
+    "term": "der Streit",
+    "translation": "ссора, спор",
+    "example": "Nach dem Streit haben sie lange miteinander geredet.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-176",
+    "term": "die Einladung",
+    "translation": "приглашение",
+    "example": "Danke für die nette Einladung zur Party!",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-177",
+    "term": "das Geschenk",
+    "translation": "подарок",
+    "example": "Sie hat ein schönes Geschenk für ihre Mutter gekauft.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-178",
+    "term": "die Überraschung",
+    "translation": "сюрприз",
+    "example": "Die Reise nach Prag war eine tolle Überraschung.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-179",
+    "term": "der Alltagstest",
+    "translation": "проверка в повседневной жизни",
+    "example": "Die neuen Schuhe haben den Alltagstest bestanden.",
+    "level": "B1",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-180",
+    "term": "die Ordnung",
+    "translation": "порядок",
+    "example": "Ich mag Ordnung auf meinem Schreibtisch.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "de-v-181",
+    "term": "der Beruf",
+    "translation": "профессия",
+    "example": "Welchen Beruf übt deine Schwester aus?",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-182",
+    "term": "die Arbeit",
+    "translation": "работа",
+    "example": "Die neue Arbeit macht mir viel Spaß.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-183",
+    "term": "die Stelle",
+    "translation": "должность, вакансия",
+    "example": "Diese Stelle passt genau zu meiner Erfahrung.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-184",
+    "term": "die Bewerbung",
+    "translation": "заявка на работу, резюме с письмом",
+    "example": "Ich schicke meine Bewerbung heute Abend ab.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-185",
+    "term": "der Lebenslauf",
+    "translation": "резюме, биография",
+    "example": "Ihr Lebenslauf ist sehr übersichtlich gestaltet.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-186",
+    "term": "das Vorstellungsgespräch",
+    "translation": "собеседование",
+    "example": "Am Dienstag habe ich ein Vorstellungsgespräch.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-187",
+    "term": "der Vertrag",
+    "translation": "договор, контракт",
+    "example": "Bitte lesen Sie den Vertrag vor dem Unterschreiben.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-188",
+    "term": "das Gehalt",
+    "translation": "зарплата (оклад)",
+    "example": "Wir haben lange über das Gehalt gesprochen.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-189",
+    "term": "die Arbeitszeit",
+    "translation": "рабочее время",
+    "example": "Flexible Arbeitszeit ist mir sehr wichtig.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-190",
+    "term": "die Überstunde",
+    "translation": "сверхурочный час",
+    "example": "In diesem Monat habe ich kaum Überstunden gemacht.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-191",
+    "term": "der Urlaub",
+    "translation": "отпуск",
+    "example": "Ich nehme im August zwei Wochen Urlaub.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-192",
+    "term": "die Pause",
+    "translation": "перерыв",
+    "example": "Um zwölf Uhr machen wir eine kurze Pause.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-193",
+    "term": "der Kollege",
+    "translation": "коллега (муж.)",
+    "example": "Mein Kollege erklärt mir das neue Programm.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-194",
+    "term": "der Chef",
+    "translation": "начальник, руководитель",
+    "example": "Der Chef lädt alle zur Besprechung ein.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-195",
+    "term": "die Besprechung",
+    "translation": "совещание",
+    "example": "Die Besprechung dauert wahrscheinlich eine Stunde.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-196",
+    "term": "die Aufgabe",
+    "translation": "задача, задание",
+    "example": "Jeder im Team hat eine klare Aufgabe.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-197",
+    "term": "das Projekt",
+    "translation": "проект",
+    "example": "Das Projekt startet am ersten Oktober.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-198",
+    "term": "die Frist",
+    "translation": "срок, дедлайн",
+    "example": "Wir müssen die Frist unbedingt einhalten.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-199",
+    "term": "das Ergebnis",
+    "translation": "результат",
+    "example": "Das Ergebnis der Prüfung kommt per Post.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-200",
+    "term": "der Erfolg",
+    "translation": "успех",
+    "example": "Ich wünsche dir viel Erfolg im neuen Job!",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-201",
+    "term": "die Erfahrung",
+    "translation": "опыт",
+    "example": "Sie hat schon fünf Jahre Erfahrung im Verkauf.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-202",
+    "term": "die Fähigkeit",
+    "translation": "способность, навык",
+    "example": "Teamarbeit ist eine wichtige Fähigkeit.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-203",
+    "term": "die Kenntnis",
+    "translation": "знание, навык",
+    "example": "Gute Deutschkenntnisse öffnen viele Türen.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-204",
+    "term": "die Ausbildung",
+    "translation": "профессиональное обучение",
+    "example": "Er macht eine Ausbildung zum Elektriker.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-205",
+    "term": "das Studium",
+    "translation": "учёба в вузе",
+    "example": "Während des Studiums hat sie in einem Café gejobbt.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-206",
+    "term": "das Praktikum",
+    "translation": "стажировка, практика",
+    "example": "Im Sommer absolviert er ein Praktikum in Köln.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-207",
+    "term": "die Weiterbildung",
+    "translation": "повышение квалификации",
+    "example": "Die Firma bezahlt eine jährliche Weiterbildung.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-208",
+    "term": "das Zeugnis",
+    "translation": "аттестат, характеристика, диплом",
+    "example": "Bitte legen Sie eine Kopie des Zeugnisses bei.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-209",
+    "term": "die Kündigung",
+    "translation": "увольнение, расторжение договора",
+    "example": "Die Kündigung muss schriftlich erfolgen.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-210",
+    "term": "die Abteilung",
+    "translation": "отдел",
+    "example": "Ich arbeite in der Abteilung für Logistik.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-211",
+    "term": "die Firma",
+    "translation": "фирма, компания",
+    "example": "Diese Firma stellt Solarmodule her.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-212",
+    "term": "das Unternehmen",
+    "translation": "предприятие, компания",
+    "example": "Das Unternehmen wächst seit drei Jahren stetig.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-213",
+    "term": "der Kunde",
+    "translation": "клиент",
+    "example": "Ein zufriedener Kunde kommt immer gern zurück.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-214",
+    "term": "der Auftrag",
+    "translation": "заказ, поручение",
+    "example": "Wir haben gestern einen großen Auftrag bekommen.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-215",
+    "term": "die Lieferung",
+    "translation": "доставка",
+    "example": "Die Lieferung erfolgt innerhalb von drei Tagen.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-216",
+    "term": "das Büro",
+    "translation": "офис",
+    "example": "Zwei Tage pro Woche arbeite ich im Büro.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-217",
+    "term": "die Schicht",
+    "translation": "рабочая смена",
+    "example": "Meine Tante arbeitet im Krankenhaus in der Nachtschicht.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-218",
+    "term": "die Teilzeit",
+    "translation": "неполный рабочий день",
+    "example": "Nach der Geburt arbeitet sie erst einmal in Teilzeit.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-219",
+    "term": "die Vollzeit",
+    "translation": "полный рабочий день",
+    "example": "Ab Herbst möchte ich wieder in Vollzeit arbeiten.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-220",
+    "term": "die Verantwortung",
+    "translation": "ответственность",
+    "example": "Sie trägt die Verantwortung für das ganze Budget.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-221",
+    "term": "die Leistung",
+    "translation": "результат работы, производительность",
+    "example": "Der Lehrer lobte ihre konstante Leistung.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-222",
+    "term": "die Karriere",
+    "translation": "карьера",
+    "example": "Er plant eine internationale Karriere im Design.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-223",
+    "term": "das Zielgehalt",
+    "translation": "желаемая зарплата",
+    "example": "Im Gespräch nannte sie ein realistisches Zielgehalt.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-224",
+    "term": "die Bewerbungsunterlagen",
+    "translation": "документы для подачи на работу",
+    "example": "Senden Sie Ihre Bewerbungsunterlagen als PDF.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-225",
+    "term": "der Arbeitsmarkt",
+    "translation": "рынок труда",
+    "example": "Auf dem Arbeitsmarkt werden Fachkräfte gesucht.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-226",
+    "term": "die Arbeitslosigkeit",
+    "translation": "безработица",
+    "example": "Die Arbeitslosigkeit ist in der Region gesunken.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-227",
+    "term": "das Gehaltskonto",
+    "translation": "зарплатный счёт",
+    "example": "Die Bank richtet kostenlos ein Gehaltskonto ein.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-228",
+    "term": "die Steuer",
+    "translation": "налог",
+    "example": "Von jedem Bruttolohn wird die Steuer abgezogen.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-229",
+    "term": "die Versicherung",
+    "translation": "страховка",
+    "example": "Eine Krankenversicherung ist in Deutschland Pflicht.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-230",
+    "term": "der Bericht",
+    "translation": "отчёт",
+    "example": "Schreib bitte einen kurzen Bericht über die Messe.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-231",
+    "term": "die Präsentation",
+    "translation": "презентация",
+    "example": "Deine Präsentation war klar und gut strukturiert.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-232",
+    "term": "der Terminkalender",
+    "translation": "ежедневник, календарь встреч",
+    "example": "Ich trage das Treffen in meinen Terminkalender ein.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-233",
+    "term": "die Zusammenarbeit",
+    "translation": "сотрудничество",
+    "example": "Danke für die gute Zusammenarbeit in diesem Jahr.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-234",
+    "term": "der Vorschlag",
+    "translation": "предложение (идея)",
+    "example": "Dein Vorschlag spart uns viel Zeit.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-235",
+    "term": "die Kritik",
+    "translation": "критика",
+    "example": "Konstruktive Kritik hilft dem ganzen Team.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-236",
+    "term": "das Lob",
+    "translation": "похвала",
+    "example": "Ein ehrliches Lob motiviert die Mitarbeiter.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-237",
+    "term": "der Erfolgskurs",
+    "translation": "курс на успех",
+    "example": "Das Start-up ist weiterhin auf Erfolgskurs.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-238",
+    "term": "das Zielvereinbarungsgespräch",
+    "translation": "встреча по постановке целей",
+    "example": "Einmal im Jahr führen wir ein Zielvereinbarungsgespräch.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-239",
+    "term": "der Arbeitgeber",
+    "translation": "работодатель",
+    "example": "Ein guter Arbeitgeber unterstützt Weiterbildungen.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-240",
+    "term": "der Arbeitnehmer",
+    "translation": "работник, сотрудник",
+    "example": "Jeder Arbeitnehmer hat Anspruch auf bezahlten Urlaub.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-241",
+    "term": "die Selbstständigkeit",
+    "translation": "самозанятость, своё дело",
+    "example": "Die Selbstständigkeit bringt Freiheit, aber auch Risiken.",
+    "level": "B1",
+    "category": "work"
+  },
+  {
+    "id": "de-v-242",
+    "term": "der Stundenplan",
+    "translation": "расписание (занятий)",
+    "example": "Mein Stundenplan ist dieses Semester sehr voll.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-243",
+    "term": "die Prüfung",
+    "translation": "экзамен",
+    "example": "Nächste Woche schreibe ich die schriftliche Prüfung.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-244",
+    "term": "das Wörterbuch",
+    "translation": "словарь",
+    "example": "Im Unterricht benutze ich manchmal ein Wörterbuch.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-245",
+    "term": "die Übung",
+    "translation": "упражнение",
+    "example": "Wiederholung ist die beste Übung für Vokabeln.",
+    "level": "A2",
+    "category": "work"
+  },
+  {
+    "id": "de-v-246",
+    "term": "der Bahnhof",
+    "translation": "вокзал",
+    "example": "Der Bus hält direkt vor dem Hauptbahnhof.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-247",
+    "term": "das Gleis",
+    "translation": "путь, платформа",
+    "example": "Der ICE nach Berlin fährt von Gleis vier ab.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-248",
+    "term": "die Fahrkarte",
+    "translation": "билет (на транспорт)",
+    "example": "Haben Sie Ihre Fahrkarte schon entwertet?",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-249",
+    "term": "der Fahrplan",
+    "translation": "расписание транспорта",
+    "example": "Laut Fahrplan kommt die Tram alle zehn Minuten.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-250",
+    "term": "die Verspätungsmeldung",
+    "translation": "сообщение об опоздании",
+    "example": "In der App stand sofort eine Verspätungsmeldung.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-251",
+    "term": "der Anschluss",
+    "translation": "пересадка, стыковочный рейс",
+    "example": "Wegen der Verspätung habe ich den Anschluss verpasst.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-252",
+    "term": "die Abfahrt",
+    "translation": "отправление",
+    "example": "Die Abfahrt ist pünktlich um acht Uhr fünf.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-253",
+    "term": "die Ankunft",
+    "translation": "прибытие",
+    "example": "Die Ankunft in Salzburg ist für Mittag geplant.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-254",
+    "term": "der Flughafen",
+    "translation": "аэропорт",
+    "example": "Wir müssen zwei Stunden vor dem Flug am Flughafen sein.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-255",
+    "term": "das Gepäck",
+    "translation": "багаж",
+    "example": "Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-256",
+    "term": "der Koffer",
+    "translation": "чемодан",
+    "example": "Mein Koffer ist diesmal überraschend leicht.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-257",
+    "term": "der Rucksack",
+    "translation": "рюкзак",
+    "example": "Für den Tagesausflug reicht ein kleiner Rucksack.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-258",
+    "term": "die Unterkunft",
+    "translation": "жильё, ночлег",
+    "example": "Wir haben eine günstige Unterkunft im Zentrum gebucht.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-259",
+    "term": "die Jugendherberge",
+    "translation": "хостел, молодёжная турбаза",
+    "example": "Die Jugendherberge liegt direkt am Fluss.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-260",
+    "term": "die Reservierung",
+    "translation": "бронирование",
+    "example": "Ich habe eine Reservierung auf den Namen Weber.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-261",
+    "term": "der Reisepass",
+    "translation": "загранпаспорт",
+    "example": "Vergiss deinen Reisepass für die Schweiz nicht!",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-262",
+    "term": "die Grenze",
+    "translation": "граница",
+    "example": "An der Grenze wurden kurz die Pässe kontrolliert.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-263",
+    "term": "der Zoll",
+    "translation": "таможня",
+    "example": "Nach der Landung gehen wir durch den Zoll.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-264",
+    "term": "die Sehenswürdigkeit",
+    "translation": "достопримечательность",
+    "example": "Der Dom ist die bekannteste Sehenswürdigkeit hier.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-265",
+    "term": "die Altstadt",
+    "translation": "старый город",
+    "example": "In der Altstadt gibt es viele enge Gassen.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-266",
+    "term": "der Stadtplan",
+    "translation": "карта города",
+    "example": "Auf dem Stadtplan ist das Museum leicht zu finden.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-267",
+    "term": "die Richtung",
+    "translation": "направление",
+    "example": "Gehen Sie zwei Straßen geradeaus in Richtung Park.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-268",
+    "term": "die Kreuzung",
+    "translation": "перекрёсток",
+    "example": "Biegen Sie an der nächsten Kreuzung links ab.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-269",
+    "term": "die Ampel",
+    "translation": "светофор",
+    "example": "Bei Rot musst du an der Ampel warten.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-270",
+    "term": "die Haltestelle",
+    "translation": "остановка",
+    "example": "Die nächste Haltestelle ist der Marktplatz.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-271",
+    "term": "die Autobahn",
+    "translation": "автобан, шоссе",
+    "example": "Auf der Autobahn war am Freitag langer Stau.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-272",
+    "term": "der Stau",
+    "translation": "пробка (на дороге)",
+    "example": "Wegen eines Staus kommen wir zehn Minuten später.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-273",
+    "term": "die Umleitung",
+    "translation": "объезд",
+    "example": "Wegen Bauarbeiten gibt es eine kurze Umleitung.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-274",
+    "term": "der Führerschein",
+    "translation": "водительские права",
+    "example": "Mit achtzehn Jahren hat sie den Führerschein gemacht.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-275",
+    "term": "die Tankstelle",
+    "translation": "заправка",
+    "example": "Wir müssen vor der Abfahrt zur Tankstelle fahren.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-276",
+    "term": "der Mietwagen",
+    "translation": "арендованный автомобиль",
+    "example": "Mit einem Mietwagen sind wir auf dem Land flexibel.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-277",
+    "term": "der Ausflug",
+    "translation": "экскурсия, поездка на день",
+    "example": "Am Sonntag machen wir einen Ausflug an den See.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-278",
+    "term": "die Wanderung",
+    "translation": "пеший поход",
+    "example": "Die Wanderung durch den Wald war sehr entspannend.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-279",
+    "term": "das Meer",
+    "translation": "море",
+    "example": "Jeden Sommer fährt die Familie ans Meer.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-280",
+    "term": "der Strand",
+    "translation": "пляж",
+    "example": "Früh morgens ist der Strand noch ganz leer.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-281",
+    "term": "der Berg",
+    "translation": "гора",
+    "example": "Vom Berg hat man einen fantastischen Blick.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-282",
+    "term": "der Wald",
+    "translation": "лес",
+    "example": "Im Herbst gehen wir gern im Wald spazieren.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-283",
+    "term": "die Insel",
+    "translation": "остров",
+    "example": "Auf dieser Insel fahren kaum Autos.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-284",
+    "term": "der Fluss",
+    "translation": "река",
+    "example": "Die Brücke führt über einen breiten Fluss.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-285",
+    "term": "die Brücke",
+    "translation": "мост",
+    "example": "Hinter der Brücke liegt ein kleiner Buchladen.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-286",
+    "term": "der Hafen",
+    "translation": "порт, гавань",
+    "example": "Am Hafen legen große Schiffe ab.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-287",
+    "term": "die Fähre",
+    "translation": "паром",
+    "example": "Die Fähre fährt jede halbe Stunde zur Insel.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-288",
+    "term": "der Fahrscheinautomat",
+    "translation": "билетный автомат",
+    "example": "Du kannst die Karte am Fahrscheinautomat kaufen.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-289",
+    "term": "die Reiseversicherung",
+    "translation": "туристическая страховка",
+    "example": "Vor Fernreisen empfiehlt sich eine Reiseversicherung.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-290",
+    "term": "das Einzelzimmer",
+    "translation": "одноместный номер",
+    "example": "Ist noch ein Einzelzimmer mit Bad frei?",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-291",
+    "term": "das Doppelzimmer",
+    "translation": "двухместный номер",
+    "example": "Wir möchten ein Doppelzimmer für drei Nächte.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-292",
+    "term": "die Halbpension",
+    "translation": "полупансион",
+    "example": "Das Hotel bietet Zimmer mit Halbpension an.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-293",
+    "term": "der Reiseführer",
+    "translation": "путеводитель; гид",
+    "example": "Der Reiseführer enthält tolle Tipps für Cafés.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-294",
+    "term": "die Aussicht",
+    "translation": "вид, панорама",
+    "example": "Die Aussicht vom Turm lohnt die vielen Stufen.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-295",
+    "term": "die Erinnerungstafel",
+    "translation": "памятная табличка",
+    "example": "Am Haus hängt eine Erinnerungstafel für den Dichter.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-296",
+    "term": "der Rückflug",
+    "translation": "обратный рейс",
+    "example": "Unser Rückflug startet am Sonntagabend.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-297",
+    "term": "die Verspätungsversicherung",
+    "translation": "страховка от задержки",
+    "example": "Seine Karte enthält eine kleine Verspätungsversicherung.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-298",
+    "term": "das Ausland",
+    "translation": "заграница",
+    "example": "Sie hat ein Jahr im Ausland studiert.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-299",
+    "term": "die Heimat",
+    "translation": "родина",
+    "example": "Nach langen Reisen komme ich gern in die Heimat zurück.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-300",
+    "term": "die Entfernung",
+    "translation": "расстояние",
+    "example": "Die Entfernung zwischen den Städten beträgt fünfzig Kilometer.",
+    "level": "B1",
+    "category": "travel"
+  },
+  {
+    "id": "de-v-301",
+    "term": "die Gesellschaft",
+    "translation": "общество",
+    "example": "Freiwillige Arbeit stärkt unsere Gesellschaft.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-302",
+    "term": "die Umwelt",
+    "translation": "окружающая среда",
+    "example": "Fahrradfahren schützt die Umwelt und die Gesundheit.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-303",
+    "term": "der Klimawandel",
+    "translation": "изменение климата",
+    "example": "Viele Städte reagieren aktiv auf den Klimawandel.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-304",
+    "term": "die Energie",
+    "translation": "энергия",
+    "example": "Wir sollten im Winter mehr Energie sparen.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-305",
+    "term": "der Strom",
+    "translation": "электричество",
+    "example": "Der Strom kommt hier teilweise aus Windkraft.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-306",
+    "term": "das Recycling",
+    "translation": "переработка отходов",
+    "example": "Sauberes Recycling beginnt in jeder Küche.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-307",
+    "term": "die Bildung",
+    "translation": "образование",
+    "example": "Gute Bildung ist eine wichtige Chance für alle.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-308",
+    "term": "die Forschung",
+    "translation": "исследование, наука",
+    "example": "Die Forschung braucht langfristige Unterstützung.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-309",
+    "term": "die Wissenschaft",
+    "translation": "наука",
+    "example": "Wissenschaft erklärt viele Phänomene des Alltags.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-310",
+    "term": "die Nachrichtensendung",
+    "translation": "выпуск новостей",
+    "example": "Er sieht abends gern die kurze Nachrichtensendung.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-311",
+    "term": "die Zeitung",
+    "translation": "газета",
+    "example": "Am Wochenende liest sie gern eine gedruckte Zeitung.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "de-v-312",
+    "term": "die Meinung",
+    "translation": "мнение",
+    "example": "Meiner Meinung nach ist dieser Vorschlag sinnvoll.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-313",
+    "term": "die Diskussion",
+    "translation": "дискуссия, обсуждение",
+    "example": "Nach dem Vortrag gab es eine lebhafte Diskussion.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-314",
+    "term": "der Kompromiss",
+    "translation": "компромисс",
+    "example": "Am Ende fanden beide Seiten einen fairen Kompromiss.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-315",
+    "term": "das Gesetz",
+    "translation": "закон",
+    "example": "Das neue Gesetz gilt ab dem nächsten Jahr.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-316",
+    "term": "die Regel",
+    "translation": "правило",
+    "example": "Diese Regel hilft, Missverständnisse zu vermeiden.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "de-v-317",
+    "term": "das Recht",
+    "translation": "право",
+    "example": "Alle Bürger haben das Recht auf freie Meinung.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-318",
+    "term": "die Pflicht",
+    "translation": "обязанность",
+    "example": "Respekt ist eine gemeinsame Pflicht im Umgang.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-319",
+    "term": "die Wahl",
+    "translation": "выборы; выбор",
+    "example": "Die Teilnahme an der Wahl ist wichtig.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-320",
+    "term": "die Regierung",
+    "translation": "правительство",
+    "example": "Die Regierung plant mehr Geld für Schulen.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-321",
+    "term": "die Stadtverwaltung",
+    "translation": "городская администрация",
+    "example": "Die Stadtverwaltung baut neue Radwege.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-322",
+    "term": "der Verein",
+    "translation": "клуб, объединение",
+    "example": "Er spielt seit Jahren Fußball in einem Verein.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-323",
+    "term": "die Kultur",
+    "translation": "культура",
+    "example": "Musik verbindet Menschen aus jeder Kultur.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-324",
+    "term": "die Tradition",
+    "translation": "традиция",
+    "example": "Der Weihnachtsmarkt ist eine beliebte Tradition.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-325",
+    "term": "die Kunst",
+    "translation": "искусство",
+    "example": "Moderne Kunst regt oft zum Nachdenken an.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-326",
+    "term": "die Ausstellung",
+    "translation": "выставка",
+    "example": "Die Ausstellung im Stadtmuseum läuft noch bis Mai.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-327",
+    "term": "die Bibliothek",
+    "translation": "библиотека",
+    "example": "In der Bibliothek kann man ruhig lernen.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "de-v-328",
+    "term": "das Denkmal",
+    "translation": "памятник",
+    "example": "Vor dem Rathaus steht ein altes Denkmal.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-329",
+    "term": "die Generation",
+    "translation": "поколение",
+    "example": "Jede Generation nutzt Technik ein bisschen anders.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-330",
+    "term": "die Familie",
+    "translation": "семья",
+    "example": "Sonntags isst die ganze Familie zusammen.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "de-v-331",
+    "term": "die Gleichberechtigung",
+    "translation": "равноправие",
+    "example": "Gleichberechtigung bleibt ein wichtiges Thema.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-332",
+    "term": "die Integration",
+    "translation": "интеграция",
+    "example": "Sprachkurse helfen sehr bei der Integration.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-333",
+    "term": "die Sicherheit",
+    "translation": "безопасность",
+    "example": "Die Sicherheit der Kinder hat höchste Priorität.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-334",
+    "term": "der Verkehr",
+    "translation": "дорожное движение, транспорт",
+    "example": "Morgens ist der Verkehr im Zentrum sehr dicht.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "de-v-335",
+    "term": "der öffentliche Nahverkehr",
+    "translation": "общественный транспорт",
+    "example": "Der öffentliche Nahverkehr ist hier gut ausgebaut.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-336",
+    "term": "der Radweg",
+    "translation": "велосипедная дорожка",
+    "example": "Der neue Radweg macht den Schulweg sicherer.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-337",
+    "term": "der Preis",
+    "translation": "цена; приз",
+    "example": "Der Preis für Strom ist leicht gesunken.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "de-v-338",
+    "term": "die Wirtschaft",
+    "translation": "экономика",
+    "example": "Die Wirtschaft profitiert von gut ausgebildeten Leuten.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-339",
+    "term": "der Verbrauch",
+    "translation": "потребление, расход",
+    "example": "Der Verbrauch dieses Geräts ist sehr niedrig.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-340",
+    "term": "die Qualität",
+    "translation": "качество",
+    "example": "Mir ist Qualität wichtiger als ein niedriger Preis.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-341",
+    "term": "die Werbung",
+    "translation": "реклама",
+    "example": "Viele Websites zeigen zu viel Werbung.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-342",
+    "term": "die Presse",
+    "translation": "пресса",
+    "example": "Eine freie Presse informiert die Bevölkerung.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-343",
+    "term": "die Freiheit",
+    "translation": "свобода",
+    "example": "Meinungsfreiheit und Pressefreiheit sind eng verbunden.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-344",
+    "term": "die Toleranz",
+    "translation": "толерантность, терпимость",
+    "example": "Toleranz erleichtert das Zusammenleben in der Stadt.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-345",
+    "term": "die Unterstützung",
+    "translation": "поддержка",
+    "example": "Ohne deine Unterstützung hätte ich das nicht geschafft.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-346",
+    "term": "die Zusammenarbeit in der Nachbarschaft",
+    "translation": "соседское сотрудничество",
+    "example": "Zusammenarbeit in der Nachbarschaft hilft Älteren.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-347",
+    "term": "der Haushaltsplan",
+    "translation": "бюджетный план",
+    "example": "Der Haushaltsplan sieht mehr Mittel für Parks vor.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-348",
+    "term": "die Bevölkerung",
+    "translation": "население",
+    "example": "Die Bevölkerung der Großstädte wächst weiter.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-349",
+    "term": "der Wohnraum",
+    "translation": "жилая площадь, жильё",
+    "example": "Günstiger Wohnraum ist in vielen Städten knapp.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-350",
+    "term": "der Umweltschutz",
+    "translation": "защита окружающей среды",
+    "example": "Umweltschutz fängt bei kleinen Entscheidungen an.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-351",
+    "term": "die Digitalisierung",
+    "translation": "цифровизация",
+    "example": "Die Digitalisierung verändert auch Behördengänge.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-352",
+    "term": "der Datenschutz",
+    "translation": "защита данных",
+    "example": "Der Datenschutz spielt bei Apps eine große Rolle.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-353",
+    "term": "die Zukunft",
+    "translation": "будущее",
+    "example": "Niemand kennt die Zukunft, aber wir können planen.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "de-v-354",
+    "term": "die Gegenwart",
+    "translation": "настоящее время",
+    "example": "Konzentrieren wir uns zuerst auf die Gegenwart.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-355",
+    "term": "die Vergangenheit",
+    "translation": "прошлое",
+    "example": "Geschichte lehrt uns viel über die Vergangenheit.",
+    "level": "B1",
+    "category": "society"
+  },
+  {
+    "id": "de-v-356",
+    "term": "meiner Meinung nach",
+    "translation": "по моему мнению",
+    "example": "Meiner Meinung nach sollten wir früher starten.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-357",
+    "term": "ich bin der Ansicht, dass",
+    "translation": "я считаю, что",
+    "example": "Ich bin der Ansicht, dass Übung entscheidend ist.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-358",
+    "term": "einerseits ... andererseits",
+    "translation": "с одной стороны ... с другой стороны",
+    "example": "Einerseits ist es teuer, andererseits hält es lange.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-359",
+    "term": "im Vergleich zu (+ Dat.)",
+    "translation": "по сравнению с",
+    "example": "Im Vergleich zu gestern ist es heute viel wärmer.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-360",
+    "term": "im Gegensatz zu (+ Dat.)",
+    "translation": "в отличие от",
+    "example": "Im Gegensatz zu mir trinkt er keinen Kaffee.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-361",
+    "term": "trotzdem",
+    "translation": "тем не менее, всё равно",
+    "example": "Es regnete stark; trotzdem gingen wir spazieren.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-362",
+    "term": "deshalb",
+    "translation": "поэтому",
+    "example": "Ich habe wenig Zeit, deshalb bleibe ich kurz.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-363",
+    "term": "außerdem",
+    "translation": "кроме того",
+    "example": "Die Wohnung ist hell, außerdem liegt sie ruhig.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-364",
+    "term": "übrigens",
+    "translation": "кстати",
+    "example": "Übrigens, morgen beginnt unser neuer Kurs.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-365",
+    "term": "eigentlich",
+    "translation": "вообще-то, собственно",
+    "example": "Eigentlich wollte ich heute früh ins Bett gehen.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-366",
+    "term": "zum Beispiel",
+    "translation": "например",
+    "example": "Viele Tiere schlafen im Winter, zum Beispiel Bären.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-367",
+    "term": "zum Glück",
+    "translation": "к счастью",
+    "example": "Zum Glück habe ich den Regenschirm dabei.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-368",
+    "term": "auf jeden Fall",
+    "translation": "в любом случае",
+    "example": "Ich rufe dich auf jeden Fall heute Abend an.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-369",
+    "term": "auf keinen Fall",
+    "translation": "ни в коем случае",
+    "example": "Das darfst du auf keinen Fall vergessen!",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-370",
+    "term": "ab und zu",
+    "translation": "время от времени",
+    "example": "Ab und zu gehe ich allein ins Kino.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-371",
+    "term": "sobald",
+    "translation": "как только",
+    "example": "Schreib mir bitte, sobald du zu Hause bist.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-372",
+    "term": "solange",
+    "translation": "пока, до тех пор пока",
+    "example": "Wir bleiben im Garten, solange es warm ist.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-373",
+    "term": "obwohl",
+    "translation": "хотя",
+    "example": "Er arbeitet ruhig weiter, obwohl es laut ist.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-374",
+    "term": "weil",
+    "translation": "потому что",
+    "example": "Ich lerne Deutsch, weil ich in Wien studieren will.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-375",
+    "term": "damit",
+    "translation": "чтобы",
+    "example": "Ich spreche langsam, damit alle mich verstehen.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-376",
+    "term": "um ... zu",
+    "translation": "для того чтобы",
+    "example": "Sie spart Geld, um im Sommer zu reisen.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-377",
+    "term": "es tut mir leid",
+    "translation": "мне жаль, извините",
+    "example": "Es tut mir leid, ich bin fünf Minuten zu spät.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-378",
+    "term": "keine Ursache",
+    "translation": "не за что, пустяки",
+    "example": "Keine Ursache, ich helfe dir immer gern!",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-379",
+    "term": "gern geschehen",
+    "translation": "не за что, с удовольствием",
+    "example": "Gern geschehen! Viel Spaß mit dem Buch.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-380",
+    "term": "einverstanden!",
+    "translation": "договорились, согласен!",
+    "example": "Treffen wir uns um sechs? — Einverstanden!",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-381",
+    "term": "wie schade!",
+    "translation": "как жаль!",
+    "example": "Du kannst nicht mitkommen? Wie schade!",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-382",
+    "term": "was für eine Idee!",
+    "translation": "какая идея!",
+    "example": "Eine Fahrradtour am Fluss — was für eine Idee!",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-383",
+    "term": "könnten Sie mir helfen?",
+    "translation": "не могли бы вы мне помочь?",
+    "example": "Entschuldigung, könnten Sie mir kurz helfen?",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-384",
+    "term": "darf ich fragen, ...",
+    "translation": "могу я спросить, ...",
+    "example": "Darf ich fragen, wann der nächste Zug fährt?",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-385",
+    "term": "ich hätte gern ...",
+    "translation": "я бы хотел(а) ...",
+    "example": "Ich hätte gern ein Stück Apfelkuchen.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-386",
+    "term": "das macht nichts",
+    "translation": "ничего страшного",
+    "example": "Du hast es vergessen? Das macht nichts.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-387",
+    "term": "mir ist kalt",
+    "translation": "мне холодно",
+    "example": "Machen wir das Fenster zu? Mir ist kalt.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-388",
+    "term": "ich habe keine Ahnung",
+    "translation": "понятия не имею",
+    "example": "Wo mein Stift liegt? Ich habe keine Ahnung.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-389",
+    "term": "es kommt darauf an",
+    "translation": "зависит от ситуации",
+    "example": "Gehen wir wandern? Es kommt auf das Wetter an.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-390",
+    "term": "im Grunde genommen",
+    "translation": "в сущности, по сути",
+    "example": "Im Grunde genommen sind wir einer Meinung.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-391",
+    "term": "zusammenfassend lässt sich sagen",
+    "translation": "подводя итог, можно сказать",
+    "example": "Zusammenfassend lässt sich sagen: Der Plan funktioniert.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-392",
+    "term": "aus diesem Grund",
+    "translation": "по этой причине",
+    "example": "Aus diesem Grund starten wir heute eine Stunde früher.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-393",
+    "term": "sowohl ... als auch",
+    "translation": "как ... так и",
+    "example": "Er spricht sowohl Englisch als auch Deutsch fließend.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-394",
+    "term": "weder ... noch",
+    "translation": "ни ... ни",
+    "example": "Ich habe weder Zeit noch Lust auf Streit.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-395",
+    "term": "nicht nur ... sondern auch",
+    "translation": "не только ... но и",
+    "example": "Sie liest nicht nur Romane, sondern auch Biografien.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-396",
+    "term": "je ... desto",
+    "translation": "чем ... тем",
+    "example": "Je mehr du übst, desto sicherer sprichst du.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-397",
+    "term": "in der Regel",
+    "translation": "как правило",
+    "example": "In der Regel öffnet das Büro um acht Uhr.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-398",
+    "term": "vor allem",
+    "translation": "прежде всего",
+    "example": "Mir gefällt vor allem die ruhige Musik.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-399",
+    "term": "allerdings",
+    "translation": "правда, однако",
+    "example": "Das Hotel ist günstig, allerdings weit vom Zentrum.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-400",
+    "term": "jedenfalls",
+    "translation": "в любом случае, во всяком случае",
+    "example": "Jedenfalls war die Reise das Geld wert.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-401",
+    "term": "stattdessen",
+    "translation": "вместо этого",
+    "example": "Wir fuhren nicht Bus, sondern gingen stattdessen zu Fuß.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-402",
+    "term": "wenigstens",
+    "translation": "по крайней мере, хотя бы",
+    "example": "Trink wenigstens ein Glas Wasser vor dem Lauf!",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-403",
+    "term": "hoffentlich",
+    "translation": "надеюсь",
+    "example": "Hoffentlich kommt der Zug heute pünktlich an.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-404",
+    "term": "wahrscheinlich",
+    "translation": "вероятно",
+    "example": "Wahrscheinlich regnet es heute Abend noch.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-405",
+    "term": "vielleicht",
+    "translation": "возможно, может быть",
+    "example": "Vielleicht treffen wir uns nächste Woche wieder.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-406",
+    "term": "selbstverständlich",
+    "translation": "само собой разумеется",
+    "example": "Selbstverständlich schicke ich dir die Dateien sofort.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-407",
+    "term": "genau genommen",
+    "translation": "строго говоря, точнее",
+    "example": "Genau genommen dauert die Fahrt nur zwölf Minuten.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-408",
+    "term": "zurzeit",
+    "translation": "в настоящее время",
+    "example": "Zurzeit lerne ich zwanzig neue Wörter am Tag.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-409",
+    "term": "inzwischen",
+    "translation": "между тем, тем временем",
+    "example": "Er wohnt inzwischen in einem anderen Viertel.",
+    "level": "B1",
+    "category": "phrases"
+  },
+  {
+    "id": "de-v-410",
+    "term": "schließlich",
+    "translation": "в конце концов; ведь",
+    "example": "Ich bin müde, schließlich habe ich acht Stunden gearbeitet.",
+    "level": "B1",
+    "category": "phrases"
+  }
+]

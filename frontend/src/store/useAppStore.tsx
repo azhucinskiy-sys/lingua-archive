@@ -15,6 +15,8 @@ import type {
   SrsStage,
   TabId,
   VocabItem,
+  VocabRating,
+  VocabSrsRecord,
 } from '../types';
 
 const STORAGE_PREFIX = 'lingua_archive_v2_';
@@ -76,8 +78,49 @@ export const SRS_STAGE_DELAYS_MS: readonly number[] = [
   7 * DAY_MS,
 ];
 
+export const DAILY_NEW_VOCAB_LIMIT = 20;
+
+interface VocabDailyState {
+  date: string;
+  counts: Record<Language, number>;
+}
+
+function emptyDailyCounts(): Record<Language, number> {
+  return { EN: 0, DE: 0, FR: 0, BG: 0 };
+}
+
+function createEmptyVocabDailyState(): VocabDailyState {
+  return { date: getLocalDateKey(), counts: emptyDailyCounts() };
+}
+
 function getErrorsStorageKey(scope: string): string {
   return `${STORAGE_PREFIX}errors_${scope}`;
+}
+
+function getVocabStorageKey(scope: string): string {
+  return `${STORAGE_PREFIX}vocab_${scope}`;
+}
+
+function getVocabSrsStorageKey(scope: string): string {
+  return `${STORAGE_PREFIX}vocab_srs_${scope}`;
+}
+
+function getVocabDailyStorageKey(scope: string): string {
+  return `${STORAGE_PREFIX}vocab_daily_${scope}`;
+}
+
+export function getVocabEasyIntervalLabel(stage: SrsStage): string {
+  switch (stage) {
+    case 0:
+      return '1 дн.';
+    case 1:
+      return '3 дн.';
+    case 2:
+      return '7 дн.';
+    case 3:
+    case 4:
+      return 'Освоено';
+  }
 }
 
 function purgeLegacyStorage(): void {
@@ -207,6 +250,58 @@ function readErrorsForScope(scope: string): ErrorLogItem[] {
   }
 }
 
+function readVocabForScope(scope: string): VocabItem[] {
+  try {
+    const scopedKey = getVocabStorageKey(scope);
+    let raw = window.localStorage.getItem(scopedKey);
+    if (raw === null && scope === 'guest') {
+      raw = window.localStorage.getItem(VOCAB_STORAGE_KEY);
+    }
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    return Array.isArray(parsed) ? (parsed as VocabItem[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+function readVocabSrsForScope(scope: string): Record<string, VocabSrsRecord> {
+  try {
+    const raw = window.localStorage.getItem(getVocabSrsStorageKey(scope));
+    if (!raw) return {};
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {};
+    return parsed as Record<string, VocabSrsRecord>;
+  } catch {
+    return {};
+  }
+}
+
+function readVocabDailyForScope(scope: string): VocabDailyState {
+  const today = getLocalDateKey();
+  try {
+    const raw = window.localStorage.getItem(getVocabDailyStorageKey(scope));
+    if (!raw) return createEmptyVocabDailyState();
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== 'object') return createEmptyVocabDailyState();
+    const obj = parsed as Partial<VocabDailyState>;
+    if (obj.date !== today || !obj.counts || typeof obj.counts !== 'object') {
+      return createEmptyVocabDailyState();
+    }
+    return {
+      date: today,
+      counts: {
+        EN: Number.isFinite(obj.counts.EN) ? Number(obj.counts.EN) : 0,
+        DE: Number.isFinite(obj.counts.DE) ? Number(obj.counts.DE) : 0,
+        FR: Number.isFinite(obj.counts.FR) ? Number(obj.counts.FR) : 0,
+        BG: Number.isFinite(obj.counts.BG) ? Number(obj.counts.BG) : 0,
+      },
+    };
+  } catch {
+    return createEmptyVocabDailyState();
+  }
+}
+
 function readInitialLanguage(): Language {
   purgeLegacyStorage();
   try {
@@ -275,6 +370,9 @@ interface AppContextValue {
   vocabulary: VocabItem[];
   addVocabItem: (input: Omit<VocabItem, 'id' | 'savedAt'>) => void;
   removeVocabItem: (id: string) => void;
+  vocabSrs: Record<string, VocabSrsRecord>;
+  vocabDailyNewCount: number;
+  rateVocabCard: (cardId: string, cardLanguage: Language, rating: VocabRating) => void;
   seenQuestionIds: string[];
   markQuestionsSeen: (ids: string[]) => void;
   resetSeenQuestions: (language: Language) => void;
@@ -299,8 +397,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [examHistory, setExamHistory] = useState<ExamSessionResult[]>(() =>
     readJsonArray<ExamSessionResult>(EXAM_HISTORY_STORAGE_KEY)
   );
-  const [vocabulary, setVocabulary] = useState<VocabItem[]>(() =>
-    readJsonArray<VocabItem>(VOCAB_STORAGE_KEY)
+  const [vocabulary, setVocabulary] = useState<VocabItem[]>(() => readVocabForScope('guest'));
+  const [vocabSrs, setVocabSrs] = useState<Record<string, VocabSrsRecord>>(() =>
+    readVocabSrsForScope('guest')
+  );
+  const [vocabDailyState, setVocabDailyState] = useState<VocabDailyState>(() =>
+    readVocabDailyForScope('guest')
   );
   const [seenQuestionIds, setSeenQuestionIds] = useState<string[]>(() =>
     readJsonArray<string>(SEEN_QUESTIONS_STORAGE_KEY)
@@ -314,6 +416,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setAccountScopeState((prev) => {
       if (prev === nextScope) return prev;
       setErrors(readErrorsForScope(nextScope));
+      setVocabulary(readVocabForScope(nextScope));
+      setVocabSrs(readVocabSrsForScope(nextScope));
+      setVocabDailyState(readVocabDailyForScope(nextScope));
       return nextScope;
     });
   }, []);
@@ -406,7 +511,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setNowMs(currentMs);
       recordTodayActivity();
     },
-    [accountScope, recordTodayActivity]
+    [accountScope, vocabSrs, recordTodayActivity]
   );
 
   const reviewError = useCallback(
@@ -450,7 +555,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setNowMs(currentMs);
       recordTodayActivity();
     },
-    [accountScope, recordTodayActivity]
+    [accountScope, vocabSrs, recordTodayActivity]
   );
 
   const toggleMastered = useCallback(
@@ -481,7 +586,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setNowMs(currentMs);
       recordTodayActivity();
     },
-    [accountScope, recordTodayActivity]
+    [accountScope, vocabSrs, recordTodayActivity]
   );
 
   const removeError = useCallback(
@@ -505,37 +610,152 @@ export function AppProvider({ children }: { children: ReactNode }) {
     recordTodayActivity();
   }, [recordTodayActivity]);
 
-  const addVocabItem = useCallback((input: Omit<VocabItem, 'id' | 'savedAt'>) => {
-    const normalizedWord = input.word.trim().toLowerCase();
-    if (!normalizedWord) return;
-    setVocabulary((prev) => {
-      const exists = prev.some(
-        (item) => item.language === input.language && item.word.toLowerCase() === normalizedWord
-      );
-      if (exists) return prev;
-      const created: VocabItem = {
-        id: `voc-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-        language: input.language,
-        word: input.word.trim(),
-        translation: input.translation,
-        partOfSpeech: input.partOfSpeech,
-        context: input.context,
-        savedAt: new Date().toISOString(),
-      };
-      const next = [created, ...prev];
-      writeJson(VOCAB_STORAGE_KEY, next);
-      return next;
-    });
-    recordTodayActivity();
-  }, [recordTodayActivity]);
+  const addVocabItem = useCallback(
+    (input: Omit<VocabItem, 'id' | 'savedAt'>) => {
+      const normalizedWord = input.word.trim().toLowerCase();
+      if (!normalizedWord) return;
+      const storageKey = getVocabStorageKey(accountScope);
+      setVocabulary((prev) => {
+        const exists = prev.some(
+          (item) => item.language === input.language && item.word.toLowerCase() === normalizedWord
+        );
+        if (exists) return prev;
+        const created: VocabItem = {
+          id: `voc-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+          language: input.language,
+          word: input.word.trim(),
+          translation: input.translation,
+          partOfSpeech: input.partOfSpeech,
+          context: input.context,
+          level: input.level,
+          savedAt: new Date().toISOString(),
+        };
+        const next = [created, ...prev];
+        writeJson(storageKey, next);
+        return next;
+      });
+      recordTodayActivity();
+    },
+    [accountScope, recordTodayActivity]
+  );
 
-  const removeVocabItem = useCallback((id: string) => {
-    setVocabulary((prev) => {
-      const next = prev.filter((item) => item.id !== id);
-      writeJson(VOCAB_STORAGE_KEY, next);
-      return next;
-    });
-  }, []);
+  const removeVocabItem = useCallback(
+    (id: string) => {
+      const storageKey = getVocabStorageKey(accountScope);
+      const srsKey = getVocabSrsStorageKey(accountScope);
+      setVocabulary((prev) => {
+        const next = prev.filter((item) => item.id !== id);
+        writeJson(storageKey, next);
+        return next;
+      });
+      setVocabSrs((prev) => {
+        if (!(id in prev)) return prev;
+        const next = { ...prev };
+        delete next[id];
+        writeJson(srsKey, next);
+        return next;
+      });
+    },
+    [accountScope]
+  );
+
+  const rateVocabCard = useCallback(
+    (cardId: string, cardLanguage: Language, rating: VocabRating) => {
+      const currentMs = Date.now();
+      const srsKey = getVocabSrsStorageKey(accountScope);
+      const dailyKey = getVocabDailyStorageKey(accountScope);
+      const isNewCard = !vocabSrs[cardId];
+
+      setVocabSrs((prev) => {
+        const existing = prev[cardId];
+        const currentStage: SrsStage = existing ? existing.stage : 0;
+        const currentStreak = existing ? existing.correctStreak : 0;
+
+        let updated: VocabSrsRecord;
+        if (rating === 'again') {
+          updated = {
+            id: cardId,
+            language: cardLanguage,
+            stage: 0,
+            correctStreak: 0,
+            nextReviewAt: currentMs,
+            lastReviewedAt: currentMs,
+            mastered: false,
+          };
+        } else if (rating === 'good') {
+          if (currentStage >= 4) {
+            updated = {
+              id: cardId,
+              language: cardLanguage,
+              stage: 4,
+              correctStreak: currentStreak + 1,
+              nextReviewAt: currentMs,
+              lastReviewedAt: currentMs,
+              mastered: true,
+            };
+          } else {
+            const nextStage = (currentStage + 1) as SrsStage;
+            updated = {
+              id: cardId,
+              language: cardLanguage,
+              stage: nextStage,
+              correctStreak: currentStreak + 1,
+              nextReviewAt: currentMs + SRS_STAGE_DELAYS_MS[currentStage],
+              lastReviewedAt: currentMs,
+              mastered: false,
+            };
+          }
+        } else {
+          if (currentStage >= 3) {
+            updated = {
+              id: cardId,
+              language: cardLanguage,
+              stage: 4,
+              correctStreak: currentStreak + 1,
+              nextReviewAt: currentMs,
+              lastReviewedAt: currentMs,
+              mastered: true,
+            };
+          } else {
+            const nextStage = (currentStage + 2) as SrsStage;
+            updated = {
+              id: cardId,
+              language: cardLanguage,
+              stage: nextStage,
+              correctStreak: currentStreak + 1,
+              nextReviewAt: currentMs + SRS_STAGE_DELAYS_MS[currentStage + 1],
+              lastReviewedAt: currentMs,
+              mastered: false,
+            };
+          }
+        }
+
+        const next = { ...prev, [cardId]: updated };
+        writeJson(srsKey, next);
+        return next;
+      });
+
+      if (isNewCard) {
+        const today = getLocalDateKey();
+        setVocabDailyState((prev) => {
+          const base = prev.date === today ? prev : { date: today, counts: emptyDailyCounts() };
+          const next: VocabDailyState = {
+            date: today,
+            counts: {
+              ...base.counts,
+              [cardLanguage]: (base.counts[cardLanguage] ?? 0) + 1,
+            },
+          };
+          writeJson(dailyKey, next);
+          return next;
+        });
+      }
+
+      setNowMs(currentMs);
+      recordTodayActivity();
+    },
+    [accountScope, vocabSrs, recordTodayActivity]
+  );
 
   const markQuestionsSeen = useCallback((ids: string[]) => {
     if (ids.length === 0) return;
@@ -570,6 +790,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setErrors([]);
     setExamHistory([]);
     setVocabulary([]);
+    setVocabSrs({});
+    setVocabDailyState(createEmptyVocabDailyState());
     setSeenQuestionIds([]);
     setActivityDates([]);
     try {
@@ -577,6 +799,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
         window.localStorage.removeItem(key);
       }
       window.localStorage.removeItem(getErrorsStorageKey(accountScope));
+      window.localStorage.removeItem(getVocabStorageKey(accountScope));
+      window.localStorage.removeItem(getVocabSrsStorageKey(accountScope));
+      window.localStorage.removeItem(getVocabDailyStorageKey(accountScope));
       for (const key of LEGACY_STORAGE_KEYS) {
         window.localStorage.removeItem(key);
       }
@@ -612,6 +837,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     [errors, language, nowMs]
   );
 
+  const vocabDailyNewCount = useMemo(() => {
+    const today = getLocalDateKey();
+    if (vocabDailyState.date !== today) return 0;
+    return vocabDailyState.counts[language] ?? 0;
+  }, [vocabDailyState, language]);
+
   const streak = useMemo(() => computeStreak(activityDates), [activityDates]);
 
   const value = useMemo<AppContextValue>(
@@ -641,6 +872,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
       vocabulary,
       addVocabItem,
       removeVocabItem,
+      vocabSrs,
+      vocabDailyNewCount,
+      rateVocabCard,
       seenQuestionIds,
       markQuestionsSeen,
       resetSeenQuestions,
@@ -670,6 +904,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
       vocabulary,
       addVocabItem,
       removeVocabItem,
+      vocabSrs,
+      vocabDailyNewCount,
+      rateVocabCard,
       seenQuestionIds,
       markQuestionsSeen,
       resetSeenQuestions,

@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "bg-v-001",
+    "term": "къща",
+    "translation": "дом (здание)",
+    "example": "Живея в малка къща близо до парка.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-002",
+    "term": "апартамент",
+    "translation": "квартира",
+    "example": "Нашият апартамент е на третия етаж.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-003",
+    "term": "стая",
+    "translation": "комната",
+    "example": "Стаята е светла и много тиха.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-004",
+    "term": "кухня",
+    "translation": "кухня",
+    "example": "Готвя вечерята в кухнята.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-005",
+    "term": "баня",
+    "translation": "ванная комната",
+    "example": "Банята е вдясно от коридора.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-006",
+    "term": "ключ",
+    "translation": "ключ",
+    "example": "Къде е ключът за входната врата?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-007",
+    "term": "врата",
+    "translation": "дверь",
+    "example": "Затвори вратата, моля те.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-008",
+    "term": "прозорец",
+    "translation": "окно",
+    "example": "Сутрин отварям прозореца за чист въздух.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-009",
+    "term": "маса",
+    "translation": "стол",
+    "example": "Книгата е оставена на масата.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-010",
+    "term": "стол",
+    "translation": "стул",
+    "example": "Седни на този удобен стол.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-011",
+    "term": "легло",
+    "translation": "кровать",
+    "example": "Леглото в хотела е много удобно.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-012",
+    "term": "гардероб",
+    "translation": "шкаф для одежды",
+    "example": "Якетата са в гардероба.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-013",
+    "term": "огледало",
+    "translation": "зеркало",
+    "example": "В антрето има голямо огледало.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-014",
+    "term": "лампа",
+    "translation": "лампа",
+    "example": "Включи лампата, вече е тъмно.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-015",
+    "term": "телефон",
+    "translation": "телефон",
+    "example": "Телефонът ми почти няма батерия.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-016",
+    "term": "компютър",
+    "translation": "компьютер",
+    "example": "Вечер работя на компютъра.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-017",
+    "term": "книга",
+    "translation": "книга",
+    "example": "Чета интересна книга преди сън.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-018",
+    "term": "тетрадка",
+    "translation": "тетрадь",
+    "example": "Пиша новите думи в тетрадката.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-019",
+    "term": "химикалка",
+    "translation": "ручка",
+    "example": "Може ли да ми дадеш химикалка?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-020",
+    "term": "чанта",
+    "translation": "сумка",
+    "example": "Чантата ми е пълна с покупки.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-021",
+    "term": "очила",
+    "translation": "очки",
+    "example": "Търся си очилата из целия апартамент.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-022",
+    "term": "часовник",
+    "translation": "часы",
+    "example": "Този часовник работи много точно.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-023",
+    "term": "чадър",
+    "translation": "зонт",
+    "example": "Вземи чадър, може да завали.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-024",
+    "term": "дрехи",
+    "translation": "одежда",
+    "example": "В този магазин има хубави дрехи.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-025",
+    "term": "риза",
+    "translation": "рубашка",
+    "example": "Днес той носи бяла риза.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-026",
+    "term": "панталон",
+    "translation": "брюки",
+    "example": "Този черен панталон ти стои добре.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-027",
+    "term": "рокля",
+    "translation": "платье",
+    "example": "Тя купи синя рокля за празника.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-028",
+    "term": "яке",
+    "translation": "куртка",
+    "example": "Облечи якето си, навън е студено.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-029",
+    "term": "обувки",
+    "translation": "обувь",
+    "example": "Обувките ми са мокри от дъжда.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-030",
+    "term": "времето",
+    "translation": "погода",
+    "example": "Какво ще е времето утре?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-031",
+    "term": "слънце",
+    "translation": "солнце",
+    "example": "Днес слънцето грее цял ден.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-032",
+    "term": "дъжд",
+    "translation": "дождь",
+    "example": "Навън вече вали силен дъжд.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-033",
+    "term": "сняг",
+    "translation": "снег",
+    "example": "През януари има много сняг.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-034",
+    "term": "вятър",
+    "translation": "ветер",
+    "example": "Край морето духа силен вятър.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-035",
+    "term": "облак",
+    "translation": "облако",
+    "example": "Няма нито един облак в небето.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-036",
+    "term": "сутрин",
+    "translation": "утро",
+    "example": "Сутрин пия голяма чаша вода.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-037",
+    "term": "обяд",
+    "translation": "полдень, обед",
+    "example": "Срещаме се точно на обяд.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-038",
+    "term": "следобед",
+    "translation": "после полудня, день",
+    "example": "Този следобед отивам на разходка.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-039",
+    "term": "вечер",
+    "translation": "вечер",
+    "example": "Вечер често гледаме филм.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-040",
+    "term": "нощ",
+    "translation": "ночь",
+    "example": "Лека нощ и сладки сънища!",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-041",
+    "term": "седмица",
+    "translation": "неделя",
+    "example": "Бягам три пъти на седмица.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-042",
+    "term": "месец",
+    "translation": "месяц",
+    "example": "Следващия месец отивам на море.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-043",
+    "term": "година",
+    "translation": "год",
+    "example": "Тази година минава много бързо.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-044",
+    "term": "час",
+    "translation": "час, время",
+    "example": "Колко е часът, моля?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-045",
+    "term": "минута",
+    "translation": "минута",
+    "example": "Идвам след пет минути.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-046",
+    "term": "среща",
+    "translation": "встреча",
+    "example": "Имам важна среща в десет часа.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-047",
+    "term": "здраве",
+    "translation": "здоровье",
+    "example": "Здравето е най-важно от всичко.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-048",
+    "term": "лекар",
+    "translation": "врач",
+    "example": "Лекарят ми изписа лекарство.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-049",
+    "term": "аптека",
+    "translation": "аптека",
+    "example": "Аптеката работи до осем вечерта.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-050",
+    "term": "лекарство",
+    "translation": "лекарство",
+    "example": "Вземай това лекарство след хранене.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-051",
+    "term": "настинка",
+    "translation": "простуда",
+    "example": "Имам лека настинка от вчера.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-052",
+    "term": "спорт",
+    "translation": "спорт",
+    "example": "Спортът ми дава много енергия.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-053",
+    "term": "разходка",
+    "translation": "прогулка",
+    "example": "Хайде на разходка в парка!",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-054",
+    "term": "музика",
+    "translation": "музика",
+    "example": "Слушам музика в автобуса.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-055",
+    "term": "филм",
+    "translation": "фильм",
+    "example": "Този български филм е много хубав.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-056",
+    "term": "снимка",
+    "translation": "фотография",
+    "example": "Може ли да направим една снимка?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-057",
+    "term": "писмо",
+    "translation": "письмо",
+    "example": "Получих писмо от приятел.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-058",
+    "term": "съобщение",
+    "translation": "сообщение",
+    "example": "Прати ми съобщение, като пристигнеш.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-059",
+    "term": "подарък",
+    "translation": "подарок",
+    "example": "Това е много хубав подарък.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-060",
+    "term": "рожден ден",
+    "translation": "день рождения",
+    "example": "Рожденият му ден е през май.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-061",
+    "term": "пари",
+    "translation": "деньги",
+    "example": "Нямам достатъчно пари в брой.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-062",
+    "term": "цена",
+    "translation": "цена",
+    "example": "Каква е цената на този билет?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-063",
+    "term": "карта",
+    "translation": "карта (банковская/обычная)",
+    "example": "Приемате ли плащане с карта?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-064",
+    "term": "касова бележка",
+    "translation": "кассовый чек",
+    "example": "Запазете касовата бележка.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-065",
+    "term": "размер",
+    "translation": "размер",
+    "example": "Имате ли това яке в размер М?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-066",
+    "term": "цвят",
+    "translation": "цвет",
+    "example": "Любимият ми цвят е зелен.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-067",
+    "term": "навик",
+    "translation": "привычка",
+    "example": "Всекидневното четене е добър навик.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-068",
+    "term": "шум",
+    "translation": "шум",
+    "example": "На тази улица има твърде много шум.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-069",
+    "term": "тишина",
+    "translation": "тишина",
+    "example": "Обичам тишината в неделя сутрин.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-070",
+    "term": "съсед",
+    "translation": "сосед",
+    "example": "Нашият съсед е много учтив човек.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-071",
+    "term": "семейство",
+    "translation": "семья",
+    "example": "Семейството ми живее във Варна.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-072",
+    "term": "приятел",
+    "translation": "друг",
+    "example": "Той е най-добрият ми приятел.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-073",
+    "term": "грешка",
+    "translation": "ошибка",
+    "example": "Човек се учи от грешките си.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-074",
+    "term": "въпрос",
+    "translation": "вопрос",
+    "example": "Имам един кратък въпрос.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-075",
+    "term": "отговор",
+    "translation": "ответ",
+    "example": "Благодаря за бързия отговор.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "bg-v-076",
+    "term": "съм",
+    "translation": "быть",
+    "example": "Готов съм за урока по български.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-077",
+    "term": "имам",
+    "translation": "иметь",
+    "example": "Имаме две котки у дома.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-078",
+    "term": "нямам",
+    "translation": "не иметь",
+    "example": "Днес нямам много свободно време.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-079",
+    "term": "отивам",
+    "translation": "идти, отправляться",
+    "example": "Утре отивам в библиотеката.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-080",
+    "term": "идвам",
+    "translation": "приходить, идти сюда",
+    "example": "Идваш ли с нас на кино?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-081",
+    "term": "правя",
+    "translation": "делать",
+    "example": "Какво правиш през уикенда?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-082",
+    "term": "вземам",
+    "translation": "брать",
+    "example": "Всяка сутрин вземам автобуса.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-083",
+    "term": "слагам",
+    "translation": "класть, надевать",
+    "example": "Слагам книгата на бюрото.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-084",
+    "term": "мога",
+    "translation": "мочь",
+    "example": "Може ли да отворя прозореца?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-085",
+    "term": "искам",
+    "translation": "хотеть",
+    "example": "Искам да говоря български свободно.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-086",
+    "term": "трябва",
+    "translation": "нужно, должен",
+    "example": "Трябва да свърша задачата довечера.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-087",
+    "term": "знам",
+    "translation": "знать (факт)",
+    "example": "Знаеш ли къде е гарата?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-088",
+    "term": "познавам",
+    "translation": "знать (человека, место)",
+    "example": "Познавам добре този квартал.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-089",
+    "term": "казвам",
+    "translation": "сказать, говорить",
+    "example": "Как се казва тази дума?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-090",
+    "term": "говоря",
+    "translation": "говорить, разговаривать",
+    "example": "Тя говори бавно и ясно.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-091",
+    "term": "слушам",
+    "translation": "слушать",
+    "example": "Слушам радио, докато готвя.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-092",
+    "term": "чувам",
+    "translation": "слышать",
+    "example": "Извинете, не ви чувам добре.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-093",
+    "term": "гледам",
+    "translation": "смотреть",
+    "example": "Гледаме звездите от балкона.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-094",
+    "term": "виждам",
+    "translation": "видеть",
+    "example": "Виждам висока планина в далечината.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-095",
+    "term": "чета",
+    "translation": "читать",
+    "example": "Той чете вестник всяка сутрин.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-096",
+    "term": "пиша",
+    "translation": "писать",
+    "example": "Пиша кратко съобщение на колегата.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-097",
+    "term": "разбирам",
+    "translation": "понимать",
+    "example": "Разбирам почти целия текст.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-098",
+    "term": "уча",
+    "translation": "учить, учиться",
+    "example": "Уча по двадесет нови думи на ден.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-099",
+    "term": "преподавам",
+    "translation": "преподавать",
+    "example": "Тя преподава история в училище.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-100",
+    "term": "ям",
+    "translation": "есть, кушать",
+    "example": "Обикновено ям в един часа.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-101",
+    "term": "пия",
+    "translation": "пить",
+    "example": "Пия кафе без захар.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-102",
+    "term": "спя",
+    "translation": "спать",
+    "example": "Детето вече спи спокойно.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-103",
+    "term": "събуждам се",
+    "translation": "просыпаться",
+    "example": "Събуждам се рано и в събота.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-104",
+    "term": "ставам",
+    "translation": "вставать; становиться",
+    "example": "Ставам в седем часа всяка сутрин.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-105",
+    "term": "лягам си",
+    "translation": "ложиться спать",
+    "example": "В работни дни си лягам преди полунощ.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-106",
+    "term": "обличам се",
+    "translation": "одеваться",
+    "example": "Обличам се бързо преди работа.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-107",
+    "term": "работя",
+    "translation": "работать",
+    "example": "Работя в малък офис в центъра.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-108",
+    "term": "живея",
+    "translation": "жить",
+    "example": "Те живеят близо до реката.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-109",
+    "term": "обичам",
+    "translation": "любить",
+    "example": "Много обичам да пътувам с влак.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-110",
+    "term": "предпочитам",
+    "translation": "предпочитать",
+    "example": "Вечер предпочитам чай пред кафе.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-111",
+    "term": "харесвам",
+    "translation": "нравиться",
+    "example": "Много харесвам тази тиха улица.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-112",
+    "term": "купувам",
+    "translation": "покупать",
+    "example": "Отивам да купувам пресен хляб.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-113",
+    "term": "продавам",
+    "translation": "продавать",
+    "example": "Тук продават много хубави плодове.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-114",
+    "term": "плащам",
+    "translation": "платить",
+    "example": "Мога ли да платя в брой?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-115",
+    "term": "струвам",
+    "translation": "стоить",
+    "example": "Колко струва този билет?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-116",
+    "term": "давам",
+    "translation": "давать",
+    "example": "Давам ти моя номер.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-117",
+    "term": "получавам",
+    "translation": "получать",
+    "example": "Сутринта получих пратката.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-118",
+    "term": "пращам",
+    "translation": "отправлять",
+    "example": "Веднага ти пращам снимките.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-119",
+    "term": "търся",
+    "translation": "искать",
+    "example": "Търся отворена аптека наблизо.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-120",
+    "term": "намирам",
+    "translation": "находить",
+    "example": "Намирам това правило за много ясно.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-121",
+    "term": "губя",
+    "translation": "терять",
+    "example": "Не губи билета за влака!",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-122",
+    "term": "забравям",
+    "translation": "забывать",
+    "example": "Забравих шала си в кафенето.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-123",
+    "term": "помня",
+    "translation": "помнить",
+    "example": "Добре помня нашата първа среща.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-124",
+    "term": "чакам",
+    "translation": "ждать",
+    "example": "Чакам автобуса от десет минути.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-125",
+    "term": "тръгвам",
+    "translation": "отправляться, уходить",
+    "example": "Влакът тръгва след две минути.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-126",
+    "term": "пристигам",
+    "translation": "прибывать, приезжать",
+    "example": "Пристигаме на гарата на обяд.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-127",
+    "term": "оставам",
+    "translation": "оставаться",
+    "example": "Тази вечер оставам вкъщи.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-128",
+    "term": "влизам",
+    "translation": "входить",
+    "example": "Влизайте, вратата е отворена!",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-129",
+    "term": "излизам",
+    "translation": "выходить",
+    "example": "Излизаме на кратка разходка.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-130",
+    "term": "качвам се",
+    "translation": "подниматься; садиться (в транспорт)",
+    "example": "Качвам се на втория етаж пеша.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-131",
+    "term": "слизам",
+    "translation": "спускаться; выходить (из транспорта)",
+    "example": "Слизаме на следващата спирка.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-132",
+    "term": "отварям",
+    "translation": "открывать",
+    "example": "Музеят отваря в девет часа.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-133",
+    "term": "затварям",
+    "translation": "закрывать",
+    "example": "Пекарната затваря в неделя.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-134",
+    "term": "започвам",
+    "translation": "начинать",
+    "example": "Филмът започва точно сега.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-135",
+    "term": "свършвам",
+    "translation": "заканчивать",
+    "example": "Днес свършвам работа по-рано.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-136",
+    "term": "избирам",
+    "translation": "выбирать",
+    "example": "Избирам десерт с шоколад.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-137",
+    "term": "помагам",
+    "translation": "помогать",
+    "example": "Благодаря, че ми помагаш!",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-138",
+    "term": "питам",
+    "translation": "спрашивать",
+    "example": "Не се притеснявай да питаш.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-139",
+    "term": "отговарям",
+    "translation": "отвечать",
+    "example": "Той винаги отговаря учтиво.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-140",
+    "term": "обяснявам",
+    "translation": "объяснять",
+    "example": "Може ли да обясните това изречение?",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-141",
+    "term": "опитвам",
+    "translation": "пробовать, пытаться",
+    "example": "Опитвам се да чета всеки ден.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-142",
+    "term": "готвя",
+    "translation": "готовить (еду)",
+    "example": "Вечер готвя зеленчукова супа.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-143",
+    "term": "ходя",
+    "translation": "ходить",
+    "example": "Обичам да ходя пеша край реката.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-144",
+    "term": "тичам",
+    "translation": "бегать",
+    "example": "Сутрин тичам в парка.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-145",
+    "term": "пътувам",
+    "translation": "путешествовать",
+    "example": "Обичаме да пътуваме през есента.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "bg-v-146",
+    "term": "хляб",
+    "translation": "хлеб",
+    "example": "Този хляб е още топъл.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-147",
+    "term": "кифла",
+    "translation": "булочка, круассан",
+    "example": "Вземам топла кифла за закуска.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-148",
+    "term": "масло",
+    "translation": "сливочное масло",
+    "example": "Обичам филия с малко масло.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-149",
+    "term": "сирене",
+    "translation": "брынза, белый сыр",
+    "example": "Българското сирене е много вкусно.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-150",
+    "term": "кашкавал",
+    "translation": "твёрдый сыр",
+    "example": "Сандвичът е с кашкавал и домат.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-151",
+    "term": "мляко",
+    "translation": "молоко",
+    "example": "Слагам малко мляко в кафето.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-152",
+    "term": "кисело мляко",
+    "translation": "йогурт, простокваша",
+    "example": "Закусвам кисело мляко с плодове.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-153",
+    "term": "яйце",
+    "translation": "яйцо",
+    "example": "Купувам шест пресни яйца от пазара.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-154",
+    "term": "месо",
+    "translation": "мясо",
+    "example": "В понеделник не ям месо.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-155",
+    "term": "пиле",
+    "translation": "курица",
+    "example": "Печеното пиле мирише чудесно.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-156",
+    "term": "риба",
+    "translation": "рыба",
+    "example": "Вечеряме риба с лимон и салата.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-157",
+    "term": "ориз",
+    "translation": "рис",
+    "example": "Готвя ориз със зеленчуци.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-158",
+    "term": "макарони",
+    "translation": "макароны",
+    "example": "Макароните стават готови за десет минути.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-159",
+    "term": "супа",
+    "translation": "суп",
+    "example": "През зимата топлата супа сгрява.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-160",
+    "term": "салата",
+    "translation": "салат",
+    "example": "Поръчвам шопска салата за предястие.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-161",
+    "term": "ябълка",
+    "translation": "яблоко",
+    "example": "Ям една ябълка следобед.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-162",
+    "term": "банан",
+    "translation": "банан",
+    "example": "Този банан е много сладък.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-163",
+    "term": "портокал",
+    "translation": "апельсин",
+    "example": "Искам чаша пресен портокалов сок.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-164",
+    "term": "ягода",
+    "translation": "клубника",
+    "example": "Летните ягоди са много ароматни.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-165",
+    "term": "домат",
+    "translation": "помидор",
+    "example": "Нарежи два домата за салатата.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-166",
+    "term": "краставица",
+    "translation": "огурец",
+    "example": "Тази краставица е много свежа.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-167",
+    "term": "картоф",
+    "translation": "картофель",
+    "example": "Обичаме печени картофи на фурна.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-168",
+    "term": "морков",
+    "translation": "морковь",
+    "example": "За супата трябват три моркова.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-169",
+    "term": "лук",
+    "translation": "лук",
+    "example": "Лукът придава вкус на ястието.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-170",
+    "term": "чесън",
+    "translation": "чеснок",
+    "example": "Сложи малко чесън в соса.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-171",
+    "term": "сол",
+    "translation": "соль",
+    "example": "Подай ми солта, моля.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-172",
+    "term": "черен пипер",
+    "translation": "чёрный перец",
+    "example": "Малко черен пипер е достатъчен.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-173",
+    "term": "захар",
+    "translation": "сахар",
+    "example": "Пия чая без захар.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-174",
+    "term": "олио",
+    "translation": "растительное масло",
+    "example": "Готвим с малко зехтин или олио.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-175",
+    "term": "вода",
+    "translation": "вода",
+    "example": "Една бутилка вода, моля.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-176",
+    "term": "кафе",
+    "translation": "кофе; кафе",
+    "example": "Сутрин пия късо кафе.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-177",
+    "term": "чай",
+    "translation": "чай",
+    "example": "Искаш ли зелен или черен чай?",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-178",
+    "term": "сок",
+    "translation": "сок",
+    "example": "Една чаша студен ябълков сок.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-179",
+    "term": "шоколад",
+    "translation": "шоколад",
+    "example": "Черният шоколад ми е любим.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-180",
+    "term": "торта",
+    "translation": "торт",
+    "example": "Тя направи домашна торта с ябълки.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-181",
+    "term": "сладолед",
+    "translation": "мороженое",
+    "example": "Един сладолед с ванилия, моля.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-182",
+    "term": "закуска",
+    "translation": "завтрак",
+    "example": "Закуската е до десет часа.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-183",
+    "term": "вечеря",
+    "translation": "ужин",
+    "example": "Вечерята е готова след петнадесет минути.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-184",
+    "term": "меню",
+    "translation": "меню",
+    "example": "Може ли да видя менюто?",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-185",
+    "term": "сметка",
+    "translation": "счёт (в кафе)",
+    "example": "Сметката, моля!",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-186",
+    "term": "сервитьор",
+    "translation": "официант",
+    "example": "Сервитьорът веднага носи водата.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-187",
+    "term": "чиния",
+    "translation": "тарелка",
+    "example": "Сложи чинията до чашата.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-188",
+    "term": "лъжица",
+    "translation": "ложка",
+    "example": "Трябва ми малка лъжица за кафето.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-189",
+    "term": "вилица",
+    "translation": "вилка",
+    "example": "Вилицата е отляво на чинията.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-190",
+    "term": "нож",
+    "translation": "нож",
+    "example": "Внимавай, този нож е много остър.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "bg-v-191",
+    "term": "гара",
+    "translation": "вокзал",
+    "example": "Централната гара е на десет минути пеша.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-192",
+    "term": "влак",
+    "translation": "поезд",
+    "example": "Влакът за Пловдив пристига навреме.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-193",
+    "term": "билет",
+    "translation": "билет",
+    "example": "Купих билета си през телефона.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-194",
+    "term": "перон",
+    "translation": "перрон, платформа",
+    "example": "Влакът тръгва от перон номер три.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-195",
+    "term": "метро",
+    "translation": "метро",
+    "example": "Метрото е най-бързият транспорт.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-196",
+    "term": "автобус",
+    "translation": "автобус",
+    "example": "Автобусът спира пред музея.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-197",
+    "term": "спирка",
+    "translation": "остановка",
+    "example": "Слизаме на следващата спирка.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-198",
+    "term": "самолет",
+    "translation": "самолёт",
+    "example": "Самолетът излита в осем и тридесет.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-199",
+    "term": "летище",
+    "translation": "аэропорт",
+    "example": "Тръгваме рано за летището.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-200",
+    "term": "куфар",
+    "translation": "чемодан",
+    "example": "Куфарът ми е доста тежък.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-201",
+    "term": "раница",
+    "translation": "рюкзак",
+    "example": "Пътувам само с малка раница.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-202",
+    "term": "паспорт",
+    "translation": "паспорт",
+    "example": "Не забравяй паспорта си!",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-203",
+    "term": "хотел",
+    "translation": "отель",
+    "example": "Хотелът се намира близо до плажа.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-204",
+    "term": "резервация",
+    "translation": "бронирование",
+    "example": "Имам резервация на името на Петров.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-205",
+    "term": "рецепция",
+    "translation": "ресепшен",
+    "example": "Рецепцията работи денонощно.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-206",
+    "term": "град",
+    "translation": "город",
+    "example": "Този град е много приятен за разходки.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-207",
+    "term": "село",
+    "translation": "деревня, село",
+    "example": "Прекарваме лятото на село.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-208",
+    "term": "улица",
+    "translation": "улица",
+    "example": "Тази улица е тиха и пешеходна.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-209",
+    "term": "площад",
+    "translation": "площадь",
+    "example": "На площада има малък пазар.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-210",
+    "term": "мост",
+    "translation": "мост",
+    "example": "Старият мост минава над реката.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-211",
+    "term": "квартал",
+    "translation": "район, квартал",
+    "example": "В този квартал има много кафенета.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-212",
+    "term": "път",
+    "translation": "путь, дорога",
+    "example": "Кой е най-краткият път до центъра?",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-213",
+    "term": "кръстовище",
+    "translation": "перекрёсток",
+    "example": "Завийте наляво на кръстовището.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-214",
+    "term": "светофар",
+    "translation": "светофор",
+    "example": "Спрете на червен светофар!",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-215",
+    "term": "кола",
+    "translation": "автомобиль, машина",
+    "example": "Взехме малка кола за уикенда.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-216",
+    "term": "колело",
+    "translation": "велосипед",
+    "example": "Ходя на работа с колело.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-217",
+    "term": "плаж",
+    "translation": "пляж",
+    "example": "Сутрин плажът е още празен.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-218",
+    "term": "море",
+    "translation": "море",
+    "example": "Обичам шума на морето.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-219",
+    "term": "планина",
+    "translation": "гора",
+    "example": "В неделя отиваме в планината.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-220",
+    "term": "гора",
+    "translation": "лес",
+    "example": "През есента гората е много красива.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-221",
+    "term": "река",
+    "translation": "река",
+    "example": "Край реката има удобна пътека.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-222",
+    "term": "парк",
+    "translation": "парк",
+    "example": "Децата играят в парка.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-223",
+    "term": "музей",
+    "translation": "музей",
+    "example": "В неделя входът за музея е безплатен.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-224",
+    "term": "паметник",
+    "translation": "памятник",
+    "example": "Този паметник е на сто години.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-225",
+    "term": "заминаване",
+    "translation": "отправление",
+    "example": "Заминаването е след десет минути.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-226",
+    "term": "пристигане",
+    "translation": "прибытие",
+    "example": "Пристигането в Бургас е в два часа.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-227",
+    "term": "закъснение",
+    "translation": "опоздание, задержка",
+    "example": "Влакът има петнадесет минути закъснение.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-228",
+    "term": "пътуване",
+    "translation": "путешествие, поездка",
+    "example": "Приятно пътуване!",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-229",
+    "term": "ваканция",
+    "translation": "каникулы, отпуск",
+    "example": "Лятната ваканция започва скоро.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-230",
+    "term": "еднопосочен билет",
+    "translation": "билет в одну сторону",
+    "example": "Един еднопосочен билет за София.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-231",
+    "term": "двупосочен билет",
+    "translation": "билет туда и обратно",
+    "example": "Двупосочният билет е по-изгоден.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-232",
+    "term": "граница",
+    "translation": "граница",
+    "example": "Градът е близо до границата.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-233",
+    "term": "екскурзия",
+    "translation": "экскурсия",
+    "example": "Екскурзията трае един час.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-234",
+    "term": "гледка",
+    "translation": "вид, панорама",
+    "example": "Гледката от върха е невероятна.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-235",
+    "term": "карта на града",
+    "translation": "карта города",
+    "example": "Имате ли безплатна карта на града?",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "bg-v-236",
+    "term": "училище",
+    "translation": "школа",
+    "example": "Училището започва в осем часа.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-237",
+    "term": "университет",
+    "translation": "университет",
+    "example": "Той учи биология в университета.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-238",
+    "term": "урок",
+    "translation": "урок",
+    "example": "Днешният урок е много полезен.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-239",
+    "term": "учител",
+    "translation": "учитель",
+    "example": "Учителят пише правилото на дъската.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-240",
+    "term": "студент",
+    "translation": "студент",
+    "example": "Този студент учи в библиотеката.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-241",
+    "term": "изпит",
+    "translation": "экзамен",
+    "example": "Подготвям се за изпита във вторник.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-242",
+    "term": "библиотека",
+    "translation": "библиотека",
+    "example": "Библиотеката е отворена до седем.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-243",
+    "term": "работа",
+    "translation": "работа",
+    "example": "Работата му изисква много внимание.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-244",
+    "term": "професия",
+    "translation": "профессия",
+    "example": "Каква е професията на сестра ти?",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-245",
+    "term": "офис",
+    "translation": "офис",
+    "example": "Два пъти седмично ходя в офиса.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-246",
+    "term": "фирма",
+    "translation": "фирма, компания",
+    "example": "Тази фирма прави соларни панели.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-247",
+    "term": "колега",
+    "translation": "коллега",
+    "example": "Колегата ми помага с таблицата.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-248",
+    "term": "клиент",
+    "translation": "клиент",
+    "example": "Клиентът е доволен от доставката.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-249",
+    "term": "заплата",
+    "translation": "зарплата",
+    "example": "Получава заплата в края на месеца.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-250",
+    "term": "магазин",
+    "translation": "магазин",
+    "example": "Този магазин работи до късно.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-251",
+    "term": "пекарна",
+    "translation": "пекарня",
+    "example": "Сутрин в пекарната мирише на хляб.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-252",
+    "term": "пазар",
+    "translation": "рынок",
+    "example": "В събота сутрин има голям пазар.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-253",
+    "term": "поща",
+    "translation": "почта",
+    "example": "Отивам до пощата да пратя колет.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-254",
+    "term": "банка",
+    "translation": "банк",
+    "example": "Банката затваря в пет следобед.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-255",
+    "term": "болница",
+    "translation": "больница",
+    "example": "Болницата е в края на булеварда.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-256",
+    "term": "община",
+    "translation": "мэрия, муниципалитет",
+    "example": "Общината се намира на площада.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-257",
+    "term": "кино",
+    "translation": "кинотеатр",
+    "example": "Отиваме ли на кино в петък?",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-258",
+    "term": "театър",
+    "translation": "театр",
+    "example": "В театъра играят нова пиеса.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-259",
+    "term": "вестник",
+    "translation": "газета",
+    "example": "Дядо купува вестник всяка сутрин.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-260",
+    "term": "новини",
+    "translation": "новости",
+    "example": "Слушам новините по радиото.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-261",
+    "term": "държава",
+    "translation": "страна, государство",
+    "example": "Коя държава искаш да посетиш?",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-262",
+    "term": "език",
+    "translation": "язык",
+    "example": "Новият език отваря много врати.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-263",
+    "term": "култура",
+    "translation": "культура",
+    "example": "Местната култура е много богата.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-264",
+    "term": "празник",
+    "translation": "праздник",
+    "example": "Този празник е любим на всички.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-265",
+    "term": "природа",
+    "translation": "природа",
+    "example": "Обичам да прекарвам време сред природата.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-266",
+    "term": "околна среда",
+    "translation": "окружающая среда",
+    "example": "Колелото пази околната среда.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-267",
+    "term": "свят",
+    "translation": "мир",
+    "example": "Искам да видя повече от света.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-268",
+    "term": "живот",
+    "translation": "жизнь",
+    "example": "Животът тук е много спокоен.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-269",
+    "term": "време",
+    "translation": "время",
+    "example": "Нямам много време тази сутрин.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-270",
+    "term": "идея",
+    "translation": "идея",
+    "example": "Това е чудесна идея за събота!",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-271",
+    "term": "проект",
+    "translation": "проект",
+    "example": "Работим по един общ проект.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-272",
+    "term": "проблем",
+    "translation": "проблема",
+    "example": "Можем да решим проблема бързо.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-273",
+    "term": "решение",
+    "translation": "решение",
+    "example": "Намерих много просто решение.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-274",
+    "term": "мнение",
+    "translation": "мнение",
+    "example": "Какво е твоето мнение за книгата?",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-275",
+    "term": "избор",
+    "translation": "выбор",
+    "example": "Тук има голям избор от кафета.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-276",
+    "term": "правило",
+    "translation": "правило",
+    "example": "Това правило се запомня лесно.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-277",
+    "term": "история",
+    "translation": "история",
+    "example": "Историята на града е интересна.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-278",
+    "term": "бъдеще",
+    "translation": "будущее",
+    "example": "Гледам с оптимизъм към бъдещето.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-279",
+    "term": "традиция",
+    "translation": "традиция",
+    "example": "Семейната вечеря е хубава традиция.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-280",
+    "term": "новия град",
+    "translation": "новый город (район)",
+    "example": "В новия град улиците са по-широки.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "bg-v-281",
+    "term": "моля",
+    "translation": "пожалуйста",
+    "example": "Едно кафе, моля.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-282",
+    "term": "много благодаря",
+    "translation": "большое спасибо",
+    "example": "Много благодаря за помощта!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-283",
+    "term": "няма защо",
+    "translation": "не за что",
+    "example": "Благодаря! — Няма защо.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-284",
+    "term": "извинете",
+    "translation": "извините",
+    "example": "Извинете, къде е спирката?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-285",
+    "term": "съжалявам",
+    "translation": "простите, мне жаль",
+    "example": "Съжалявам, малко закъснях.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-286",
+    "term": "приятно ми е",
+    "translation": "приятно познакомиться",
+    "example": "Казвам се Иван. — Приятно ми е!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-287",
+    "term": "как си?",
+    "translation": "как дела?",
+    "example": "Здравей, как си днес?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-288",
+    "term": "добре съм",
+    "translation": "я в порядке / хорошо",
+    "example": "Благодаря, много добре съм.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-289",
+    "term": "не е зле",
+    "translation": "неплохо",
+    "example": "Този ресторант не е зле.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-290",
+    "term": "довиждане",
+    "translation": "до свидания",
+    "example": "Довиждане и хубав ден!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-291",
+    "term": "до скоро",
+    "translation": "до скорого",
+    "example": "До скоро, беше ми приятно!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-292",
+    "term": "до утре",
+    "translation": "до завтра",
+    "example": "Лека вечер и до утре!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-293",
+    "term": "разбира се",
+    "translation": "конечно, разумеется",
+    "example": "Можеш ли да дойдеш? — Разбира се!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-294",
+    "term": "добре, съгласен съм",
+    "translation": "хорошо, я согласен",
+    "example": "В шест часа? — Добре, съгласен съм.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-295",
+    "term": "изобщо не",
+    "translation": "совсем нет",
+    "example": "Уморен ли си? — Изобщо не.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-296",
+    "term": "може би",
+    "translation": "может быть",
+    "example": "Може би утре ще е слънчево.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-297",
+    "term": "с удоволствие",
+    "translation": "с удовольствием",
+    "example": "Идвам с удоволствие в събота.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-298",
+    "term": "бих искал ...",
+    "translation": "я бы хотел ...",
+    "example": "Бих искал маса до прозореца.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-299",
+    "term": "не знам",
+    "translation": "я не знаю",
+    "example": "Къде са ключовете? Не знам.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-300",
+    "term": "не разбирам",
+    "translation": "я не понимаю",
+    "example": "Извинете, не разбирам тази дума.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-301",
+    "term": "може ли да повторите?",
+    "translation": "не могли бы вы повторить?",
+    "example": "Може ли да повторите по-бавно?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-302",
+    "term": "колко струва?",
+    "translation": "сколько это стоит?",
+    "example": "Извинете, колко струва това?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-303",
+    "term": "няма проблем",
+    "translation": "нет проблем",
+    "example": "Закъсняваш? Няма проблем.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-304",
+    "term": "гладен съм",
+    "translation": "я голоден",
+    "example": "Вече е обяд и съм гладен.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-305",
+    "term": "жаден съм",
+    "translation": "я хочу пить",
+    "example": "След спорта съм много жаден.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-306",
+    "term": "топло ми е",
+    "translation": "мне жарко",
+    "example": "Отвори прозореца, топло ми е.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-307",
+    "term": "студено ми е",
+    "translation": "мне холодно",
+    "example": "Студено ми е без якето.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-308",
+    "term": "имам нужда от ...",
+    "translation": "мне нужно ...",
+    "example": "Имам нужда от кратка почивка.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-309",
+    "term": "добър апетит",
+    "translation": "приятного аппетита",
+    "example": "Вечерята е готова, добър апетит!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-310",
+    "term": "успех!",
+    "translation": "удачи!",
+    "example": "Успех на изпита утре!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-311",
+    "term": "честито!",
+    "translation": "поздравляю!",
+    "example": "Изкара изпита? Честито!",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-312",
+    "term": "колко жалко!",
+    "translation": "как жаль!",
+    "example": "Пак вали? Колко жалко!",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-313",
+    "term": "веднага",
+    "translation": "прямо сейчас, немедленно",
+    "example": "Веднага ти се обаждам.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-314",
+    "term": "обикновено",
+    "translation": "обычно",
+    "example": "Обикновено вечерям около осем.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-315",
+    "term": "например",
+    "translation": "например",
+    "example": "Обичам плодове, например ябълки.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-316",
+    "term": "напротив",
+    "translation": "напротив",
+    "example": "Трудно ли е? Не, напротив!",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-317",
+    "term": "всъщност",
+    "translation": "на самом деле",
+    "example": "Всъщност предпочитам влака.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-318",
+    "term": "според мен",
+    "translation": "по-моему",
+    "example": "Според мен този метод работи.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-319",
+    "term": "защото",
+    "translation": "потому что",
+    "example": "Уча вечер, защото е тихо.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-320",
+    "term": "но",
+    "translation": "но",
+    "example": "Късно е, но продължавам.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-321",
+    "term": "затова",
+    "translation": "поэтому",
+    "example": "Вали, затова вземам автобуса.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-322",
+    "term": "докато",
+    "translation": "пока, в то время как",
+    "example": "Чета, докато чаят изстине.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-323",
+    "term": "преди да",
+    "translation": "перед тем как",
+    "example": "Провери чантата преди да тръгнеш.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-324",
+    "term": "след като",
+    "translation": "после того как",
+    "example": "Излизам, след като свърша урока.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-325",
+    "term": "всичко е наред",
+    "translation": "всё в порядке",
+    "example": "Не се притеснявай, всичко е наред.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-326",
+    "term": "хайде!",
+    "translation": "давай, пойдём!",
+    "example": "Готови ли сте? Хайде!",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-327",
+    "term": "между другото",
+    "translation": "кстати, между прочим",
+    "example": "Между другото, утре имаме среща.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-328",
+    "term": "със сигурност",
+    "translation": "наверняка, точно",
+    "example": "Със сигурност ще успееш.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-329",
+    "term": "понякога",
+    "translation": "иногда",
+    "example": "Понякога уча по пътя за работа.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "bg-v-330",
+    "term": "винаги",
+    "translation": "всегда",
+    "example": "Винаги проверявам новите думи.",
+    "level": "A1",
+    "category": "phrases"
+  }
+]

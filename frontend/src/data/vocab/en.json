@@ -1,0 +1,3442 @@
+[
+  {
+    "id": "en-v-001",
+    "term": "ubiquitous",
+    "translation": "вездесущий, повсеместный",
+    "example": "Smartphones have become ubiquitous in modern classrooms.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-002",
+    "term": "ambiguous",
+    "translation": "двусмысленный, неоднозначный",
+    "example": "The survey question was too ambiguous to yield reliable data.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-003",
+    "term": "empirical",
+    "translation": "эмпирический, основанный на опыте",
+    "example": "Their theory lacks strong empirical evidence.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-004",
+    "term": "inherent",
+    "translation": "присущий, неотъемлемый",
+    "example": "Every investment carries an inherent level of risk.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-005",
+    "term": "preliminary",
+    "translation": "предварительный",
+    "example": "Preliminary findings suggest a steady decline in emissions.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-006",
+    "term": "comprehensive",
+    "translation": "всесторонний, исчерпывающий",
+    "example": "The committee published a comprehensive report on urban housing.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-007",
+    "term": "substantial",
+    "translation": "существенный, значительный",
+    "example": "There has been a substantial increase in renewable energy use.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-008",
+    "term": "negligible",
+    "translation": "незначительный, пренебрежимо малый",
+    "example": "The difference between the two samples was statistically negligible.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-009",
+    "term": "viable",
+    "translation": "жизнеспособный, осуществимый",
+    "example": "Solar power is now a viable alternative to coal.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-010",
+    "term": "coherent",
+    "translation": "связный, логичный",
+    "example": "Your essay needs a more coherent argument from start to finish.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-011",
+    "term": "plausible",
+    "translation": "правдоподобный, вероятный",
+    "example": "She offered a plausible explanation for the sudden drop in sales.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-012",
+    "term": "rigorous",
+    "translation": "строгий, тщательный",
+    "example": "Medical products undergo rigorous testing before approval.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-013",
+    "term": "concurrent",
+    "translation": "одновременный, параллельный",
+    "example": "Two concurrent studies reached almost identical conclusions.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-014",
+    "term": "finite",
+    "translation": "ограниченный, конечный",
+    "example": "Fossil fuels are a finite resource that will eventually run out.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-015",
+    "term": "implicit",
+    "translation": "неявный, подразумеваемый",
+    "example": "There was an implicit agreement not to raise the issue publicly.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-016",
+    "term": "explicit",
+    "translation": "явный, чётко выраженный",
+    "example": "The contract contains explicit terms regarding overtime pay.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-017",
+    "term": "redundant",
+    "translation": "избыточный, лишний",
+    "example": "Automation has made several routine factory jobs redundant.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-018",
+    "term": "volatile",
+    "translation": "нестабильный, изменчивый",
+    "example": "Currency markets remained volatile throughout the quarter.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-019",
+    "term": "tangible",
+    "translation": "осязаемый, реальный",
+    "example": "The policy produced tangible benefits for small businesses.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-020",
+    "term": "arbitrary",
+    "translation": "произвольный, случайный",
+    "example": "The deadline felt arbitrary and lacked clear justification.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-021",
+    "term": "consensus",
+    "translation": "консенсус, общее согласие",
+    "example": "Scientists have reached a broad consensus on climate change.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-022",
+    "term": "hypothesis",
+    "translation": "гипотеза",
+    "example": "The experiment was designed to test our initial hypothesis.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-023",
+    "term": "methodology",
+    "translation": "методология",
+    "example": "The paper clearly outlines its research methodology.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-024",
+    "term": "correlation",
+    "translation": "корреляция, взаимосвязь",
+    "example": "There is a strong correlation between sleep quality and focus.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-025",
+    "term": "variable",
+    "translation": "переменная",
+    "example": "Temperature was the only variable changed during the trial.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-026",
+    "term": "phenomenon",
+    "translation": "явление, феномен",
+    "example": "Remote work is no longer a temporary phenomenon.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-027",
+    "term": "paradigm",
+    "translation": "парадигма, модель",
+    "example": "Artificial intelligence represents a major paradigm shift in education.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-028",
+    "term": "criterion",
+    "translation": "критерий",
+    "example": "Originality is the primary criterion for the design award.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-029",
+    "term": "discrepancy",
+    "translation": "расхождение, несоответствие",
+    "example": "Auditors noticed a discrepancy between the two financial statements.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-030",
+    "term": "implication",
+    "translation": "последствие, вывод",
+    "example": "The findings have serious implications for public health.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-031",
+    "term": "incentive",
+    "translation": "стимул, побуждение",
+    "example": "Tax breaks provide an incentive for firms to cut waste.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-032",
+    "term": "constraint",
+    "translation": "ограничение, сдерживающий фактор",
+    "example": "Budget constraints forced the team to postpone the launch.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-033",
+    "term": "magnitude",
+    "translation": "масштаб, величина",
+    "example": "Few people understood the full magnitude of the crisis.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-034",
+    "term": "threshold",
+    "translation": "порог, предел",
+    "example": "Noise levels exceeded the safe threshold for residential areas.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-035",
+    "term": "anomaly",
+    "translation": "аномалия, отклонение",
+    "example": "The warm winter was treated as a statistical anomaly.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-036",
+    "term": "bias",
+    "translation": "предвзятость, смещение",
+    "example": "Blind reviews help reduce unconscious bias in grading.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-037",
+    "term": "scope",
+    "translation": "охват, рамки, масштаб",
+    "example": "That topic falls outside the scope of this research.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-038",
+    "term": "aspect",
+    "translation": "аспект, сторона",
+    "example": "We must examine every aspect of the proposal carefully.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-039",
+    "term": "framework",
+    "translation": "структура, рамочная основа",
+    "example": "The treaty establishes a legal framework for cooperation.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-040",
+    "term": "rationale",
+    "translation": "обоснование, логика",
+    "example": "The director explained the rationale behind the restructuring.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-041",
+    "term": "validity",
+    "translation": "обоснованность, достоверность",
+    "example": "Critics questioned the validity of the online poll.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-042",
+    "term": "precedent",
+    "translation": "прецедент",
+    "example": "The court ruling set an important precedent for privacy rights.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-043",
+    "term": "fluctuation",
+    "translation": "колебание, неустойчивость",
+    "example": "Seasonal fluctuations affect tourism revenue every year.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-044",
+    "term": "trajectory",
+    "translation": "траектория, направление развития",
+    "example": "The data points to an upward trajectory in literacy rates.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-045",
+    "term": "attribute",
+    "translation": "приписывать; свойство",
+    "example": "Researchers attribute the recovery to early intervention.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-046",
+    "term": "derive",
+    "translation": "происходить; извлекать, выводить",
+    "example": "Many English medical terms derive from Latin and Greek.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-047",
+    "term": "extrapolate",
+    "translation": "экстраполировать, делать прогноз",
+    "example": "It is risky to extrapolate long-term trends from one week of data.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-048",
+    "term": "substantiate",
+    "translation": "подтверждать фактами, обосновывать",
+    "example": "He failed to substantiate his claim with credible sources.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-049",
+    "term": "refute",
+    "translation": "опровергать",
+    "example": "New satellite imagery helped refute the earlier theory.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-050",
+    "term": "undermine",
+    "translation": "подрывать, ослаблять",
+    "example": "Constant criticism can undermine a student's confidence.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-051",
+    "term": "bolster",
+    "translation": "укреплять, поддерживать",
+    "example": "The new grant will bolster research in marine biology.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-052",
+    "term": "exacerbate",
+    "translation": "усугублять, обострять",
+    "example": "Traffic congestion is exacerbated by poor road maintenance.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-053",
+    "term": "alleviate",
+    "translation": "смягчать, облегчать",
+    "example": "Better insulation can alleviate rising heating costs.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-054",
+    "term": "mitigate",
+    "translation": "смягчать, уменьшать (риск/ущерб)",
+    "example": "Planting trees helps mitigate the urban heat island effect.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-055",
+    "term": "facilitate",
+    "translation": "способствовать, облегчать",
+    "example": "Digital archives facilitate collaboration across continents.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-056",
+    "term": "hamper",
+    "translation": "препятствовать, тормозить",
+    "example": "Heavy snowfall hampered rescue efforts in the mountains.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-057",
+    "term": "deter",
+    "translation": "удерживать, отпугивать",
+    "example": "Higher fines may deter drivers from speeding.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-058",
+    "term": "incentivize",
+    "translation": "стимулировать, мотивировать",
+    "example": "The program aims to incentivize local recycling.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-059",
+    "term": "allocate",
+    "translation": "распределять, выделять",
+    "example": "The council voted to allocate more funds to libraries.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-060",
+    "term": "utilize",
+    "translation": "использовать, применять",
+    "example": "The lab will utilize solar panels to power its sensors.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-061",
+    "term": "assess",
+    "translation": "оценивать",
+    "example": "Teachers assess progress through essays and oral exams.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-062",
+    "term": "evaluate",
+    "translation": "проводить оценку",
+    "example": "It takes years to evaluate the impact of school reforms.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-063",
+    "term": "interpret",
+    "translation": "интерпретировать, толковать",
+    "example": "Different economists interpret the same statistics differently.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-064",
+    "term": "distinguish",
+    "translation": "различать, отличать",
+    "example": "Students must distinguish between fact and opinion.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-065",
+    "term": "emphasize",
+    "translation": "подчёркивать, акцентировать",
+    "example": "The lecture emphasized the need for clear definitions.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-066",
+    "term": "underscore",
+    "translation": "подчёркивать важность",
+    "example": "The recent outage underscores our reliance on stable grids.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-067",
+    "term": "contend",
+    "translation": "утверждать, отстаивать мнение",
+    "example": "Several historians contend that trade drove the expansion.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-068",
+    "term": "postulate",
+    "translation": "постулировать, выдвигать положение",
+    "example": "The article postulates a link between noise and memory loss.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-069",
+    "term": "verify",
+    "translation": "проверять, подтверждать",
+    "example": "Always verify dates against primary historical records.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-070",
+    "term": "corroborate",
+    "translation": "подтверждать (показания/данные)",
+    "example": "Independent witnesses corroborated the scientist's report.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-071",
+    "term": "quantify",
+    "translation": "измерять количественно",
+    "example": "It is hard to quantify the emotional toll of relocation.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-072",
+    "term": "synthesize",
+    "translation": "синтезировать, обобщать",
+    "example": "A strong literature review synthesizes diverse viewpoints.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-073",
+    "term": "scrutinize",
+    "translation": "тщательно изучать, проверять",
+    "example": "Regulators scrutinized the merger for months.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-074",
+    "term": "omit",
+    "translation": "опускать, пропускать",
+    "example": "Do not omit the control group from your summary.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-075",
+    "term": "incorporate",
+    "translation": "включать, интегрировать",
+    "example": "The revised curriculum incorporates more coding labs.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-076",
+    "term": "accumulate",
+    "translation": "накапливать",
+    "example": "Data accumulates rapidly when sensors run continuously.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-077",
+    "term": "diminish",
+    "translation": "уменьшаться, ослабевать",
+    "example": "Public interest began to diminish after the initial hype.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-078",
+    "term": "proliferate",
+    "translation": "быстро распространяться, множиться",
+    "example": "Online learning platforms have proliferated since 2020.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-079",
+    "term": "stagnate",
+    "translation": "застаиваться, переживать стагнацию",
+    "example": "Wage growth tends to stagnate during mild recessions.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-080",
+    "term": "prevail",
+    "translation": "преобладать, побеждать",
+    "example": "Skepticism continues to prevail among older voters.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-081",
+    "term": "predominant",
+    "translation": "преобладающий, основной",
+    "example": "English is the predominant language of aviation.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-082",
+    "term": "marginal",
+    "translation": "незначительный, пограничный",
+    "example": "The upgrade produced only marginal gains in speed.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-083",
+    "term": "acute",
+    "translation": "острый, резкий, сильный",
+    "example": "Many coastal cities face an acute shortage of fresh water.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-084",
+    "term": "chronic",
+    "translation": "хронический, затяжной",
+    "example": "Chronic underfunding hurt regional rail services.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-085",
+    "term": "optimal",
+    "translation": "оптимальный",
+    "example": "This temperature range is optimal for seed germination.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-086",
+    "term": "crucial",
+    "translation": "решающий, критически важный",
+    "example": "Clear feedback is crucial for language acquisition.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-087",
+    "term": "notable",
+    "translation": "примечательный, заметный",
+    "example": "The report highlights several notable exceptions.",
+    "level": "B2",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-088",
+    "term": "intrinsic",
+    "translation": "внутренний, присущий по природе",
+    "example": "Intrinsic motivation leads to deeper learning than rewards.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-089",
+    "term": "extrinsic",
+    "translation": "внешний (о мотивации/факторе)",
+    "example": "Grades are an example of extrinsic motivation.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-090",
+    "term": "cumulative",
+    "translation": "совокупный, накопительный",
+    "example": "The cumulative effect of small habits is enormous.",
+    "level": "C1",
+    "category": "academic"
+  },
+  {
+    "id": "en-v-091",
+    "term": "bring about",
+    "translation": "вызывать, приводить к",
+    "example": "New regulations brought about a sharp fall in accidents.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-092",
+    "term": "carry out",
+    "translation": "проводить, выполнять",
+    "example": "The university carried out a decade-long nutrition study.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-093",
+    "term": "come across",
+    "translation": "случайно наткнуться",
+    "example": "I came across an old journal while cleaning the attic.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-094",
+    "term": "come up with",
+    "translation": "придумать, предложить идею",
+    "example": "The engineering team came up with a cheaper battery design.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-095",
+    "term": "cut down on",
+    "translation": "сократить потребление чего-либо",
+    "example": "He decided to cut down on caffeine before exams.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-096",
+    "term": "do away with",
+    "translation": "упразднить, избавиться от",
+    "example": "Several banks have done away with paper statements.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-097",
+    "term": "draw up",
+    "translation": "составлять (документ/план)",
+    "example": "Lawyers drew up a clear rental agreement.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-098",
+    "term": "figure out",
+    "translation": "разобраться, понять",
+    "example": "It took hours to figure out the cause of the bug.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-099",
+    "term": "get across",
+    "translation": "донести (мысль/идею)",
+    "example": "Visual examples help get complex ideas across.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-100",
+    "term": "give in",
+    "translation": "уступить, сдаться",
+    "example": "The negotiators refused to give in to unfair demands.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-101",
+    "term": "go through",
+    "translation": "пережить; тщательно проверить",
+    "example": "Please go through the draft and mark any errors.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-102",
+    "term": "hold back",
+    "translation": "сдерживать, тормозить",
+    "example": "Fear of failure often holds talented people back.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-103",
+    "term": "keep up with",
+    "translation": "не отставать от, успевать за",
+    "example": "It is hard to keep up with rapid software updates.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-104",
+    "term": "look into",
+    "translation": "расследовать, изучать",
+    "example": "The ministry promised to look into the delayed trains.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-105",
+    "term": "make up for",
+    "translation": "компенсировать, возмещать",
+    "example": "High energy efficiency makes up for the higher initial cost.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-106",
+    "term": "pass on",
+    "translation": "передавать дальше",
+    "example": "Local elders pass on traditional songs to younger generations.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-107",
+    "term": "pay off",
+    "translation": "окупиться, принести результат",
+    "example": "Consistent daily practice always pays off in the end.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-108",
+    "term": "phase out",
+    "translation": "поэтапно выводить из обращения",
+    "example": "Many countries plan to phase out single-use plastics.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-109",
+    "term": "point out",
+    "translation": "указывать, обращать внимание",
+    "example": "The reviewer pointed out two weak paragraphs in my essay.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-110",
+    "term": "put forward",
+    "translation": "выдвигать (предложение/теорию)",
+    "example": "She put forward a realistic timeline for the renovation.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-111",
+    "term": "put off",
+    "translation": "откладывать; отталкивать",
+    "example": "Never put off revising until the night before the test.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-112",
+    "term": "put up with",
+    "translation": "мириться с, терпеть",
+    "example": "Residents refused to put up with the night-time noise.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-113",
+    "term": "result in",
+    "translation": "приводить к (результату)",
+    "example": "Poor ventilation can result in lower concentration.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-114",
+    "term": "rule out",
+    "translation": "исключать (возможность)",
+    "example": "Doctors have ruled out any serious infection.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-115",
+    "term": "run out of",
+    "translation": "израсходовать, остаться без",
+    "example": "The city risks running out of affordable housing.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-116",
+    "term": "set out",
+    "translation": "излагать; отправляться; намереваться",
+    "example": "The article sets out the main goals of the reform.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-117",
+    "term": "set up",
+    "translation": "учредить, основать, настроить",
+    "example": "They set up a non-profit to teach digital literacy.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-118",
+    "term": "sort out",
+    "translation": "разобраться, уладить",
+    "example": "We need to sort out the travel budget before Friday.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-119",
+    "term": "stand out",
+    "translation": "выделяться",
+    "example": "Her clear structure made the presentation stand out.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-120",
+    "term": "step down",
+    "translation": "уйти в отставку",
+    "example": "The chairman chose to step down after ten years.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-121",
+    "term": "sum up",
+    "translation": "подытожить, резюмировать",
+    "example": "To sum up, balanced policies benefit both groups.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-122",
+    "term": "take on",
+    "translation": "взять на себя; нанять",
+    "example": "He took on extra responsibilities during the merger.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-123",
+    "term": "take over",
+    "translation": "взять под контроль, сменить",
+    "example": "A younger architect took over the family studio.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-124",
+    "term": "turn down",
+    "translation": "отклонить; убавить",
+    "example": "The board turned down the first funding proposal.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-125",
+    "term": "turn out",
+    "translation": "оказаться",
+    "example": "The new bus route turned out to be wildly popular.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-126",
+    "term": "work out",
+    "translation": "выработать; получиться; тренироваться",
+    "example": "Both sides managed to work out a compromise.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-127",
+    "term": "account for",
+    "translation": "объяснять; составлять (долю)",
+    "example": "Transport accounts for nearly a quarter of carbon emissions.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-128",
+    "term": "back up",
+    "translation": "подтверждать; делать резервную копию",
+    "example": "Always back up your arguments with concrete examples.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-129",
+    "term": "boil down to",
+    "translation": "сводиться к",
+    "example": "The debate boils down to cost versus sustainability.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-130",
+    "term": "branch out",
+    "translation": "расширяться в новое направление",
+    "example": "The publisher branched out into audio documentaries.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-131",
+    "term": "break down",
+    "translation": "разобрать по частям; сломаться",
+    "example": "Let us break down the budget by department.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-132",
+    "term": "build up",
+    "translation": "наращивать, постепенно развивать",
+    "example": "It takes time to build up active vocabulary.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-133",
+    "term": "call for",
+    "translation": "требовать, призывать к",
+    "example": "Critics are calling for greater transparency in pricing.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-134",
+    "term": "catch on",
+    "translation": "стать популярным; понять",
+    "example": "Reusable coffee cups quickly caught on among students.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-135",
+    "term": "clamp down on",
+    "translation": "жёстко пресекать, бороться с",
+    "example": "Authorities clamped down on illegal dumping.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-136",
+    "term": "cope with",
+    "translation": "справляться с",
+    "example": "Cities must adapt to cope with extreme summer heat.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-137",
+    "term": "count on",
+    "translation": "рассчитывать на",
+    "example": "You can count on steady support from the mentor team.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-138",
+    "term": "die out",
+    "translation": "вымереть, исчезнуть",
+    "example": "Several regional dialects are slowly dying out.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-139",
+    "term": "end up",
+    "translation": "в итоге оказаться",
+    "example": "Many graduates end up working in completely different fields.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-140",
+    "term": "fall behind",
+    "translation": "отставать",
+    "example": "Students who miss lab sessions quickly fall behind.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-141",
+    "term": "give rise to",
+    "translation": "порождать, давать повод к",
+    "example": "Rapid urbanization gave rise to new transit systems.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-142",
+    "term": "go over",
+    "translation": "повторить, тщательно просмотреть",
+    "example": "Let us go over the key formulas before the exam.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-143",
+    "term": "hand in",
+    "translation": "сдавать (работу)",
+    "example": "All essays must be handed in by noon tomorrow.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-144",
+    "term": "iron out",
+    "translation": "уладить (мелкие проблемы/разногласия)",
+    "example": "We met to iron out the final scheduling details.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-145",
+    "term": "lay off",
+    "translation": "уволить по сокращению",
+    "example": "The factory had to lay off twenty seasonal workers.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-146",
+    "term": "live up to",
+    "translation": "соответствовать ожиданиям",
+    "example": "The exhibition lived up to its glowing reviews.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-147",
+    "term": "look down on",
+    "translation": "смотреть свысока на",
+    "example": "Never look down on someone who asks basic questions.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-148",
+    "term": "opt out of",
+    "translation": "отказаться от участия",
+    "example": "Users can opt out of personalized advertisements.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-149",
+    "term": "pick up",
+    "translation": "подхватить, освоить (навык/язык)",
+    "example": "Children pick up natural pronunciation remarkably fast.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-150",
+    "term": "pull off",
+    "translation": "успешно осуществить трудное дело",
+    "example": "The small crew pulled off an ambitious live broadcast.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-151",
+    "term": "scale back",
+    "translation": "сократить масштаб",
+    "example": "The company scaled back its expansion plans.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-152",
+    "term": "single out",
+    "translation": "выделять кого-то/что-то отдельно",
+    "example": "The judge singled out her speech for its clarity.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-153",
+    "term": "spark off",
+    "translation": "спровоцировать, разжечь",
+    "example": "The tax hike sparked off widespread public protests.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-154",
+    "term": "stem from",
+    "translation": "проистекать из, быть вызванным",
+    "example": "Most delays stem from outdated signaling equipment.",
+    "level": "C1",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-155",
+    "term": "wear off",
+    "translation": "постепенно проходить (о действии)",
+    "example": "The novelty of the gadget soon wore off.",
+    "level": "B2",
+    "category": "phrasal"
+  },
+  {
+    "id": "en-v-156",
+    "term": "double-edged sword",
+    "translation": "палка о двух концах",
+    "example": "Social media is a double-edged sword for public debate.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-157",
+    "term": "tip of the iceberg",
+    "translation": "верхушка айсберга",
+    "example": "The visible errors are merely the tip of the iceberg.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-158",
+    "term": "a blessing in disguise",
+    "translation": "нет худа без добра",
+    "example": "Missing that flight turned out to be a blessing in disguise.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-159",
+    "term": "the bottom line",
+    "translation": "суть дела, главный итог",
+    "example": "The bottom line is that prevention costs less than repair.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-160",
+    "term": "on the fence",
+    "translation": "в нерешительности, не определившись",
+    "example": "Many voters remain on the fence about the new tax.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-161",
+    "term": "food for thought",
+    "translation": "пища для размышлений",
+    "example": "Her lecture gave everyone plenty of food for thought.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-162",
+    "term": "get the hang of",
+    "translation": "приноровиться, понять суть",
+    "example": "Once you get the hang of articles, German feels much easier.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-163",
+    "term": "hit the nail on the head",
+    "translation": "попасть в точку",
+    "example": "Your comment about short-term thinking hit the nail on the head.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-164",
+    "term": "in the long run",
+    "translation": "в долгосрочной перспективе",
+    "example": "Buying durable tools saves money in the long run.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-165",
+    "term": "once in a blue moon",
+    "translation": "очень редко, раз в сто лет",
+    "example": "I eat fast food once in a blue moon.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-166",
+    "term": "out of the blue",
+    "translation": "неожиданно, как гром среди ясного неба",
+    "example": "She resigned completely out of the blue.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-167",
+    "term": "piece of cake",
+    "translation": "проще простого",
+    "example": "After a month of drills, the listening section felt like a piece of cake.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-168",
+    "term": "read between the lines",
+    "translation": "читать между строк",
+    "example": "If you read between the lines, the memo signals budget cuts.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-169",
+    "term": "see eye to eye",
+    "translation": "сходиться во мнениях",
+    "example": "The two architects rarely see eye to eye on lighting.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-170",
+    "term": "take with a grain of salt",
+    "translation": "относиться скептически",
+    "example": "Take anonymous online reviews with a grain of salt.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-171",
+    "term": "burn the midnight oil",
+    "translation": "засиживаться допоздна за работой/учёбой",
+    "example": "Graduates burned the midnight oil finishing their theses.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-172",
+    "term": "call it a day",
+    "translation": "закончить работу на сегодня",
+    "example": "We have solved three modules, so let us call it a day.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-173",
+    "term": "cut corners",
+    "translation": "экономить в ущерб качеству",
+    "example": "Contractors who cut corners create serious safety hazards.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-174",
+    "term": "go the extra mile",
+    "translation": "приложить дополнительные усилия",
+    "example": "Great mentors always go the extra mile for learners.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-175",
+    "term": "keep an open mind",
+    "translation": "быть открытым к новым идеям",
+    "example": "Travel encourages people to keep an open mind.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-176",
+    "term": "learn the ropes",
+    "translation": "освоить азы дела",
+    "example": "New interns spend two weeks learning the ropes.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-177",
+    "term": "make ends meet",
+    "translation": "сводить концы с концами",
+    "example": "Rising rents make it harder for families to make ends meet.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-178",
+    "term": "miss the boat",
+    "translation": "упустить возможность",
+    "example": "If we delay investing now, we may miss the boat.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-179",
+    "term": "on the same page",
+    "translation": "на одной волне, одного мнения",
+    "example": "Before coding, let us make sure everyone is on the same page.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-180",
+    "term": "pull yourself together",
+    "translation": "взять себя в руки",
+    "example": "Take a deep breath and pull yourself together before speaking.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-181",
+    "term": "speak volumes",
+    "translation": "быть очень красноречивым",
+    "example": "His silence during the meeting spoke volumes.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-182",
+    "term": "under the weather",
+    "translation": "чувствовать себя неважно",
+    "example": "I stayed home because I felt a bit under the weather.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-183",
+    "term": "weather the storm",
+    "translation": "пережить трудный период",
+    "example": "Small shops struggled to weather the storm of high inflation.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-184",
+    "term": "a drop in the ocean",
+    "translation": "капля в море",
+    "example": "One charity event is a drop in the ocean compared to the need.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-185",
+    "term": "back to the drawing board",
+    "translation": "начать всё с нуля",
+    "example": "The prototype failed testing, so it is back to the drawing board.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-186",
+    "term": "break the ice",
+    "translation": "разрядить обстановку, начать беседу",
+    "example": "A light joke helped break the ice at the seminar.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-187",
+    "term": "by and large",
+    "translation": "в общем и целом",
+    "example": "By and large, the new timetable works smoothly.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-188",
+    "term": "cost an arm and a leg",
+    "translation": "стоить баснословных денег",
+    "example": "Emergency repairs in the city center cost an arm and a leg.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-189",
+    "term": "easier said than done",
+    "translation": "легче сказать, чем сделать",
+    "example": "Cutting screen time in half is easier said than done.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-190",
+    "term": "get out of hand",
+    "translation": "выйти из-под контроля",
+    "example": "The discussion quickly got out of hand without a moderator.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-191",
+    "term": "go hand in hand",
+    "translation": "идти рука об руку",
+    "example": "Economic growth and education often go hand in hand.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-192",
+    "term": "in a nutshell",
+    "translation": "вкратце, в двух словах",
+    "example": "In a nutshell, the study favors shorter meetings.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-193",
+    "term": "let the cat out of the bag",
+    "translation": "проболтаться, выдать секрет",
+    "example": "He accidentally let the cat out of the bag about the prize.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-194",
+    "term": "no stone unturned",
+    "translation": "приложить все возможные усилия",
+    "example": "The team left no stone unturned while checking the data.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-195",
+    "term": "off the beaten track",
+    "translation": "вдали от проторенных маршрутов",
+    "example": "We prefer villages that are off the beaten track.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-196",
+    "term": "play devil's advocate",
+    "translation": "выступить адвокатом дьявола",
+    "example": "Let me play devil's advocate and challenge that assumption.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-197",
+    "term": "ring a bell",
+    "translation": "казаться знакомым",
+    "example": "That author's name definitely rings a bell.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-198",
+    "term": "silver lining",
+    "translation": "луч надежды, светлая сторона",
+    "example": "Every setback hides a silver lining if you look closely.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-199",
+    "term": "the last straw",
+    "translation": "последняя капля",
+    "example": "The canceled evening train was the last straw for commuters.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-200",
+    "term": "think outside the box",
+    "translation": "мыслить нестандартно",
+    "example": "Design sprints reward teams that think outside the box.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-201",
+    "term": "turn a blind eye",
+    "translation": "закрывать глаза на что-то",
+    "example": "Officials should not turn a blind eye to minor violations.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-202",
+    "term": "up in the air",
+    "translation": "под вопросом, не решено",
+    "example": "Our conference dates are still up in the air.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-203",
+    "term": "bite the bullet",
+    "translation": "стиснуть зубы и сделать неприятное",
+    "example": "It is time to bite the bullet and rewrite that chapter.",
+    "level": "C1",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-204",
+    "term": "bridge the gap",
+    "translation": "сократить разрыв",
+    "example": "Evening courses help bridge the gap between school and industry.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-205",
+    "term": "rule of thumb",
+    "translation": "практическое правило, ориентир",
+    "example": "As a rule of thumb, aim for clarity before complexity.",
+    "level": "B2",
+    "category": "idioms"
+  },
+  {
+    "id": "en-v-206",
+    "term": "nevertheless",
+    "translation": "тем не менее, однако",
+    "example": "The method is slow; nevertheless, its accuracy is unmatched.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-207",
+    "term": "nonetheless",
+    "translation": "тем не менее, всё же",
+    "example": "Funding was limited; nonetheless, the clinic stayed open.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-208",
+    "term": "consequently",
+    "translation": "следовательно, в результате",
+    "example": "Rainfall declined; consequently, crop yields dropped sharply.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-209",
+    "term": "furthermore",
+    "translation": "кроме того, более того",
+    "example": "The app works offline; furthermore, it requires zero ads.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-210",
+    "term": "moreover",
+    "translation": "более того, вдобавок",
+    "example": "Electric buses are quiet; moreover, they cut urban pollution.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-211",
+    "term": "whereas",
+    "translation": "тогда как, в то время как",
+    "example": "Paper books need no power, whereas tablets offer search.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-212",
+    "term": "conversely",
+    "translation": "напротив, наоборот",
+    "example": "Urban rents rose; conversely, rural prices stayed flat.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-213",
+    "term": "albeit",
+    "translation": "хотя, пусть и",
+    "example": "The recovery was genuine, albeit slower than predicted.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-214",
+    "term": "provided that",
+    "translation": "при условии что",
+    "example": "You may borrow the lab kit provided that you sign the log.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-215",
+    "term": "in contrast",
+    "translation": "напротив, в отличие от этого",
+    "example": "In contrast, southern regions rely heavily on solar power.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-216",
+    "term": "by contrast",
+    "translation": "по контрасту, в сравнении",
+    "example": "By contrast, train travel produces far fewer emissions.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-217",
+    "term": "on the contrary",
+    "translation": "напротив, совсем наоборот",
+    "example": "It is not a burden; on the contrary, it saves time.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-218",
+    "term": "in spite of",
+    "translation": "несмотря на",
+    "example": "They finished the bridge in spite of severe winter storms.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-219",
+    "term": "regardless of",
+    "translation": "независимо от",
+    "example": "Libraries welcome visitors regardless of their background.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-220",
+    "term": "owing to",
+    "translation": "благодаря, вследствие, из-за",
+    "example": "The flight was diverted owing to dense coastal fog.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-221",
+    "term": "hence",
+    "translation": "следовательно, отсюда",
+    "example": "Solar panels generate surplus power, hence the need for batteries.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-222",
+    "term": "thus",
+    "translation": "таким образом, следовательно",
+    "example": "Costs fell sharply, thus making the device widely accessible.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-223",
+    "term": "thereby",
+    "translation": "тем самым",
+    "example": "They digitized the archive, thereby preserving fragile maps.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-224",
+    "term": "notwithstanding",
+    "translation": "несмотря на, вопреки",
+    "example": "Notwithstanding minor delays, the summit achieved its targets.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-225",
+    "term": "similarly",
+    "translation": "аналогичным образом, точно так же",
+    "example": "Similarly, Nordic schools emphasize outdoor learning.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-226",
+    "term": "likewise",
+    "translation": "также, равным образом",
+    "example": "Parents likewise benefit from flexible working hours.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-227",
+    "term": "subsequently",
+    "translation": "впоследствии, затем",
+    "example": "He studied in Vienna and subsequently moved to Zurich.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-228",
+    "term": "meanwhile",
+    "translation": "тем временем",
+    "example": "Designers updated the UI; meanwhile, engineers fixed caching.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-229",
+    "term": "in addition to",
+    "translation": "в дополнение к, помимо",
+    "example": "In addition to essays, candidates complete an oral task.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-230",
+    "term": "apart from",
+    "translation": "помимо, кроме",
+    "example": "Apart from one typo, the translation is flawless.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-231",
+    "term": "as a result",
+    "translation": "в результате",
+    "example": "As a result, average commuting times fell by ten minutes.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-232",
+    "term": "given that",
+    "translation": "учитывая что",
+    "example": "Given that time is short, let us focus on key points.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-233",
+    "term": "insofar as",
+    "translation": "постольку поскольку",
+    "example": "The rule helps insofar as everyone follows it consistently.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-234",
+    "term": "unless",
+    "translation": "если не",
+    "example": "Progress stalls unless learners review actively.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-235",
+    "term": "otherwise",
+    "translation": "в противном случае, иначе",
+    "example": "Label each sample clearly; otherwise, data gets mixed up.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-236",
+    "term": "alternatively",
+    "translation": "в качестве альтернативы, либо",
+    "example": "Alternatively, we can hold the workshop online.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-237",
+    "term": "to illustrate",
+    "translation": "в качестве иллюстрации",
+    "example": "To illustrate, Sweden tripled its rail freight within a decade.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-238",
+    "term": "specifically",
+    "translation": "конкретно, а именно",
+    "example": "More specifically, night-shift workers report higher fatigue.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-239",
+    "term": "admittedly",
+    "translation": "следует признать, правда",
+    "example": "Admittedly, the interface takes a day to get used to.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-240",
+    "term": "undoubtedly",
+    "translation": "несомненно, без сомнения",
+    "example": "Undoubtedly, literacy transformed human civilization.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-241",
+    "term": "arguably",
+    "translation": "возможно, пожалуй (можно утверждать)",
+    "example": "That album is arguably the most influential of the decade.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-242",
+    "term": "in essence",
+    "translation": "по сути, в сущности",
+    "example": "In essence, spaced repetition fights natural forgetting.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-243",
+    "term": "broadly speaking",
+    "translation": "в общих чертах",
+    "example": "Broadly speaking, both countries face aging populations.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-244",
+    "term": "on the whole",
+    "translation": "в целом",
+    "example": "On the whole, feedback from beta testers was positive.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-245",
+    "term": "in turn",
+    "translation": "в свою очередь",
+    "example": "Higher trust encourages trade, which in turn boosts growth.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-246",
+    "term": "with respect to",
+    "translation": "в отношении, касательно",
+    "example": "With respect to privacy, local storage is preferable.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-247",
+    "term": "in light of",
+    "translation": "в свете (чего-либо)",
+    "example": "In light of recent data, we adjusted our forecast.",
+    "level": "C1",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-248",
+    "term": "for instance",
+    "translation": "например",
+    "example": "For instance, cycling lanes reduce both noise and emissions.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-249",
+    "term": "as long as",
+    "translation": "до тех пор пока; при условии что",
+    "example": "Free access remains as long as you stay offline.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-250",
+    "term": "even though",
+    "translation": "хотя, несмотря на то что",
+    "example": "Even though the text was dense, she grasped the gist.",
+    "level": "B2",
+    "category": "linkers"
+  },
+  {
+    "id": "en-v-251",
+    "term": "aesthetic",
+    "translation": "эстетический; эстетика",
+    "example": "Minimalist architecture favors a calm, functional aesthetic.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-252",
+    "term": "masterpiece",
+    "translation": "шедевр",
+    "example": "That symphony is widely regarded as a timeless masterpiece.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-253",
+    "term": "heritage",
+    "translation": "культурное наследие",
+    "example": "Historic districts protect the city's architectural heritage.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-254",
+    "term": "contemporary",
+    "translation": "современный",
+    "example": "The gallery specializes in contemporary sculpture.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-255",
+    "term": "exhibition",
+    "translation": "выставка",
+    "example": "The photography exhibition attracted record crowds.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-256",
+    "term": "curate",
+    "translation": "курировать, отбирать (выставку/коллекцию)",
+    "example": "She was invited to curate an archive of rare posters.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-257",
+    "term": "patronage",
+    "translation": "меценатство, покровительство",
+    "example": "Renaissance painters relied heavily on private patronage.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-258",
+    "term": "renaissance",
+    "translation": "возрождение, ренессанс",
+    "example": "Independent bookstores are enjoying a quiet renaissance.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-259",
+    "term": "avant-garde",
+    "translation": "авангардный, новаторский",
+    "example": "The festival showcases avant-garde cinema from Europe.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-260",
+    "term": "genre",
+    "translation": "жанр",
+    "example": "Speculative fiction is a rapidly evolving literary genre.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-261",
+    "term": "narrative",
+    "translation": "повествование, нарратив",
+    "example": "The film builds a quiet narrative around memory and place.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-262",
+    "term": "protagonist",
+    "translation": "главный герой",
+    "example": "The protagonist faces a difficult moral dilemma.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-263",
+    "term": "allegory",
+    "translation": "аллегория, иносказание",
+    "example": "The novel serves as a sharp allegory about power.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-264",
+    "term": "satire",
+    "translation": "сатира",
+    "example": "The playwright used clever satire to critique bureaucracy.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-265",
+    "term": "motif",
+    "translation": "мотив, повторяющийся элемент",
+    "example": "Water appears as a recurring motif throughout the poems.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-266",
+    "term": "nuance",
+    "translation": "нюанс, тонкий оттенок",
+    "example": "Good translation captures emotional nuance, not just words.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-267",
+    "term": "authentic",
+    "translation": "подлинный, аутентичный",
+    "example": "Visitors seek authentic local cuisine over tourist menus.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-268",
+    "term": "acclaimed",
+    "translation": "признанный критиками",
+    "example": "The acclaimed director premiered her drama in Berlin.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-269",
+    "term": "evocative",
+    "translation": "вызывающий живые образы/эмоции",
+    "example": "Her evocative descriptions make the desert feel real.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-270",
+    "term": "poignant",
+    "translation": "пронзительный, трогательный",
+    "example": "The documentary ends with a poignant letter from a survivor.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-271",
+    "term": "compelling",
+    "translation": "убедительный, захватывающий",
+    "example": "The museum tells a compelling story of maritime trade.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-272",
+    "term": "thought-provoking",
+    "translation": "заставляющий задуматься",
+    "example": "It was a thought-provoking play about urban loneliness.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-273",
+    "term": "avant-garde music",
+    "translation": "авангардная музыка",
+    "example": "The late-night hall featured avant-garde music and visuals.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-274",
+    "term": "artifact",
+    "translation": "артефакт, памятник старины",
+    "example": "Each bronze artifact was carefully catalogued and dated.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-275",
+    "term": "preservation",
+    "translation": "сохранение, охрана (памятников)",
+    "example": "Historic preservation balances old beauty with modern needs.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-276",
+    "term": "restoration",
+    "translation": "реставрация, восстановление",
+    "example": "The fresco restoration took nearly five years.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-277",
+    "term": "sculpture",
+    "translation": "скульптура",
+    "example": "The marble sculpture stands in the sunlit courtyard.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-278",
+    "term": "canvas",
+    "translation": "холст",
+    "example": "Bold strokes dominate the upper half of the canvas.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-279",
+    "term": "premiere",
+    "translation": "премьера",
+    "example": "Tickets for the opera premiere sold out in minutes.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-280",
+    "term": "repertoire",
+    "translation": "репертуар",
+    "example": "The orchestra expanded its repertoire with folk arrangements.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-281",
+    "term": "choreography",
+    "translation": "хореография",
+    "example": "The minimalist choreography echoed the pulse of the drums.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-282",
+    "term": "manuscript",
+    "translation": "рукопись",
+    "example": "An early manuscript of the poem surfaced in Oxford.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-283",
+    "term": "anthology",
+    "translation": "антология, сборник",
+    "example": "We read an anthology of short essays on architecture.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-284",
+    "term": "cinematography",
+    "translation": "кинематография, операторская работа",
+    "example": "The film won praise for its stark black-and-white cinematography.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-285",
+    "term": "screenplay",
+    "translation": "сценарий (фильма)",
+    "example": "The screenplay adapts a century-old travel diary.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-286",
+    "term": "folklore",
+    "translation": "фольклор, народное творчество",
+    "example": "Local folklore preserves legends about the mountain pass.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-287",
+    "term": "ritual",
+    "translation": "ритуал, обряд",
+    "example": "Morning tea remains a valued daily ritual in many homes.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-288",
+    "term": "custom",
+    "translation": "обычай, традиция",
+    "example": "Exchanging small gifts at New Year is a common custom.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-289",
+    "term": "craftsmanship",
+    "translation": "мастерство, ремесленное искусство",
+    "example": "Hand-woven carpets display extraordinary craftsmanship.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-290",
+    "term": "landmark",
+    "translation": "достопримечательность, ориентир",
+    "example": "The iron bridge quickly became a beloved city landmark.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-291",
+    "term": "monumental",
+    "translation": "монументальный, грандиозный",
+    "example": "Cataloguing the entire library was a monumental task.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-292",
+    "term": "avant-garde art",
+    "translation": "авангардное искусство",
+    "example": "Critics initially mocked avant-garde art before praising it.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-293",
+    "term": "subculture",
+    "translation": "субкультура",
+    "example": "Vinyl collecting grew from a niche subculture into a trend.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-294",
+    "term": "mainstream",
+    "translation": "мейнстрим, массовая культура",
+    "example": "Indie podcasts have firmly entered the mainstream.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-295",
+    "term": "commercialize",
+    "translation": "коммерциализировать",
+    "example": "Some argue tourism tends to commercialize sacred sites.",
+    "level": "C1",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-296",
+    "term": "censorship",
+    "translation": "цензура",
+    "example": "Journalists spoke out against growing online censorship.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-297",
+    "term": "diversity",
+    "translation": "разнообразие, многообразие",
+    "example": "Linguistic diversity enriches global literature.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-298",
+    "term": "identity",
+    "translation": "идентичность, самобытность",
+    "example": "Architecture plays a vital role in shaping civic identity.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-299",
+    "term": "legacy",
+    "translation": "наследие (личности/эпохи)",
+    "example": "The composer left a lasting legacy in film scoring.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-300",
+    "term": "icon",
+    "translation": "икона, знаковая фигура",
+    "example": "She became an icon of modern industrial design.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-301",
+    "term": "vivid",
+    "translation": "яркий, выразительный",
+    "example": "The memoir offers a vivid portrait of post-war Lyon.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-302",
+    "term": "subtle",
+    "translation": "тонкий, едва уловимый",
+    "example": "There is a subtle shift in tone in the final chapter.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-303",
+    "term": "timeless",
+    "translation": "неподвластный времени",
+    "example": "Good typography achieves a clean, timeless elegance.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-304",
+    "term": "overrated",
+    "translation": "переоценённый",
+    "example": "Many critics think the sequel is slightly overrated.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-305",
+    "term": "underrated",
+    "translation": "недооценённый",
+    "example": "That small regional museum is seriously underrated.",
+    "level": "B2",
+    "category": "culture"
+  },
+  {
+    "id": "en-v-306",
+    "term": "infrastructure",
+    "translation": "инфраструктура",
+    "example": "Modern rail infrastructure drives regional prosperity.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-307",
+    "term": "urbanization",
+    "translation": "урбанизация",
+    "example": "Rapid urbanization places pressure on water supplies.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-308",
+    "term": "sustainability",
+    "translation": "устойчивое развитие, экологичность",
+    "example": "Designers now prioritize sustainability from the first sketch.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-309",
+    "term": "inequality",
+    "translation": "неравенство",
+    "example": "Expanding access to education helps reduce inequality.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-310",
+    "term": "demographic",
+    "translation": "демографический",
+    "example": "Demographic shifts are reshaping national pension systems.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-311",
+    "term": "workforce",
+    "translation": "рабочая сила, кадры",
+    "example": "Lifelong training keeps the workforce adaptable.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-312",
+    "term": "automation",
+    "translation": "автоматизация",
+    "example": "Automation speeds up logistics while changing skill demands.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-313",
+    "term": "subsidy",
+    "translation": "субсидия, дотация",
+    "example": "A green subsidy lowered the price of home heat pumps.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-314",
+    "term": "legislation",
+    "translation": "законодательство, законы",
+    "example": "New legislation requires clearer food labeling.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-315",
+    "term": "regulation",
+    "translation": "регулирование, правило",
+    "example": "Strict safety regulation builds public confidence.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-316",
+    "term": "governance",
+    "translation": "управление (государственное/корпоративное)",
+    "example": "Transparent governance reduces wasteful spending.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-317",
+    "term": "accountability",
+    "translation": "подотчётность, ответственность",
+    "example": "Open budgets strengthen civic accountability.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-318",
+    "term": "transparency",
+    "translation": "прозрачность",
+    "example": "Publishing test results increases institutional transparency.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-319",
+    "term": "civic",
+    "translation": "гражданский, общественный",
+    "example": "Voting is both a right and a civic responsibility.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-320",
+    "term": "welfare",
+    "translation": "благосостояние, соцобеспечение",
+    "example": "Public clinics support community welfare across regions.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-321",
+    "term": "disparity",
+    "translation": "несоразмерность, разрыв, неравенство",
+    "example": "The report highlights a wide disparity in internet speeds.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-322",
+    "term": "poverty",
+    "translation": "бедность, нищета",
+    "example": "Targeted scholarships lift families out of poverty.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-323",
+    "term": "affluent",
+    "translation": "зажиточный, состоятельный",
+    "example": "Affluent neighborhoods generally have more green parks.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-324",
+    "term": "marginalized",
+    "translation": "маргинализированный, уязвимый",
+    "example": "The charity supports marginalized youth with job coaching.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-325",
+    "term": "integration",
+    "translation": "интеграция",
+    "example": "Language classes accelerate social integration.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-326",
+    "term": "migration",
+    "translation": "миграция",
+    "example": "Seasonal migration shapes agricultural labor markets.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-327",
+    "term": "displacement",
+    "translation": "перемещение, вытеснение",
+    "example": "Flooding caused the displacement of thousands of residents.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-328",
+    "term": "renewable",
+    "translation": "возобновляемый",
+    "example": "Wind and solar are the fastest-growing renewable sources.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-329",
+    "term": "biodiversity",
+    "translation": "биоразнообразие",
+    "example": "Wetlands preserve essential coastal biodiversity.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-330",
+    "term": "deforestation",
+    "translation": "вырубка лесов",
+    "example": "Curbing deforestation protects soil and global climate.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-331",
+    "term": "emission",
+    "translation": "выброс (газов)",
+    "example": "Rail freight produces a fraction of truck emissions.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-332",
+    "term": "carbon footprint",
+    "translation": "углеродный след",
+    "example": "Local food chains can lower a city's carbon footprint.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-333",
+    "term": "congestion",
+    "translation": "затор, пробка, перегруженность",
+    "example": "Congestion charges encourage commuters to use trams.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-334",
+    "term": "commuter",
+    "translation": "житель пригорода, ежедневно ездящий на работу",
+    "example": "High-speed lines save commuters hours every week.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-335",
+    "term": "housing shortage",
+    "translation": "дефицит жилья",
+    "example": "Zoning reforms aim to ease the urban housing shortage.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-336",
+    "term": "gentrification",
+    "translation": "джентрификация",
+    "example": "Gentrification often forces long-time shops to relocate.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-337",
+    "term": "surveillance",
+    "translation": "наблюдение, слежка",
+    "example": "Debates continue over cameras and public surveillance.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-338",
+    "term": "privacy",
+    "translation": "конфиденциальность, частная жизнь",
+    "example": "Encrypted messaging protects users' digital privacy.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-339",
+    "term": "misinformation",
+    "translation": "дезинформация (непреднамеренная/ложная)",
+    "example": "Media literacy helps readers spot misinformation quickly.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-340",
+    "term": "polarization",
+    "translation": "поляризация",
+    "example": "Algorithms can unintentionally deepen political polarization.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-341",
+    "term": "literacy",
+    "translation": "грамотность",
+    "example": "Adult literacy programs open doors to better employment.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-342",
+    "term": "curriculum",
+    "translation": "учебная программа",
+    "example": "The national curriculum now includes financial planning.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-343",
+    "term": "vocational",
+    "translation": "профессионально-технический",
+    "example": "Vocational colleges train skilled electricians and nurses.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-344",
+    "term": "tuition",
+    "translation": "плата за обучение",
+    "example": "Low university tuition widens access to higher education.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-345",
+    "term": "healthcare",
+    "translation": "здравоохранение",
+    "example": "Preventive healthcare reduces emergency room visits.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-346",
+    "term": "life expectancy",
+    "translation": "ожидаемая продолжительность жизни",
+    "example": "Cleaner air contributed to higher life expectancy.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-347",
+    "term": "well-being",
+    "translation": "благополучие, хорошее самочувствие",
+    "example": "Green spaces measurably improve mental well-being.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-348",
+    "term": "longevity",
+    "translation": "долголетие",
+    "example": "Balanced diets are linked to greater longevity.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-349",
+    "term": "burnout",
+    "translation": "эмоциональное выгорание",
+    "example": "Clear after-hours boundaries prevent workplace burnout.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-350",
+    "term": "productivity",
+    "translation": "продуктивность, производительность",
+    "example": "Shorter, focused sprints often lift team productivity.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-351",
+    "term": "entrepreneurship",
+    "translation": "предпринимательство",
+    "example": "Local hubs foster youth entrepreneurship and mentoring.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-352",
+    "term": "innovation",
+    "translation": "инновация, новшество",
+    "example": "Practical innovation solves everyday problems cheaply.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-353",
+    "term": "outsourcing",
+    "translation": "аутсорсинг",
+    "example": "Outsourcing support reduced overhead for the startup.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-354",
+    "term": "inflation",
+    "translation": "инфляция",
+    "example": "Rising inflation eroded household savings last year.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-355",
+    "term": "recession",
+    "translation": "рецессия, экономический спад",
+    "example": "Public works programs help stabilize jobs during a recession.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-356",
+    "term": "expenditure",
+    "translation": "расходы, траты",
+    "example": "Healthcare accounts for a large share of state expenditure.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-357",
+    "term": "revenue",
+    "translation": "доход, выручка",
+    "example": "Museum ticket revenue returned to pre-pandemic levels.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-358",
+    "term": "deficit",
+    "translation": "дефицит, нехватка",
+    "example": "The district trimmed costs to close its budget deficit.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-359",
+    "term": "surplus",
+    "translation": "излишек, профицит",
+    "example": "The region exported its annual grain surplus.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-360",
+    "term": "stakeholder",
+    "translation": "заинтересованная сторона",
+    "example": "Every stakeholder participated in the planning workshop.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-361",
+    "term": "consumerism",
+    "translation": "консюмеризм, общество потребления",
+    "example": "Repair cafés push back against disposable consumerism.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-362",
+    "term": "philanthropy",
+    "translation": "благотворительность, филантропия",
+    "example": "Private philanthropy funded the new children's wing.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-363",
+    "term": "grassroots",
+    "translation": "низовой, инициированный гражданами",
+    "example": "A grassroots campaign saved the neighborhood park.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-364",
+    "term": "referendum",
+    "translation": "референдум",
+    "example": "Citizens voted on the transit bond in a referendum.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-365",
+    "term": "diplomacy",
+    "translation": "дипломатия",
+    "example": "Patient diplomacy prevented the border dispute from escalating.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-366",
+    "term": "sanction",
+    "translation": "санкция; санкционировать",
+    "example": "International sanctions disrupted energy shipments.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-367",
+    "term": "solidarity",
+    "translation": "солидарность",
+    "example": "Neighbors showed remarkable solidarity after the storm.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-368",
+    "term": "resilience",
+    "translation": "устойчивость, способность восстанавливаться",
+    "example": "Community resilience matters most during emergencies.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-369",
+    "term": "cohesion",
+    "translation": "сплочённость",
+    "example": "Shared public spaces strengthen social cohesion.",
+    "level": "C1",
+    "category": "society"
+  },
+  {
+    "id": "en-v-370",
+    "term": "privilege",
+    "translation": "привилегия",
+    "example": "Access to quiet study rooms is an underrated privilege.",
+    "level": "B2",
+    "category": "society"
+  },
+  {
+    "id": "en-v-371",
+    "term": "advocate",
+    "translation": "выступать за, поддерживать",
+    "example": "Many doctors advocate daily walking for heart health.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-372",
+    "term": "acknowledge",
+    "translation": "признавать",
+    "example": "The report acknowledges several limitations in the survey.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-373",
+    "term": "acquire",
+    "translation": "приобретать, усваивать",
+    "example": "Adults acquire new grammar faster with clear patterns.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-374",
+    "term": "adapt",
+    "translation": "адаптироваться, приспосабливать",
+    "example": "Local farms must adapt to hotter, drier summers.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-375",
+    "term": "adhere",
+    "translation": "придерживаться, соблюдать",
+    "example": "All labs adhere strictly to hygiene guidelines.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-376",
+    "term": "anticipate",
+    "translation": "предвидеть, ожидать",
+    "example": "Planners anticipate higher passenger numbers in July.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-377",
+    "term": "clarify",
+    "translation": "прояснять, уточнять",
+    "example": "Could you clarify what that metric measures?",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-378",
+    "term": "collaborate",
+    "translation": "сотрудничать",
+    "example": "Engineers collaborate closely with urban planners.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-379",
+    "term": "comply",
+    "translation": "соблюдать, подчиняться (правилам)",
+    "example": "Every supplier must comply with labor standards.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-380",
+    "term": "compromise",
+    "translation": "идти на компромисс; ставить под угрозу",
+    "example": "Do not compromise sleep during exam week.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-381",
+    "term": "conceive",
+    "translation": "задумывать, представлять себе",
+    "example": "It is hard to conceive life without instant maps.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-382",
+    "term": "confront",
+    "translation": "сталкиваться лицом к лицу, противостоять",
+    "example": "We must confront the backlog honestly.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-383",
+    "term": "consolidate",
+    "translation": "укреплять, объединять",
+    "example": "Spaced reviews consolidate fragile memories.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-384",
+    "term": "constitute",
+    "translation": "составлять, являться",
+    "example": "These five clauses constitute the core of the law.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-385",
+    "term": "cultivate",
+    "translation": "развивать, взращивать",
+    "example": "Reading widely helps cultivate a precise vocabulary.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-386",
+    "term": "curb",
+    "translation": "сдерживать, ограничивать",
+    "example": "Speed cameras help curb reckless driving near schools.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-387",
+    "term": "delegate",
+    "translation": "делегировать, поручать",
+    "example": "Effective leads delegate routine tasks clearly.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-388",
+    "term": "demonstrate",
+    "translation": "демонстрировать, доказывать",
+    "example": "The chart demonstrates a clear seasonal drop.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-389",
+    "term": "depict",
+    "translation": "изображать, описывать",
+    "example": "The mural depicts artisans working along the river.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-390",
+    "term": "deteriorate",
+    "translation": "ухудшаться",
+    "example": "Road conditions deteriorate quickly in freezing rain.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-391",
+    "term": "deviate",
+    "translation": "отклоняться",
+    "example": "Rarely did the project deviate from its core scope.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-392",
+    "term": "disrupt",
+    "translation": "нарушать, радикально менять",
+    "example": "Heavy fog disrupted flights across the continent.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-393",
+    "term": "embrace",
+    "translation": "принимать с энтузиазмом; охватывать",
+    "example": "The team embraced simple, offline-first tools.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-394",
+    "term": "emerge",
+    "translation": "появляться, возникать",
+    "example": "New career paths emerge as technology matures.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-395",
+    "term": "enable",
+    "translation": "позволять, давать возможность",
+    "example": "Caching enables instant rule lookup without Wi-Fi.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-396",
+    "term": "endure",
+    "translation": "выдерживать, сохраняться",
+    "example": "Well-crafted buildings endure for centuries.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-397",
+    "term": "enhance",
+    "translation": "улучшать, усиливать",
+    "example": "Subtitles can enhance listening comprehension.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-398",
+    "term": "ensure",
+    "translation": "обеспечивать, гарантировать",
+    "example": "Double-checking sources ensures factual accuracy.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-399",
+    "term": "escalate",
+    "translation": "усиливаться, обостряться",
+    "example": "Repair bills escalate if minor leaks go ignored.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-400",
+    "term": "exceed",
+    "translation": "превышать",
+    "example": "Demand for the course exceeded our wildest forecasts.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-401",
+    "term": "exclude",
+    "translation": "исключать",
+    "example": "The sample excludes respondents under eighteen.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-402",
+    "term": "exploit",
+    "translation": "эксплуатировать; использовать",
+    "example": "Smart apps exploit short commutes for quick drills.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-403",
+    "term": "foster",
+    "translation": "способствовать развитию, поощрять",
+    "example": "Small seminars foster lively, thoughtful discussion.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-404",
+    "term": "generate",
+    "translation": "создавать, вырабатывать",
+    "example": "Turbines generate clean power along the ridge.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-405",
+    "term": "highlight",
+    "translation": "выделять, подчёркивать",
+    "example": "Color coding highlights tense markers instantly.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-406",
+    "term": "hinder",
+    "translation": "мешать, препятствовать",
+    "example": "Poor lighting can hinder reading speed.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-407",
+    "term": "implement",
+    "translation": "внедрять, реализовывать",
+    "example": "The town plans to implement dedicated bike lanes.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-408",
+    "term": "imply",
+    "translation": "подразумевать, намекать",
+    "example": "Higher sales do not necessarily imply higher profit.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-409",
+    "term": "indicate",
+    "translation": "указывать, свидетельствовать",
+    "example": "Early tests indicate stable battery life.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-410",
+    "term": "initiate",
+    "translation": "начинать, инициировать",
+    "example": "Students initiated a weekly conversation club.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-411",
+    "term": "integrate",
+    "translation": "интегрировать, объединять",
+    "example": "The update integrates flashcards into reading mode.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-412",
+    "term": "justify",
+    "translation": "оправдывать, обосновывать",
+    "example": "Clear time savings justify the modest investment.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-413",
+    "term": "maintain",
+    "translation": "поддерживать; утверждать",
+    "example": "It takes effort to maintain fluency in three languages.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-414",
+    "term": "negotiate",
+    "translation": "вести переговоры",
+    "example": "The unions negotiated safer shift schedules.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-415",
+    "term": "nurture",
+    "translation": "поддерживать, развивать, лелеять",
+    "example": "Good editors nurture a writer's natural voice.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-416",
+    "term": "overlook",
+    "translation": "упускать из виду, не замечать",
+    "example": "Never overlook basic prepositions in exam essays.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-417",
+    "term": "persist",
+    "translation": "упорствовать, сохраняться",
+    "example": "The software glitch persisted after a restart.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-418",
+    "term": "prioritize",
+    "translation": "расставлять приоритеты",
+    "example": "Always prioritize high-frequency verbs first.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-419",
+    "term": "promote",
+    "translation": "продвигать, способствовать",
+    "example": "Public parks promote healthy neighborhood life.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-420",
+    "term": "pursue",
+    "translation": "преследовать (цель), заниматься",
+    "example": "She chose to pursue a career in acoustics.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-421",
+    "term": "reinforce",
+    "translation": "усиливать, закреплять",
+    "example": "Active recall reinforces memory far better than rereading.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-422",
+    "term": "relinquish",
+    "translation": "отказываться от, уступать",
+    "example": "He was reluctant to relinquish control of the archive.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-423",
+    "term": "rely",
+    "translation": "полагаться (на)",
+    "example": "Tourists rely heavily on offline maps abroad.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-424",
+    "term": "resolve",
+    "translation": "разрешать (проблему/спор)",
+    "example": "Calm dialogue helped resolve the billing error.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-425",
+    "term": "retain",
+    "translation": "сохранять, удерживать в памяти",
+    "example": "Short daily sessions help learners retain words longer.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-426",
+    "term": "revise",
+    "translation": "пересматривать; повторять к экзамену",
+    "example": "We revised the glossary to fix outdated terms.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-427",
+    "term": "streamline",
+    "translation": "оптимизировать, упрощать",
+    "example": "Templates streamline repetitive writing tasks.",
+    "level": "C1",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-428",
+    "term": "sustain",
+    "translation": "поддерживать (длительно)",
+    "example": "It is difficult to sustain focus without short breaks.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-429",
+    "term": "tackle",
+    "translation": "браться за решение (проблемы)",
+    "example": "Let us tackle the hardest grammar rule first.",
+    "level": "B2",
+    "category": "verbs"
+  },
+  {
+    "id": "en-v-430",
+    "term": "transform",
+    "translation": "преобразовывать, кардинально менять",
+    "example": "Fast trains transformed travel between the two capitals.",
+    "level": "B2",
+    "category": "verbs"
+  }
+]

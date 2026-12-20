@@ -1,0 +1,2642 @@
+[
+  {
+    "id": "fr-v-001",
+    "term": "la maison",
+    "translation": "дом",
+    "example": "J'habite dans une petite maison près du parc.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-002",
+    "term": "l'appartement (m)",
+    "translation": "квартира",
+    "example": "Notre appartement est au troisième étage.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-003",
+    "term": "la chambre",
+    "translation": "комната, спальня",
+    "example": "Ma chambre est calme et lumineuse.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-004",
+    "term": "la cuisine",
+    "translation": "кухня",
+    "example": "Nous préparons le dîner dans la cuisine.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-005",
+    "term": "la salle de bains",
+    "translation": "ванная комната",
+    "example": "La salle de bains est à droite du couloir.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-006",
+    "term": "la clé",
+    "translation": "ключ",
+    "example": "Où est la clé de la porte d'entrée ?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-007",
+    "term": "la porte",
+    "translation": "дверь",
+    "example": "Ferme la porte, s'il te plaît.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-008",
+    "term": "la fenêtre",
+    "translation": "окно",
+    "example": "J'ouvre la fenêtre le matin pour aérer.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-009",
+    "term": "la table",
+    "translation": "стол",
+    "example": "Le livre est posé sur la table.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-010",
+    "term": "la chaise",
+    "translation": "стул",
+    "example": "Assieds-toi sur cette chaise confortable.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-011",
+    "term": "le lit",
+    "translation": "кровать",
+    "example": "Le lit est très grand dans cet hôtel.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-012",
+    "term": "l'armoire (f)",
+    "translation": "шкаф",
+    "example": "Les manteaux sont dans l'armoire.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-013",
+    "term": "le miroir",
+    "translation": "зеркало",
+    "example": "Il y a un grand miroir dans l'entrée.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-014",
+    "term": "la lampe",
+    "translation": "лампа",
+    "example": "Allume la lampe, il fait sombre.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-015",
+    "term": "le téléphone",
+    "translation": "телефон",
+    "example": "Mon téléphone n'a plus de batterie.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-016",
+    "term": "l'ordinateur (m)",
+    "translation": "компьютер",
+    "example": "Je travaille sur mon ordinateur le soir.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-017",
+    "term": "le livre",
+    "translation": "книга",
+    "example": "Je lis un livre passionnant avant de dormir.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-018",
+    "term": "le cahier",
+    "translation": "тетрадь",
+    "example": "J'écris les nouveaux mots dans mon cahier.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-019",
+    "term": "le stylo",
+    "translation": "ручка",
+    "example": "Tu peux me prêter un stylo bleu ?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-020",
+    "term": "le sac",
+    "translation": "сумка",
+    "example": "Mon sac est plein de courses.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-021",
+    "term": "les lunettes (f)",
+    "translation": "очки",
+    "example": "Je cherche mes lunettes partout.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-022",
+    "term": "la montre",
+    "translation": "наручные часы",
+    "example": "Cette montre marche très bien.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-023",
+    "term": "le parapluie",
+    "translation": "зонт",
+    "example": "Prends un parapluie, il va pleuvoir.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-024",
+    "term": "le vêtement",
+    "translation": "одежда",
+    "example": "Ce magasin vend des vêtements simples.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-025",
+    "term": "la chemise",
+    "translation": "рубашка",
+    "example": "Il porte une chemise blanche aujourd'hui.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-026",
+    "term": "le pantalon",
+    "translation": "брюки",
+    "example": "Ce pantalon noir te va très bien.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-027",
+    "term": "la robe",
+    "translation": "платье",
+    "example": "Elle a acheté une robe bleue pour la fête.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-028",
+    "term": "le manteau",
+    "translation": "пальто",
+    "example": "Mets ton manteau, il fait froid dehors.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-029",
+    "term": "les chaussures (f)",
+    "translation": "обувь, туфли",
+    "example": "Mes chaussures sont mouillées à cause de la pluie.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-030",
+    "term": "la météo",
+    "translation": "погода, прогноз погоды",
+    "example": "Quelle est la météo pour demain ?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-031",
+    "term": "le soleil",
+    "translation": "солнце",
+    "example": "Aujourd'hui, le soleil brille toute la journée.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-032",
+    "term": "la pluie",
+    "translation": "дождь",
+    "example": "La pluie commence déjà à tomber.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-033",
+    "term": "la neige",
+    "translation": "снег",
+    "example": "En janvier, il y a beaucoup de neige.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-034",
+    "term": "le vent",
+    "translation": "ветер",
+    "example": "Le vent souffle fort près de la mer.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-035",
+    "term": "le nuage",
+    "translation": "облако",
+    "example": "Il n'y a aucun nuage dans le ciel.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-036",
+    "term": "le matin",
+    "translation": "утро",
+    "example": "Le matin, je bois un grand verre d'eau.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-037",
+    "term": "le midi",
+    "translation": "полдень",
+    "example": "Nous mangeons ensemble à midi.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-038",
+    "term": "l'après-midi (m/f)",
+    "translation": "день, время после полудня",
+    "example": "Cet après-midi, je vais à la piscine.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-039",
+    "term": "le soir",
+    "translation": "вечер",
+    "example": "Le soir, nous regardons un film.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-040",
+    "term": "la nuit",
+    "translation": "ночь",
+    "example": "Bonne nuit, fais de beaux rêves !",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-041",
+    "term": "la semaine",
+    "translation": "неделя",
+    "example": "Je cours trois fois par semaine.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-042",
+    "term": "le mois",
+    "translation": "месяц",
+    "example": "Le mois prochain, je pars en vacances.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-043",
+    "term": "l'année (f)",
+    "translation": "год",
+    "example": "Cette année passe très vite.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-044",
+    "term": "l'heure (f)",
+    "translation": "час, время",
+    "example": "Quelle heure est-il, s'il vous plaît ?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-045",
+    "term": "la minute",
+    "translation": "минута",
+    "example": "J'arrive dans cinq minutes.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-046",
+    "term": "le rendez-vous",
+    "translation": "встреча, запись",
+    "example": "J'ai un rendez-vous chez le dentiste.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-047",
+    "term": "la santé",
+    "translation": "здоровье",
+    "example": "La santé est plus importante que tout.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-048",
+    "term": "le médecin",
+    "translation": "врач",
+    "example": "Le médecin me donne une ordonnance.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-049",
+    "term": "la pharmacie",
+    "translation": "аптека",
+    "example": "La pharmacie est ouverte jusqu'à vingt heures.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-050",
+    "term": "le médicament",
+    "translation": "лекарство",
+    "example": "Prenez ce médicament après le repas.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-051",
+    "term": "le rhume",
+    "translation": "простуда, насморк",
+    "example": "J'ai un petit rhume depuis hier.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-052",
+    "term": "le sport",
+    "translation": "спорт",
+    "example": "Faire du sport donne beaucoup d'énergie.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-053",
+    "term": "la promenade",
+    "translation": "прогулка",
+    "example": "Faisons une promenade dans le quartier.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-054",
+    "term": "la musique",
+    "translation": "музыка",
+    "example": "J'écoute de la musique dans le métro.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-055",
+    "term": "le film",
+    "translation": "фильм",
+    "example": "Ce film français est vraiment drôle.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-056",
+    "term": "la photo",
+    "translation": "фотография",
+    "example": "Tu peux prendre une photo ici ?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-057",
+    "term": "la lettre",
+    "translation": "письмо",
+    "example": "J'ai reçu une lettre de mon cousin.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-058",
+    "term": "le message",
+    "translation": "сообщение",
+    "example": "Envoie-moi un message quand tu arrives.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-059",
+    "term": "le cadeau",
+    "translation": "подарок",
+    "example": "C'est un beau cadeau d'anniversaire.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-060",
+    "term": "l'anniversaire (m)",
+    "translation": "день рождения",
+    "example": "Son anniversaire est le douze mars.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-061",
+    "term": "l'argent (m)",
+    "translation": "деньги",
+    "example": "Je n'ai pas assez d'argent liquide.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-062",
+    "term": "le prix",
+    "translation": "цена",
+    "example": "Quel est le prix de ce billet ?",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-063",
+    "term": "la carte bancaire",
+    "translation": "банковская карта",
+    "example": "Vous acceptez la carte bancaire ?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-064",
+    "term": "le ticket de caisse",
+    "translation": "кассовый чек",
+    "example": "Vous voulez le ticket de caisse ?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-065",
+    "term": "la taille",
+    "translation": "размер (одежды)",
+    "example": "Vous avez cette veste en taille M ?",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-066",
+    "term": "la couleur",
+    "translation": "цвет",
+    "example": "Ma couleur préférée est le vert.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-067",
+    "term": "l'habitude (f)",
+    "translation": "привычка",
+    "example": "C'est une bonne habitude d'étudier chaque jour.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-068",
+    "term": "le bruit",
+    "translation": "шум",
+    "example": "Il y a trop de bruit dans cette rue.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-069",
+    "term": "le calme",
+    "translation": "спокойствие, тишина",
+    "example": "J'adore le calme du dimanche matin.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-070",
+    "term": "le voisin",
+    "translation": "сосед",
+    "example": "Notre voisin arrose nos plantes en été.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-071",
+    "term": "la famille",
+    "translation": "семья",
+    "example": "Ma famille habite près de Lyon.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-072",
+    "term": "l'ami (m)",
+    "translation": "друг",
+    "example": "C'est mon meilleur ami depuis l'école.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-073",
+    "term": "l'erreur (f)",
+    "translation": "ошибка",
+    "example": "On apprend vite grâce à ses erreurs.",
+    "level": "A2",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-074",
+    "term": "la question",
+    "translation": "вопрос",
+    "example": "J'ai une petite question sur la leçon.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-075",
+    "term": "la réponse",
+    "translation": "ответ",
+    "example": "Merci pour votre réponse rapide.",
+    "level": "A1",
+    "category": "daily"
+  },
+  {
+    "id": "fr-v-076",
+    "term": "être",
+    "translation": "быть, находиться",
+    "example": "Je suis prêt pour le cours de français.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-077",
+    "term": "avoir",
+    "translation": "иметь",
+    "example": "Nous avons deux chats et un chien.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-078",
+    "term": "aller",
+    "translation": "идти, ехать",
+    "example": "Demain, je vais à la bibliothèque.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-079",
+    "term": "faire",
+    "translation": "делать, заниматься",
+    "example": "Qu'est-ce que tu fais ce week-end ?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-080",
+    "term": "venir",
+    "translation": "приходить, приезжать",
+    "example": "Tu viens avec nous au cinéma ?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-081",
+    "term": "prendre",
+    "translation": "брать, садиться (на транспорт)",
+    "example": "Je prends le bus numéro dix.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-082",
+    "term": "mettre",
+    "translation": "класть, надевать",
+    "example": "Il met son pull parce qu'il fait frais.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-083",
+    "term": "pouvoir",
+    "translation": "мочь",
+    "example": "Est-ce que je peux ouvrir la fenêtre ?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-084",
+    "term": "vouloir",
+    "translation": "хотеть",
+    "example": "Je veux apprendre à parler couramment.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-085",
+    "term": "devoir",
+    "translation": "быть должным",
+    "example": "Je dois finir cet exercice ce soir.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-086",
+    "term": "savoir",
+    "translation": "знать (факт, уметь)",
+    "example": "Tu sais où se trouve la gare ?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-087",
+    "term": "connaître",
+    "translation": "знать (человека, место)",
+    "example": "Je connais bien ce petit quartier.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-088",
+    "term": "dire",
+    "translation": "сказать, говорить",
+    "example": "Comment dit-on ce mot en français ?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-089",
+    "term": "parler",
+    "translation": "говорить, разговаривать",
+    "example": "Elle parle doucement et clairement.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-090",
+    "term": "écouter",
+    "translation": "слушать",
+    "example": "J'écoute un podcast en marchant.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-091",
+    "term": "entendre",
+    "translation": "слышать",
+    "example": "Désolé, je n'entends pas bien.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-092",
+    "term": "regarder",
+    "translation": "смотреть",
+    "example": "Nous regardons les étoiles sur le balcon.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-093",
+    "term": "voir",
+    "translation": "видеть",
+    "example": "Je vois une grande montagne au loin.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-094",
+    "term": "lire",
+    "translation": "читать",
+    "example": "Il lit le journal tous les matins.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-095",
+    "term": "écrire",
+    "translation": "писать",
+    "example": "Écris ton nom en haut de la page.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-096",
+    "term": "comprendre",
+    "translation": "понимать",
+    "example": "Je comprends presque toute l'histoire.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-097",
+    "term": "apprendre",
+    "translation": "учить, узнавать",
+    "example": "J'apprends vingt nouveaux mots par jour.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-098",
+    "term": "enseigner",
+    "translation": "преподавать",
+    "example": "Il enseigne l'histoire au lycée.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-099",
+    "term": "manger",
+    "translation": "есть, кушать",
+    "example": "On mange toujours à treize heures.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-100",
+    "term": "boire",
+    "translation": "пить",
+    "example": "Je bois un café sans sucre.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-101",
+    "term": "dormir",
+    "translation": "спать",
+    "example": "Le bébé dort déjà depuis une heure.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-102",
+    "term": "se réveiller",
+    "translation": "просыпаться",
+    "example": "Je me réveille tôt même le samedi.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-103",
+    "term": "se lever",
+    "translation": "вставать",
+    "example": "Elle se lève à sept heures pile.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-104",
+    "term": "se coucher",
+    "translation": "ложиться спать",
+    "example": "En semaine, je me couche avant minuit.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-105",
+    "term": "s'habiller",
+    "translation": "одеваться",
+    "example": "Il s'habille vite avant de partir.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-106",
+    "term": "travailler",
+    "translation": "работать",
+    "example": "Elle travaille dans une librairie.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-107",
+    "term": "étudier",
+    "translation": "учиться, изучать",
+    "example": "Nous étudions la grammaire ensemble.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-108",
+    "term": "habiter",
+    "translation": "жить, проживать",
+    "example": "Ils habitent au bord de la rivière.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-109",
+    "term": "aimer",
+    "translation": "любить, нравиться",
+    "example": "J'aime beaucoup voyager en train.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-110",
+    "term": "préférer",
+    "translation": "предпочитать",
+    "example": "Je préfère le thé au café le soir.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-111",
+    "term": "détester",
+    "translation": "ненавидеть, очень не любить",
+    "example": "Il déteste attendre sous la pluie.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-112",
+    "term": "acheter",
+    "translation": "покупать",
+    "example": "Je vais acheter du pain frais.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-113",
+    "term": "vendre",
+    "translation": "продавать",
+    "example": "Ce marchand vend des fruits locaux.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-114",
+    "term": "payer",
+    "translation": "платить",
+    "example": "Je peux payer en espèces ?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-115",
+    "term": "coûter",
+    "translation": "стоить",
+    "example": "Combien coûte ce billet de métro ?",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-116",
+    "term": "donner",
+    "translation": "давать",
+    "example": "Donne-moi ton adresse, s'il te plaît.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-117",
+    "term": "recevoir",
+    "translation": "получать",
+    "example": "J'ai reçu ton colis ce matin.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-118",
+    "term": "envoyer",
+    "translation": "отправлять",
+    "example": "Je t'envoie les photos tout à l'heure.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-119",
+    "term": "chercher",
+    "translation": "искать",
+    "example": "Je cherche une pharmacie ouverte.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-120",
+    "term": "trouver",
+    "translation": "находить, считать",
+    "example": "Je trouve cette règle très claire.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-121",
+    "term": "perdre",
+    "translation": "терять",
+    "example": "Ne perds pas ton ticket de train !",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-122",
+    "term": "oublier",
+    "translation": "забывать",
+    "example": "J'ai oublié mon écharpe au café.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-123",
+    "term": "se souvenir",
+    "translation": "вспоминать, помнить",
+    "example": "Tu te souviens de notre professeure ?",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-124",
+    "term": "attendre",
+    "translation": "ждать",
+    "example": "Nous attendons l'autobus depuis dix minutes.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-125",
+    "term": "partir",
+    "translation": "уезжать, уходить",
+    "example": "Le train part dans deux minutes.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-126",
+    "term": "arriver",
+    "translation": "прибывать, приходить",
+    "example": "On arrive à la gare à midi.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-127",
+    "term": "rester",
+    "translation": "оставаться",
+    "example": "Ce soir, je reste tranquillement chez moi.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-128",
+    "term": "entrer",
+    "translation": "входить",
+    "example": "Entrez, la porte est ouverte !",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-129",
+    "term": "sortir",
+    "translation": "выходить",
+    "example": "Nous sortons manger une glace.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-130",
+    "term": "monter",
+    "translation": "подниматься",
+    "example": "Je monte au deuxième étage à pied.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-131",
+    "term": "descendre",
+    "translation": "спускаться, выходить (из транспорта)",
+    "example": "Nous descendons au prochain arrêt.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-132",
+    "term": "ouvrir",
+    "translation": "открывать",
+    "example": "Le musée ouvre à neuf heures.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-133",
+    "term": "fermer",
+    "translation": "закрывать",
+    "example": "La boulangerie ferme le lundi.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-134",
+    "term": "commencer",
+    "translation": "начинать",
+    "example": "Le spectacle commence tout de suite.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-135",
+    "term": "finir",
+    "translation": "заканчивать",
+    "example": "J'ai fini mon travail plus tôt.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-136",
+    "term": "choisir",
+    "translation": "выбирать",
+    "example": "Tu choisis le dessert au chocolat ?",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-137",
+    "term": "aider",
+    "translation": "помогать",
+    "example": "Merci de m'aider avec cette valise.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-138",
+    "term": "demander",
+    "translation": "спрашивать, просить",
+    "example": "N'hésite pas à demander de l'aide.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-139",
+    "term": "répondre",
+    "translation": "отвечать",
+    "example": "Il répond toujours très gentiment.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-140",
+    "term": "expliquer",
+    "translation": "объяснять",
+    "example": "Pouvez-vous expliquer cette phrase ?",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-141",
+    "term": "essayer",
+    "translation": "пробовать, пытаться",
+    "example": "J'essaie de parler français chaque jour.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-142",
+    "term": "préparer",
+    "translation": "готовить, подготавливать",
+    "example": "Je prépare une soupe aux légumes.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-143",
+    "term": "marcher",
+    "translation": "ходить пешком; работать (о технике)",
+    "example": "J'aime marcher le long du canal.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-144",
+    "term": "courir",
+    "translation": "бегать",
+    "example": "Il court dans le parc avant le travail.",
+    "level": "A2",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-145",
+    "term": "voyager",
+    "translation": "путешествовать",
+    "example": "Nous adorons voyager en automne.",
+    "level": "A1",
+    "category": "verbs"
+  },
+  {
+    "id": "fr-v-146",
+    "term": "le pain",
+    "translation": "хлеб",
+    "example": "Ce pain est encore tout chaud.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-147",
+    "term": "la baguette",
+    "translation": "багет",
+    "example": "Une baguette bien cuite, s'il vous plaît.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-148",
+    "term": "le croissant",
+    "translation": "круассан",
+    "example": "Je prends un croissant le dimanche.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-149",
+    "term": "le beurre",
+    "translation": "сливочное масло",
+    "example": "J'aime la tartine avec un peu de beurre.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-150",
+    "term": "le fromage",
+    "translation": "сыр",
+    "example": "La France a des centaines de fromages.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-151",
+    "term": "le lait",
+    "translation": "молоко",
+    "example": "Il met un peu de lait dans son thé.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-152",
+    "term": "le yaourt",
+    "translation": "йогурт",
+    "example": "Je mange un yaourt nature au petit-déjeuner.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-153",
+    "term": "l'œuf (m)",
+    "translation": "яйцо",
+    "example": "J'achète six œufs frais au marché.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-154",
+    "term": "la viande",
+    "translation": "мясо",
+    "example": "Il ne mange pas de viande le lundi.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-155",
+    "term": "le poulet",
+    "translation": "курица",
+    "example": "Ce poulet rôti sent vraiment bon.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-156",
+    "term": "le poisson",
+    "translation": "рыба",
+    "example": "Nous préparons du poisson avec du citron.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-157",
+    "term": "le riz",
+    "translation": "рис",
+    "example": "Je cuisine du riz avec des épices.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-158",
+    "term": "les pâtes (f)",
+    "translation": "макароны, паста",
+    "example": "Les pâtes sont prêtes en dix minutes.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-159",
+    "term": "la soupe",
+    "translation": "суп",
+    "example": "En hiver, une soupe chaude fait plaisir.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-160",
+    "term": "la salade",
+    "translation": "салат",
+    "example": "Je prends une salade verte en entrée.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-161",
+    "term": "la pomme",
+    "translation": "яблоко",
+    "example": "Je mange une pomme vers seize heures.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-162",
+    "term": "la banane",
+    "translation": "банан",
+    "example": "Cette banane est bien mûre.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-163",
+    "term": "l'orange (f)",
+    "translation": "апельсин",
+    "example": "Un jus d'orange pressé, s'il vous plaît.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-164",
+    "term": "la fraise",
+    "translation": "клубника",
+    "example": "Les fraises de saison sont délicieuses.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-165",
+    "term": "la tomate",
+    "translation": "помидор",
+    "example": "Coupe deux tomates pour la salade.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-166",
+    "term": "la pomme de terre",
+    "translation": "картофель",
+    "example": "Nous aimons les pommes de terre au four.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-167",
+    "term": "la carotte",
+    "translation": "морковь",
+    "example": "Il faut trois carottes pour cette soupe.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-168",
+    "term": "l'oignon (m)",
+    "translation": "лук",
+    "example": "L'oignon donne beaucoup de goût au plat.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-169",
+    "term": "l'ail (m)",
+    "translation": "чеснок",
+    "example": "Ajoute une petite gousse d'ail.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-170",
+    "term": "le sel",
+    "translation": "соль",
+    "example": "Passe-moi le sel, s'il te plaît.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-171",
+    "term": "le poivre",
+    "translation": "перец",
+    "example": "Un peu de poivre noir suffit.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-172",
+    "term": "le sucre",
+    "translation": "сахар",
+    "example": "Je bois mon espresso sans sucre.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-173",
+    "term": "l'huile (f)",
+    "translation": "растительное масло",
+    "example": "Nous cuisinons souvent à l'huile d'olive.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-174",
+    "term": "l'eau (f)",
+    "translation": "вода",
+    "example": "Une carafe d'eau, s'il vous plaît.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-175",
+    "term": "le café",
+    "translation": "кофе; кафе",
+    "example": "Je prends un café allongé le matin.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-176",
+    "term": "le thé",
+    "translation": "чай",
+    "example": "Tu veux un thé vert ou un thé noir ?",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-177",
+    "term": "le jus",
+    "translation": "сок",
+    "example": "Un verre de jus de pomme bien frais.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-178",
+    "term": "le chocolat",
+    "translation": "шоколад",
+    "example": "Le chocolat noir est mon préféré.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-179",
+    "term": "le gâteau",
+    "translation": "торт, пирожное",
+    "example": "Elle a fait un gâteau aux pommes.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-180",
+    "term": "la glace",
+    "translation": "мороженое; лёд",
+    "example": "Une glace à la vanille pour moi.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-181",
+    "term": "le petit-déjeuner",
+    "translation": "завтрак",
+    "example": "Le petit-déjeuner est servi jusqu'à dix heures.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-182",
+    "term": "le déjeuner",
+    "translation": "обед",
+    "example": "On se voit pour le déjeuner demain ?",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-183",
+    "term": "le dîner",
+    "translation": "ужин",
+    "example": "Le dîner est simple mais délicieux.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-184",
+    "term": "le menu",
+    "translation": "меню, комплексный обед",
+    "example": "Est-ce que je peux voir le menu ?",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-185",
+    "term": "l'addition (f)",
+    "translation": "счёт (в ресторане)",
+    "example": "L'addition, s'il vous plaît !",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-186",
+    "term": "le serveur",
+    "translation": "официант",
+    "example": "Le serveur nous apporte l'eau tout de suite.",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-187",
+    "term": "l'assiette (f)",
+    "translation": "тарелка",
+    "example": "Pose l'assiette près du verre.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-188",
+    "term": "la cuillère",
+    "translation": "ложка",
+    "example": "J'ai besoin d'une petite cuillère.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-189",
+    "term": "la fourchette",
+    "translation": "вилка",
+    "example": "La fourchette est à gauche de l'assiette.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-190",
+    "term": "le couteau",
+    "translation": "нож",
+    "example": "Attention, ce couteau coupe très bien.",
+    "level": "A2",
+    "category": "food"
+  },
+  {
+    "id": "fr-v-191",
+    "term": "la gare",
+    "translation": "вокзал",
+    "example": "La gare centrale est à dix minutes à pied.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-192",
+    "term": "le train",
+    "translation": "поезд",
+    "example": "Le train de Paris est à l'heure.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-193",
+    "term": "le billet",
+    "translation": "билет",
+    "example": "J'ai réservé mon billet sur mon téléphone.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-194",
+    "term": "le quai",
+    "translation": "перрон, платформа",
+    "example": "Le train part du quai numéro quatre.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-195",
+    "term": "le métro",
+    "translation": "метро",
+    "example": "Le métro est rapide aux heures de pointe.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-196",
+    "term": "le bus",
+    "translation": "автобус",
+    "example": "Le bus s'arrête juste devant le musée.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-197",
+    "term": "l'arrêt (m)",
+    "translation": "остановка",
+    "example": "Descendez au prochain arrêt.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-198",
+    "term": "l'avion (m)",
+    "translation": "самолет",
+    "example": "L'avion décolle à huit heures trente.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-199",
+    "term": "l'aéroport (m)",
+    "translation": "аэропорт",
+    "example": "Nous partons tôt pour l'aéroport.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-200",
+    "term": "la valise",
+    "translation": "чемодан",
+    "example": "Ma valise est trop lourde pour moi.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-201",
+    "term": "le sac à dos",
+    "translation": "рюкзак",
+    "example": "Je voyage léger avec un sac à dos.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-202",
+    "term": "le passeport",
+    "translation": "паспорт",
+    "example": "N'oublie pas ton passeport !",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-203",
+    "term": "l'hôtel (m)",
+    "translation": "отель, гостиница",
+    "example": "L'hôtel se trouve près de la plage.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-204",
+    "term": "la réservation",
+    "translation": "бронирование",
+    "example": "J'ai une réservation au nom de Martin.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-205",
+    "term": "la réception",
+    "translation": "ресепшен",
+    "example": "La réception est ouverte vingt-quatre heures sur vingt-quatre.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-206",
+    "term": "la ville",
+    "translation": "город",
+    "example": "Cette ville est très agréable en vélo.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-207",
+    "term": "le village",
+    "translation": "деревня",
+    "example": "Nous passons l'été dans un petit village.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-208",
+    "term": "la rue",
+    "translation": "улица",
+    "example": "Cette rue est calme et piétonne.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-209",
+    "term": "la place",
+    "translation": "площадь; место",
+    "example": "Il y a un marché sur la grande place.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-210",
+    "term": "le pont",
+    "translation": "мост",
+    "example": "Le vieux pont traverse la Seine.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-211",
+    "term": "le quartier",
+    "translation": "район, квартал",
+    "example": "Ce quartier a plein de petites librairies.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-212",
+    "term": "la carte",
+    "translation": "карта (географическая/меню)",
+    "example": "Vous avez une carte du centre-ville ?",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-213",
+    "term": "le plan",
+    "translation": "план города",
+    "example": "Regarde le plan pour trouver la rue.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-214",
+    "term": "le chemin",
+    "translation": "путь, дорога",
+    "example": "Quel est le chemin le plus court ?",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-215",
+    "term": "le carrefour",
+    "translation": "перекресток",
+    "example": "Tournez à gauche au prochain carrefour.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-216",
+    "term": "le feu rouge",
+    "translation": "светофор (красный сигнал)",
+    "example": "Arrêtez-vous au feu rouge !",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-217",
+    "term": "la voiture",
+    "translation": "автомобиль",
+    "example": "Nous louons une petite voiture pour le week-end.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-218",
+    "term": "le vélo",
+    "translation": "велосипед",
+    "example": "Je vais au travail à vélo.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-219",
+    "term": "la plage",
+    "translation": "пляж",
+    "example": "L'eau est claire devant la plage.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-220",
+    "term": "la mer",
+    "translation": "море",
+    "example": "J'adore le bruit de la mer.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-221",
+    "term": "la montagne",
+    "translation": "гора",
+    "example": "Nous faisons une randonnée à la montagne.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-222",
+    "term": "la forêt",
+    "translation": "лес",
+    "example": "La forêt est magnifique en automne.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-223",
+    "term": "la rivière",
+    "translation": "река",
+    "example": "On peut nager dans cette rivière.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-224",
+    "term": "le parc",
+    "translation": "парк",
+    "example": "Les enfants jouent dans le parc.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-225",
+    "term": "le musée",
+    "translation": "музей",
+    "example": "L'entrée du musée est gratuite le dimanche.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-226",
+    "term": "le monument",
+    "translation": "памятник",
+    "example": "Ce monument date du dix-huitième siècle.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-227",
+    "term": "le départ",
+    "translation": "отправление",
+    "example": "Le départ est prévu dans dix minutes.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-228",
+    "term": "l'arrivée (f)",
+    "translation": "прибытие",
+    "example": "L'arrivée à Marseille est à quatorze heures.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-229",
+    "term": "le retard",
+    "translation": "опоздание, задержка",
+    "example": "Le train a quinze minutes de retard.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-230",
+    "term": "le voyage",
+    "translation": "путешествие",
+    "example": "Bon voyage et profite bien du soleil !",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-231",
+    "term": "les vacances (f)",
+    "translation": "каникулы, отпуск",
+    "example": "Les vacances d'été commencent bientôt.",
+    "level": "A1",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-232",
+    "term": "l'aller simple (m)",
+    "translation": "билет в одну сторону",
+    "example": "Je voudrais un aller simple pour Bordeaux.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-233",
+    "term": "l'aller-retour (m)",
+    "translation": "билет туда и обратно",
+    "example": "Un aller-retour coûte moins cher.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-234",
+    "term": "la frontière",
+    "translation": "граница",
+    "example": "La ville se trouve près de la frontière.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-235",
+    "term": "la visite",
+    "translation": "визит, экскурсия",
+    "example": "La visite guidée dure une heure.",
+    "level": "A2",
+    "category": "travel"
+  },
+  {
+    "id": "fr-v-236",
+    "term": "l'école (f)",
+    "translation": "школа",
+    "example": "L'école commence à huit heures trente.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-237",
+    "term": "l'université (f)",
+    "translation": "университет",
+    "example": "Il étudie la biologie à l'université.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-238",
+    "term": "le cours",
+    "translation": "урок, занятие",
+    "example": "Le cours de langue est très pratique.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-239",
+    "term": "le professeur",
+    "translation": "учитель, преподаватель",
+    "example": "Le professeur écrit la règle au tableau.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-240",
+    "term": "l'étudiant (m)",
+    "translation": "студент",
+    "example": "Cet étudiant travaille à la bibliothèque.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-241",
+    "term": "l'examen (m)",
+    "translation": "экзамен",
+    "example": "Je révise pour mon examen de mardi.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-242",
+    "term": "la bibliothèque",
+    "translation": "библиотека",
+    "example": "La bibliothèque reste ouverte jusqu'à dix-neuf heures.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-243",
+    "term": "le travail",
+    "translation": "работа",
+    "example": "Son travail demande beaucoup de créativité.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-244",
+    "term": "le métier",
+    "translation": "профессия",
+    "example": "Quel est le métier de ton père ?",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-245",
+    "term": "le bureau",
+    "translation": "офис; письменный стол",
+    "example": "Je passe au bureau deux fois par semaine.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-246",
+    "term": "l'entreprise (f)",
+    "translation": "компания, предприятие",
+    "example": "Cette entreprise fabrique des vélos électriques.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-247",
+    "term": "le collègue",
+    "translation": "коллега",
+    "example": "Mon collègue m'aide avec le dossier.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-248",
+    "term": "le client",
+    "translation": "клиент",
+    "example": "Le client est satisfait de la livraison.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-249",
+    "term": "la réunion",
+    "translation": "совещание, встреча",
+    "example": "La réunion commence dans cinq minutes.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-250",
+    "term": "le salaire",
+    "translation": "зарплата",
+    "example": "Il reçoit son salaire à la fin du mois.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-251",
+    "term": "le magasin",
+    "translation": "магазин",
+    "example": "Ce magasin vend des produits bio.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-252",
+    "term": "la boulangerie",
+    "translation": "булочная",
+    "example": "La boulangerie du coin est toujours pleine.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-253",
+    "term": "le marché",
+    "translation": "рынок",
+    "example": "Le marché a lieu le samedi matin.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-254",
+    "term": "la poste",
+    "translation": "почта",
+    "example": "Je vais à la poste envoyer une carte.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-255",
+    "term": "la banque",
+    "translation": "банк",
+    "example": "La banque ferme à dix-sept heures.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-256",
+    "term": "l'hôpital (m)",
+    "translation": "больница",
+    "example": "L'hôpital se trouve au bout du boulevard.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-257",
+    "term": "la mairie",
+    "translation": "мэрия",
+    "example": "La mairie est sur la place centrale.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-258",
+    "term": "la bibliothèque municipale",
+    "translation": "городская библиотека",
+    "example": "La bibliothèque municipale prête des DVD.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-259",
+    "term": "le cinéma",
+    "translation": "кинотеатр",
+    "example": "On va au cinéma ce vendredi ?",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-260",
+    "term": "le théâtre",
+    "translation": "театр",
+    "example": "Le théâtre présente une pièce classique.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-261",
+    "term": "le journal",
+    "translation": "газета",
+    "example": "Il achète son journal au kiosque.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-262",
+    "term": "les nouvelles (f)",
+    "translation": "новости",
+    "example": "J'écoute les nouvelles à la radio.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-263",
+    "term": "le pays",
+    "translation": "страна",
+    "example": "Quel pays veux-tu visiter ensuite ?",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-264",
+    "term": "la langue",
+    "translation": "язык",
+    "example": "Apprendre une langue ouvre l'esprit.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-265",
+    "term": "la culture",
+    "translation": "культура",
+    "example": "La culture locale est très riche.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-266",
+    "term": "la fête",
+    "translation": "праздник, вечеринка",
+    "example": "La fête de la musique est en juin.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-267",
+    "term": "l'environnement (m)",
+    "translation": "окружающая среда",
+    "example": "Le vélo protège l'environnement.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-268",
+    "term": "la nature",
+    "translation": "природа",
+    "example": "J'ai besoin de passer du temps dans la nature.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-269",
+    "term": "le monde",
+    "translation": "мир, люди",
+    "example": "Il y a beaucoup de monde aujourd'hui.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-270",
+    "term": "la vie",
+    "translation": "жизнь",
+    "example": "La vie dans ce village est paisible.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-271",
+    "term": "le temps",
+    "translation": "время; погода",
+    "example": "Je n'ai pas le temps ce matin.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-272",
+    "term": "l'idée (f)",
+    "translation": "идея",
+    "example": "C'est une excellente idée pour samedi !",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-273",
+    "term": "le projet",
+    "translation": "проект",
+    "example": "Nous travaillons sur un projet commun.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-274",
+    "term": "le problème",
+    "translation": "проблема",
+    "example": "On peut régler ce problème facilement.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-275",
+    "term": "la solution",
+    "translation": "решение",
+    "example": "J'ai trouvé une solution très simple.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-276",
+    "term": "l'avis (m)",
+    "translation": "мнение",
+    "example": "Quel est ton avis sur ce livre ?",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-277",
+    "term": "le choix",
+    "translation": "выбор",
+    "example": "Tu as un grand choix de cafés ici.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-278",
+    "term": "la règle",
+    "translation": "правило",
+    "example": "Cette règle est facile à retenir.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-279",
+    "term": "l'histoire (f)",
+    "translation": "история",
+    "example": "L'histoire de cette ville est fascinante.",
+    "level": "A1",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-280",
+    "term": "l'avenir (m)",
+    "translation": "будущее",
+    "example": "Je suis optimiste pour l'avenir.",
+    "level": "A2",
+    "category": "society"
+  },
+  {
+    "id": "fr-v-281",
+    "term": "s'il vous plaît",
+    "translation": "пожалуйста (вежливо)",
+    "example": "Un café crème, s'il vous plaît.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-282",
+    "term": "merci beaucoup",
+    "translation": "большое спасибо",
+    "example": "Merci beaucoup pour votre aide !",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-283",
+    "term": "de rien",
+    "translation": "не за что",
+    "example": "Merci ! — De rien, avec plaisir.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-284",
+    "term": "excusez-moi",
+    "translation": "извините",
+    "example": "Excusez-moi, où est la station de métro ?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-285",
+    "term": "pardon",
+    "translation": "простите, извините",
+    "example": "Pardon, je suis un peu en retard.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-286",
+    "term": "enchanté",
+    "translation": "очень приятно познакомиться",
+    "example": "Je m'appelle Paul. — Enchanté !",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-287",
+    "term": "comment ça va ?",
+    "translation": "как дела ?",
+    "example": "Salut Claire, comment ça va ?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-288",
+    "term": "ça va bien",
+    "translation": "всё хорошо",
+    "example": "Merci, ça va très bien aujourd'hui.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-289",
+    "term": "pas mal",
+    "translation": "неплохо",
+    "example": "Ce restaurant est vraiment pas mal.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-290",
+    "term": "à bientôt",
+    "translation": "до скорого",
+    "example": "Merci pour le café et à bientôt !",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-291",
+    "term": "à demain",
+    "translation": "до завтра",
+    "example": "Bonne soirée et à demain !",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-292",
+    "term": "à tout à l'heure",
+    "translation": "до скорой встречи (сегодня)",
+    "example": "Je pars courir, à tout à l'heure !",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-293",
+    "term": "bien sûr",
+    "translation": "конечно",
+    "example": "Tu peux venir ? — Bien sûr !",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-294",
+    "term": "d'accord",
+    "translation": "хорошо, согласен",
+    "example": "On se retrouve à six heures ? — D'accord.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-295",
+    "term": "pas du tout",
+    "translation": "совсем нет",
+    "example": "Tu es fatigué ? — Pas du tout.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-296",
+    "term": "peut-être",
+    "translation": "может быть",
+    "example": "Peut-être qu'il fera beau demain.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-297",
+    "term": "avec plaisir",
+    "translation": "с удовольствием",
+    "example": "Je viens avec plaisir samedi soir.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-298",
+    "term": "je voudrais ...",
+    "translation": "я бы хотел(а) ...",
+    "example": "Je voudrais une table près de la fenêtre.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-299",
+    "term": "je ne sais pas",
+    "translation": "я не знаю",
+    "example": "Où sont mes clés ? Je ne sais pas.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-300",
+    "term": "je ne comprends pas",
+    "translation": "я не понимаю",
+    "example": "Pardon, je ne comprends pas ce mot.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-301",
+    "term": "pouvez-vous répéter ?",
+    "translation": "вы можете повторить ?",
+    "example": "Pouvez-vous répéter plus lentement ?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-302",
+    "term": "combien ça coûte ?",
+    "translation": "сколько это стоит ?",
+    "example": "Excusez-moi, combien ça coûte ?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-303",
+    "term": "c'est combien ?",
+    "translation": "почём это / сколько?",
+    "example": "C'est combien pour deux tickets ?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-304",
+    "term": "ce n'est pas grave",
+    "translation": "ничего страшного",
+    "example": "Tu es en retard ? Ce n'est pas grave.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-305",
+    "term": "j'ai faim",
+    "translation": "я голоден / хочу есть",
+    "example": "Il est midi et j'ai déjà faim.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-306",
+    "term": "j'ai soif",
+    "translation": "я хочу пить",
+    "example": "Après le sport, j'ai très soif.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-307",
+    "term": "j'ai chaud",
+    "translation": "мне жарко",
+    "example": "Ouvrons la fenêtre, j'ai chaud.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-308",
+    "term": "j'ai froid",
+    "translation": "мне холодно",
+    "example": "J'ai froid sans mon manteau.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-309",
+    "term": "j'ai besoin de ...",
+    "translation": "мне нужно ...",
+    "example": "J'ai besoin de cinq minutes de pause.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-310",
+    "term": "il faut ...",
+    "translation": "нужно, необходимо ...",
+    "example": "Il faut réviser un peu chaque jour.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-311",
+    "term": "il y a ...",
+    "translation": "есть, имеется ...",
+    "example": "Il y a un beau parc derrière l'école.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-312",
+    "term": "c'est parti !",
+    "translation": "поехали, начинаем!",
+    "example": "Tout le monde est prêt ? C'est parti !",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-313",
+    "term": "bon appétit",
+    "translation": "приятного аппетита",
+    "example": "Le dîner est prêt, bon appétit !",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-314",
+    "term": "bon courage",
+    "translation": "удачи, держись!",
+    "example": "Bon courage pour ton examen demain !",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-315",
+    "term": "félicitations !",
+    "translation": "поздравляю!",
+    "example": "Tu as réussi le DELF ? Félicitations !",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-316",
+    "term": "quel dommage !",
+    "translation": "как жаль!",
+    "example": "Il pleut encore ? Quel dommage !",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-317",
+    "term": "tout de suite",
+    "translation": "прямо сейчас, немедленно",
+    "example": "Je vous rappelle tout de suite.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-318",
+    "term": "en général",
+    "translation": "обычно, в целом",
+    "example": "En général, je dîne vers vingt heures.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-319",
+    "term": "par exemple",
+    "translation": "например",
+    "example": "J'aime les sports d'eau, par exemple la natation.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-320",
+    "term": "au contraire",
+    "translation": "напротив, наоборот",
+    "example": "C'est difficile ? Non, au contraire !",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-321",
+    "term": "en fait",
+    "translation": "на самом деле",
+    "example": "En fait, je préfère prendre le train.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-322",
+    "term": "à mon avis",
+    "translation": "по-моему",
+    "example": "À mon avis, cette méthode est efficace.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-323",
+    "term": "parce que",
+    "translation": "потому что",
+    "example": "J'étudie le soir parce que c'est calme.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-324",
+    "term": "mais",
+    "translation": "но",
+    "example": "Il est tard, mais je continue un peu.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-325",
+    "term": "donc",
+    "translation": "поэтому, значит",
+    "example": "Il pleut, donc je prends le bus.",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-326",
+    "term": "alors",
+    "translation": "итак, тогда",
+    "example": "Alors, qu'est-ce qu'on fait ce soir ?",
+    "level": "A1",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-327",
+    "term": "pendant que",
+    "translation": "пока, в то время как",
+    "example": "Je lis pendant que le thé infuse.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-328",
+    "term": "avant de",
+    "translation": "перед тем как",
+    "example": "Vérifie ton sac avant de partir.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-329",
+    "term": "après avoir",
+    "translation": "после того как",
+    "example": "Je sors après avoir fini la leçon.",
+    "level": "A2",
+    "category": "phrases"
+  },
+  {
+    "id": "fr-v-330",
+    "term": "n'hésitez pas",
+    "translation": "не стесняйтесь",
+    "example": "N'hésitez pas si vous avez des questions.",
+    "level": "A2",
+    "category": "phrases"
+  }
+]

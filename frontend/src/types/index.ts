@@ -69,6 +69,32 @@ export interface ErrorLogItem {
   mastered: boolean;
 }
 
+export type VocabLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+
+export type VocabLevelFilter = 'all' | 'a1-a2' | 'b1' | 'b2-c1';
+
+export type VocabRating = 'again' | 'good' | 'easy';
+
+export interface VocabCard {
+  id: string;
+  term: string;
+  translation: string;
+  example: string;
+  level: VocabLevel;
+  category: string;
+  isCustom?: boolean;
+}
+
+export interface VocabSrsRecord {
+  id: string;
+  language: Language;
+  stage: SrsStage;
+  correctStreak: number;
+  nextReviewAt: number;
+  lastReviewedAt: number;
+  mastered: boolean;
+}
+
 export interface VocabItem {
   id: string;
   language: Language;
@@ -76,6 +102,7 @@ export interface VocabItem {
   translation: string;
   partOfSpeech: string;
   context?: string;
+  level?: CefrLevel;
   savedAt: string;
 }
 
@@ -137,7 +164,7 @@ export interface ExamSessionResult {
   completedAt: string;
 }
 
-export type PracticeSubTab = 'writing' | 'speaking' | 'reading';
+export type PracticeSubTab = 'writing' | 'speaking' | 'reading' | 'vocab';
 
 export interface WritingTask {
   id: string;

@@ -13,6 +13,10 @@ export default defineConfig({
           if (normalized.includes('/src/data/exams/de.json')) return 'exams-de';
           if (normalized.includes('/src/data/exams/fr.json')) return 'exams-fr';
           if (normalized.includes('/src/data/exams/bg.json')) return 'exams-bg';
+          if (normalized.includes('/src/data/vocab/en.json')) return 'vocab-en';
+          if (normalized.includes('/src/data/vocab/de.json')) return 'vocab-de';
+          if (normalized.includes('/src/data/vocab/fr.json')) return 'vocab-fr';
+          if (normalized.includes('/src/data/vocab/bg.json')) return 'vocab-bg';
           return undefined;
         },
       },

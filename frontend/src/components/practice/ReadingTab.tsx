@@ -23,7 +23,11 @@ function lookupGlossary(
   return { key };
 }
 
-export function ReadingTab() {
+interface ReadingTabProps {
+  onOpenVocabTab?: () => void;
+}
+
+export function ReadingTab({ onOpenVocabTab }: ReadingTabProps) {
   const { language, vocabulary, addVocabItem, removeVocabItem } = useAppStore();
   const passages = READING_BY_LANGUAGE[language];
   const [selectedId, setSelectedId] = useState(passages[0].id);
@@ -68,6 +72,7 @@ export function ReadingTab() {
       translation: selectedEntry?.translation ?? 'Добавить перевод',
       partOfSpeech: selectedEntry?.partOfSpeech ?? 'word',
       context: activePassage.title,
+      level: activePassage.level,
     });
   };
 
@@ -111,17 +116,28 @@ export function ReadingTab() {
 
       {showVocab && (
         <section className="rounded-xl border border-[#262626] bg-[#141414] p-4 space-y-2.5">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-2">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-[#A1A1AA]">
               Словарь · {language} ({langVocab.length})
             </h3>
-            <button
-              type="button"
-              onClick={() => setShowVocab(false)}
-              className="text-[#71717A] hover:text-white"
-            >
-              <X className="h-4 w-4" />
-            </button>
+            <div className="flex items-center gap-2">
+              {onOpenVocabTab && (
+                <button
+                  type="button"
+                  onClick={onOpenVocabTab}
+                  className="rounded-md bg-[#E4E4E7] px-2.5 py-1 text-[11px] font-semibold text-[#0A0A0A] hover:bg-white"
+                >
+                  Учить в карточках
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => setShowVocab(false)}
+                className="text-[#71717A] hover:text-white"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
           </div>
           {langVocab.length === 0 ? (
             <p className="text-xs text-[#71717A]">
