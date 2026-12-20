@@ -14,7 +14,9 @@ export function ErrorsScreen() {
 
   const handleStartReview = () => {
     const nowMs = Date.now();
-    const due = errors.filter((item) => item.language === language && isErrorDue(item, nowMs));
+    const due = errors
+      .filter((item) => item.language === language && isErrorDue(item, nowMs))
+      .sort((a, b) => a.nextReviewAt - b.nextReviewAt);
     if (due.length > 0) {
       setReviewQueue(due);
     }

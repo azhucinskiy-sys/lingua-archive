@@ -7,7 +7,15 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import type { ErrorLogItem, ExamSessionResult, Language, RuleFilter, TabId, VocabItem } from '../types';
+import type {
+  ErrorLogItem,
+  ExamSessionResult,
+  Language,
+  RuleFilter,
+  SrsStage,
+  TabId,
+  VocabItem,
+} from '../types';
 
 const STORAGE_PREFIX = 'lingua_archive_v2_';
 const LANG_STORAGE_KEY = `${STORAGE_PREFIX}lang`;
@@ -59,8 +67,18 @@ function computeStreak(dates: string[]): number {
   return count;
 }
 
+const HOUR_MS = 3_600_000;
 const DAY_MS = 86_400_000;
-const SRS_STEPS = [1, 3, 7, 14];
+export const SRS_STAGE_DELAYS_MS: readonly number[] = [
+  HOUR_MS,
+  DAY_MS,
+  3 * DAY_MS,
+  7 * DAY_MS,
+];
+
+function getErrorsStorageKey(scope: string): string {
+  return `${STORAGE_PREFIX}errors_${scope}`;
+}
 
 function purgeLegacyStorage(): void {
   try {
@@ -73,13 +91,120 @@ function purgeLegacyStorage(): void {
 }
 
 export function isErrorDue(item: ErrorLogItem, nowMs: number = Date.now()): boolean {
-  return !item.mastered && new Date(item.nextReviewAt).getTime() <= nowMs;
+  return !item.mastered && item.nextReviewAt <= nowMs;
 }
 
-export function getNextSrsStep(currentDays: number): number | 'mastered' {
-  if (currentDays >= 14) return 'mastered';
-  const next = SRS_STEPS.find((step) => step > currentDays);
-  return next ?? 'mastered';
+export function getNextSrsIntervalLabel(stage: SrsStage): string {
+  switch (stage) {
+    case 0:
+      return '1 ч';
+    case 1:
+      return '1 дн.';
+    case 2:
+      return '3 дн.';
+    case 3:
+      return '7 дн.';
+    case 4:
+      return 'Освоено';
+  }
+}
+
+export function formatTimeUntilReview(nextReviewAt: number, nowMs: number = Date.now()): string {
+  const diffMs = nextReviewAt - nowMs;
+  if (diffMs <= 0) return 'сейчас';
+  if (diffMs < HOUR_MS) {
+    const minutes = Math.max(1, Math.ceil(diffMs / 60_000));
+    return `через ${minutes} мин`;
+  }
+  if (diffMs < DAY_MS) {
+    const hours = Math.ceil(diffMs / HOUR_MS);
+    return `через ${hours} ч`;
+  }
+  const days = Math.ceil(diffMs / DAY_MS);
+  return `через ${days} дн.`;
+}
+
+function normalizeErrorItem(raw: unknown): ErrorLogItem | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const obj = raw as Record<string, unknown>;
+  if (
+    typeof obj.id !== 'string' ||
+    (obj.language !== 'EN' && obj.language !== 'DE' && obj.language !== 'FR' && obj.language !== 'BG') ||
+    typeof obj.userAnswer !== 'string' ||
+    typeof obj.correctAnswer !== 'string' ||
+    typeof obj.category !== 'string'
+  ) {
+    return null;
+  }
+
+  const createdAt =
+    typeof obj.createdAt === 'string' && obj.createdAt ? obj.createdAt : new Date().toISOString();
+  const createdMs = Date.parse(createdAt);
+  const fallbackErrorAt = Number.isFinite(createdMs) ? createdMs : Date.now();
+
+  const rawStage = obj.stage;
+  const hasValidStage =
+    typeof rawStage === 'number' && Number.isInteger(rawStage) && rawStage >= 0 && rawStage <= 4;
+
+  const stage: SrsStage = hasValidStage ? (rawStage as SrsStage) : 0;
+  const correctStreak =
+    hasValidStage &&
+    typeof obj.correctStreak === 'number' &&
+    Number.isInteger(obj.correctStreak) &&
+    obj.correctStreak >= 0
+      ? obj.correctStreak
+      : 0;
+  const nextReviewAt =
+    hasValidStage && typeof obj.nextReviewAt === 'number' && Number.isFinite(obj.nextReviewAt)
+      ? obj.nextReviewAt
+      : 0;
+  const lastErrorAt =
+    typeof obj.lastErrorAt === 'number' && Number.isFinite(obj.lastErrorAt)
+      ? obj.lastErrorAt
+      : fallbackErrorAt;
+
+  const source =
+    obj.source === 'exams' || obj.source === 'writing' || obj.source === 'speaking'
+      ? obj.source
+      : 'exams';
+
+  return {
+    id: obj.id,
+    language: obj.language,
+    source,
+    category: obj.category,
+    prompt: typeof obj.prompt === 'string' ? obj.prompt : undefined,
+    userAnswer: obj.userAnswer,
+    correctAnswer: obj.correctAnswer,
+    explanation: typeof obj.explanation === 'string' ? obj.explanation : '',
+    createdAt,
+    stage,
+    correctStreak,
+    nextReviewAt,
+    lastErrorAt,
+    mastered: Boolean(obj.mastered),
+  };
+}
+
+function readErrorsForScope(scope: string): ErrorLogItem[] {
+  try {
+    const scopedKey = getErrorsStorageKey(scope);
+    let raw = window.localStorage.getItem(scopedKey);
+    if (raw === null && scope === 'guest') {
+      raw = window.localStorage.getItem(ERRORS_STORAGE_KEY);
+    }
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    const normalized: ErrorLogItem[] = [];
+    for (const entry of parsed) {
+      const item = normalizeErrorItem(entry);
+      if (item) normalized.push(item);
+    }
+    return normalized;
+  } catch {
+    return [];
+  }
 }
 
 function readInitialLanguage(): Language {
@@ -139,6 +264,8 @@ interface AppContextValue {
   isOnline: boolean;
   errors: ErrorLogItem[];
   dueErrorsCount: number;
+  nowMs: number;
+  setAccountScope: (accountId: string | null) => void;
   addError: (input: AddErrorInput) => void;
   reviewError: (id: string, remembered: boolean) => void;
   toggleMastered: (id: string) => void;
@@ -166,9 +293,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [isOnline, setIsOnline] = useState(() =>
     typeof navigator !== 'undefined' ? navigator.onLine : true
   );
-  const [errors, setErrors] = useState<ErrorLogItem[]>(() =>
-    readJsonArray<ErrorLogItem>(ERRORS_STORAGE_KEY)
-  );
+  const [accountScope, setAccountScopeState] = useState<string>('guest');
+  const [nowMs, setNowMs] = useState<number>(() => Date.now());
+  const [errors, setErrors] = useState<ErrorLogItem[]>(() => readErrorsForScope('guest'));
   const [examHistory, setExamHistory] = useState<ExamSessionResult[]>(() =>
     readJsonArray<ExamSessionResult>(EXAM_HISTORY_STORAGE_KEY)
   );
@@ -181,6 +308,15 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [activityDates, setActivityDates] = useState<string[]>(() =>
     readJsonArray<string>(ACTIVITY_DATES_STORAGE_KEY)
   );
+
+  const setAccountScope = useCallback((accountId: string | null) => {
+    const nextScope = accountId ?? 'guest';
+    setAccountScopeState((prev) => {
+      if (prev === nextScope) return prev;
+      setErrors(readErrorsForScope(nextScope));
+      return nextScope;
+    });
+  }, []);
 
   const recordTodayActivity = useCallback(() => {
     const todayKey = getLocalDateKey();
@@ -215,120 +351,150 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setSearchQuery('');
   }, []);
 
-  const addError = useCallback((input: AddErrorInput) => {
-    const nowIso = new Date().toISOString();
-    setErrors((prev) => {
-      const existingIndex = prev.findIndex(
-        (item) =>
-          item.language === input.language &&
-          item.correctAnswer.trim().toLowerCase() === input.correctAnswer.trim().toLowerCase() &&
-          (item.prompt ?? '') === (input.prompt ?? '')
-      );
+  const addError = useCallback(
+    (input: AddErrorInput) => {
+      const currentMs = Date.now();
+      const nowIso = new Date(currentMs).toISOString();
+      const storageKey = getErrorsStorageKey(accountScope);
+      setErrors((prev) => {
+        const existingIndex = prev.findIndex(
+          (item) =>
+            item.language === input.language &&
+            item.correctAnswer.trim().toLowerCase() === input.correctAnswer.trim().toLowerCase() &&
+            (item.prompt ?? '') === (input.prompt ?? '')
+        );
 
-      let next: ErrorLogItem[];
-      if (existingIndex >= 0) {
-        const existing = prev[existingIndex];
-        const updated: ErrorLogItem = {
-          ...existing,
-          userAnswer: input.userAnswer,
-          explanation: input.explanation,
-          source: input.source,
-          category: input.category,
-          nextReviewAt: nowIso,
-          intervalDays: 0,
-          mastered: false,
-        };
-        next = [updated, ...prev.filter((_, i) => i !== existingIndex)];
-      } else {
-        const created: ErrorLogItem = {
-          id: `err-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-          language: input.language,
-          source: input.source,
-          category: input.category,
-          prompt: input.prompt,
-          userAnswer: input.userAnswer,
-          correctAnswer: input.correctAnswer,
-          explanation: input.explanation,
-          createdAt: nowIso,
-          nextReviewAt: nowIso,
-          intervalDays: 0,
-          mastered: false,
-        };
-        next = [created, ...prev];
-      }
-
-      writeJson(ERRORS_STORAGE_KEY, next);
-      return next;
-    });
-    recordTodayActivity();
-  }, [recordTodayActivity]);
-
-  const reviewError = useCallback((id: string, remembered: boolean) => {
-    const nowMs = Date.now();
-    setErrors((prev) => {
-      const next = prev.map((item) => {
-        if (item.id !== id) return item;
-        if (!remembered) {
-          return {
-            ...item,
-            intervalDays: 1,
+        let next: ErrorLogItem[];
+        if (existingIndex >= 0) {
+          const existing = prev[existingIndex];
+          const updated: ErrorLogItem = {
+            ...existing,
+            userAnswer: input.userAnswer,
+            explanation: input.explanation,
+            source: input.source,
+            category: input.category,
+            stage: 0,
+            correctStreak: 0,
+            nextReviewAt: currentMs,
+            lastErrorAt: currentMs,
             mastered: false,
-            nextReviewAt: new Date(nowMs + DAY_MS).toISOString(),
           };
+          next = [updated, ...prev.filter((_, i) => i !== existingIndex)];
+        } else {
+          const created: ErrorLogItem = {
+            id: `err-${currentMs}-${Math.random().toString(36).slice(2, 8)}`,
+            language: input.language,
+            source: input.source,
+            category: input.category,
+            prompt: input.prompt,
+            userAnswer: input.userAnswer,
+            correctAnswer: input.correctAnswer,
+            explanation: input.explanation,
+            createdAt: nowIso,
+            stage: 0,
+            correctStreak: 0,
+            nextReviewAt: currentMs,
+            lastErrorAt: currentMs,
+            mastered: false,
+          };
+          next = [created, ...prev];
         }
-        const nextStep = getNextSrsStep(item.intervalDays);
-        if (nextStep === 'mastered') {
+
+        writeJson(storageKey, next);
+        return next;
+      });
+      setNowMs(currentMs);
+      recordTodayActivity();
+    },
+    [accountScope, recordTodayActivity]
+  );
+
+  const reviewError = useCallback(
+    (id: string, remembered: boolean) => {
+      const currentMs = Date.now();
+      const storageKey = getErrorsStorageKey(accountScope);
+      setErrors((prev) => {
+        const next = prev.map((item) => {
+          if (item.id !== id) return item;
+          if (!remembered) {
+            return {
+              ...item,
+              stage: 0 as SrsStage,
+              correctStreak: 0,
+              nextReviewAt: currentMs,
+              lastErrorAt: currentMs,
+              mastered: false,
+            };
+          }
+          if (item.stage >= 4) {
+            return {
+              ...item,
+              stage: 4 as SrsStage,
+              correctStreak: item.correctStreak + 1,
+              mastered: true,
+            };
+          }
+          const delay = SRS_STAGE_DELAYS_MS[item.stage];
+          const nextStage = (item.stage + 1) as SrsStage;
           return {
             ...item,
-            intervalDays: 14,
+            stage: nextStage,
+            correctStreak: item.correctStreak + 1,
+            nextReviewAt: currentMs + delay,
+            mastered: false,
+          };
+        });
+        writeJson(storageKey, next);
+        return next;
+      });
+      setNowMs(currentMs);
+      recordTodayActivity();
+    },
+    [accountScope, recordTodayActivity]
+  );
+
+  const toggleMastered = useCallback(
+    (id: string) => {
+      const currentMs = Date.now();
+      const storageKey = getErrorsStorageKey(accountScope);
+      setErrors((prev) => {
+        const next = prev.map((item) => {
+          if (item.id !== id) return item;
+          if (item.mastered) {
+            return {
+              ...item,
+              mastered: false,
+              stage: 0 as SrsStage,
+              correctStreak: 0,
+              nextReviewAt: currentMs,
+            };
+          }
+          return {
+            ...item,
             mastered: true,
-            nextReviewAt: new Date(nowMs + 14 * DAY_MS).toISOString(),
+            stage: 4 as SrsStage,
           };
-        }
-        return {
-          ...item,
-          intervalDays: nextStep,
-          mastered: false,
-          nextReviewAt: new Date(nowMs + nextStep * DAY_MS).toISOString(),
-        };
+        });
+        writeJson(storageKey, next);
+        return next;
       });
-      writeJson(ERRORS_STORAGE_KEY, next);
-      return next;
-    });
-    recordTodayActivity();
-  }, [recordTodayActivity]);
+      setNowMs(currentMs);
+      recordTodayActivity();
+    },
+    [accountScope, recordTodayActivity]
+  );
 
-  const toggleMastered = useCallback((id: string) => {
-    const nowIso = new Date().toISOString();
-    setErrors((prev) => {
-      const next = prev.map((item) => {
-        if (item.id !== id) return item;
-        if (item.mastered) {
-          return {
-            ...item,
-            mastered: false,
-            intervalDays: 0,
-            nextReviewAt: nowIso,
-          };
-        }
-        return {
-          ...item,
-          mastered: true,
-        };
+  const removeError = useCallback(
+    (id: string) => {
+      const storageKey = getErrorsStorageKey(accountScope);
+      setErrors((prev) => {
+        const next = prev.filter((item) => item.id !== id);
+        writeJson(storageKey, next);
+        return next;
       });
-      writeJson(ERRORS_STORAGE_KEY, next);
-      return next;
-    });
-    recordTodayActivity();
-  }, [recordTodayActivity]);
-
-  const removeError = useCallback((id: string) => {
-    setErrors((prev) => {
-      const next = prev.filter((item) => item.id !== id);
-      writeJson(ERRORS_STORAGE_KEY, next);
-      return next;
-    });
-  }, []);
+    },
+    [accountScope]
+  );
 
   const recordExamResult = useCallback((result: ExamSessionResult) => {
     setExamHistory((prev) => {
@@ -410,13 +576,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
       for (const key of PROGRESS_STORAGE_KEYS) {
         window.localStorage.removeItem(key);
       }
+      window.localStorage.removeItem(getErrorsStorageKey(accountScope));
       for (const key of LEGACY_STORAGE_KEYS) {
         window.localStorage.removeItem(key);
       }
     } catch {
       // Ignore storage access errors
     }
-  }, []);
+  }, [accountScope]);
 
   useEffect(() => {
     const handleOnline = () => setIsOnline(true);
@@ -430,10 +597,20 @@ export function AppProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
-  const dueErrorsCount = useMemo(() => {
-    const nowMs = Date.now();
-    return errors.filter((item) => item.language === language && isErrorDue(item, nowMs)).length;
-  }, [errors, language]);
+  useEffect(() => {
+    const refreshClock = () => setNowMs(Date.now());
+    const intervalId = window.setInterval(refreshClock, 60_000);
+    window.addEventListener('focus', refreshClock);
+    return () => {
+      window.clearInterval(intervalId);
+      window.removeEventListener('focus', refreshClock);
+    };
+  }, []);
+
+  const dueErrorsCount = useMemo(
+    () => errors.filter((item) => item.language === language && isErrorDue(item, nowMs)).length,
+    [errors, language, nowMs]
+  );
 
   const streak = useMemo(() => computeStreak(activityDates), [activityDates]);
 
@@ -453,6 +630,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       isOnline,
       errors,
       dueErrorsCount,
+      nowMs,
+      setAccountScope,
       addError,
       reviewError,
       toggleMastered,
@@ -480,6 +659,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       isOnline,
       errors,
       dueErrorsCount,
+      nowMs,
+      setAccountScope,
       addError,
       reviewError,
       toggleMastered,

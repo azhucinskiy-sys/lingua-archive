@@ -34,22 +34,31 @@ interface AuthContextValue {
 const AuthContext = createContext<AuthContextValue | null>(null);
 
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const { language, seenQuestionIds, errors, streak } = useAppStore();
+  const { language, seenQuestionIds, errors, streak, setAccountScope } = useAppStore();
   const [isLoading, setIsLoading] = useState(isSupabaseConfigured);
   const [user, setUser] = useState<User | null>(null);
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [syncStatus, setSyncStatus] = useState<SyncStatus>('idle');
 
+  const activeErrorsCount = useMemo(
+    () => errors.filter((item) => !item.mastered).length,
+    [errors]
+  );
+
+  useEffect(() => {
+    setAccountScope(user?.id ?? null);
+  }, [user?.id, setAccountScope]);
+
   const progressRef = useRef({
     completed_count: seenQuestionIds.length,
     streak,
-    errors_count: errors.length,
+    errors_count: activeErrorsCount,
     active_lang: language,
   });
   progressRef.current = {
     completed_count: seenQuestionIds.length,
     streak,
-    errors_count: errors.length,
+    errors_count: activeErrorsCount,
     active_lang: language,
   };
 
@@ -132,7 +141,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         const updated = await syncProfileProgress(user.id, {
           completed_count: seenQuestionIds.length,
           streak,
-          errors_count: errors.length,
+          errors_count: activeErrorsCount,
           active_lang: language,
         });
         setProfile(updated);
@@ -143,7 +152,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }, 1500);
 
     return () => window.clearTimeout(timer);
-  }, [user, seenQuestionIds.length, errors.length, streak, language]);
+  }, [user, seenQuestionIds.length, activeErrorsCount, streak, language]);
 
   const signIn = useCallback(
     async (email: string, password: string): Promise<AuthResult> => {

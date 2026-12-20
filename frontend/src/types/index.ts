@@ -50,6 +50,8 @@ export interface CompareItem {
   blocks: CompareBlock[];
 }
 
+export type SrsStage = 0 | 1 | 2 | 3 | 4;
+
 export interface ErrorLogItem {
   id: string;
   language: Language;
@@ -60,8 +62,10 @@ export interface ErrorLogItem {
   correctAnswer: string;
   explanation: string;
   createdAt: string;
-  nextReviewAt: string;
-  intervalDays: number;
+  stage: SrsStage;
+  correctStreak: number;
+  nextReviewAt: number;
+  lastErrorAt: number;
   mastered: boolean;
 }
 
