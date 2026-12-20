@@ -15,6 +15,7 @@ const ERRORS_STORAGE_KEY = `${STORAGE_PREFIX}errors`;
 const EXAM_HISTORY_STORAGE_KEY = `${STORAGE_PREFIX}exam_history`;
 const VOCAB_STORAGE_KEY = `${STORAGE_PREFIX}vocab`;
 const SEEN_QUESTIONS_STORAGE_KEY = `${STORAGE_PREFIX}seen_questions`;
+const ACTIVITY_DATES_STORAGE_KEY = `${STORAGE_PREFIX}activity_dates`;
 
 const LEGACY_STORAGE_KEYS = [
   'lingua_archive_lang',
@@ -29,7 +30,34 @@ const PROGRESS_STORAGE_KEYS = [
   EXAM_HISTORY_STORAGE_KEY,
   VOCAB_STORAGE_KEY,
   SEEN_QUESTIONS_STORAGE_KEY,
+  ACTIVITY_DATES_STORAGE_KEY,
 ];
+
+function getLocalDateKey(date: Date = new Date()): string {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+function computeStreak(dates: string[]): number {
+  if (dates.length === 0) return 0;
+  const dateSet = new Set(dates);
+  const cursor = new Date();
+  const todayKey = getLocalDateKey(cursor);
+  if (!dateSet.has(todayKey)) {
+    cursor.setDate(cursor.getDate() - 1);
+    if (!dateSet.has(getLocalDateKey(cursor))) {
+      return 0;
+    }
+  }
+  let count = 0;
+  while (dateSet.has(getLocalDateKey(cursor))) {
+    count += 1;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  return count;
+}
 
 const DAY_MS = 86_400_000;
 const SRS_STEPS = [1, 3, 7, 14];
@@ -123,6 +151,7 @@ interface AppContextValue {
   seenQuestionIds: string[];
   markQuestionsSeen: (ids: string[]) => void;
   resetSeenQuestions: (language: Language) => void;
+  streak: number;
   resetAllProgress: () => void;
 }
 
@@ -149,6 +178,19 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [seenQuestionIds, setSeenQuestionIds] = useState<string[]>(() =>
     readJsonArray<string>(SEEN_QUESTIONS_STORAGE_KEY)
   );
+  const [activityDates, setActivityDates] = useState<string[]>(() =>
+    readJsonArray<string>(ACTIVITY_DATES_STORAGE_KEY)
+  );
+
+  const recordTodayActivity = useCallback(() => {
+    const todayKey = getLocalDateKey();
+    setActivityDates((prev) => {
+      if (prev.includes(todayKey)) return prev;
+      const next = [...prev, todayKey].slice(-365);
+      writeJson(ACTIVITY_DATES_STORAGE_KEY, next);
+      return next;
+    });
+  }, []);
 
   const setLanguage = useCallback((next: Language) => {
     setLanguageState(next);
@@ -218,7 +260,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       writeJson(ERRORS_STORAGE_KEY, next);
       return next;
     });
-  }, []);
+    recordTodayActivity();
+  }, [recordTodayActivity]);
 
   const reviewError = useCallback((id: string, remembered: boolean) => {
     const nowMs = Date.now();
@@ -252,7 +295,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       writeJson(ERRORS_STORAGE_KEY, next);
       return next;
     });
-  }, []);
+    recordTodayActivity();
+  }, [recordTodayActivity]);
 
   const toggleMastered = useCallback((id: string) => {
     const nowIso = new Date().toISOString();
@@ -275,7 +319,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       writeJson(ERRORS_STORAGE_KEY, next);
       return next;
     });
-  }, []);
+    recordTodayActivity();
+  }, [recordTodayActivity]);
 
   const removeError = useCallback((id: string) => {
     setErrors((prev) => {
@@ -291,7 +336,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       writeJson(EXAM_HISTORY_STORAGE_KEY, next);
       return next;
     });
-  }, []);
+    recordTodayActivity();
+  }, [recordTodayActivity]);
 
   const addVocabItem = useCallback((input: Omit<VocabItem, 'id' | 'savedAt'>) => {
     const normalizedWord = input.word.trim().toLowerCase();
@@ -314,7 +360,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       writeJson(VOCAB_STORAGE_KEY, next);
       return next;
     });
-  }, []);
+    recordTodayActivity();
+  }, [recordTodayActivity]);
 
   const removeVocabItem = useCallback((id: string) => {
     setVocabulary((prev) => {
@@ -340,7 +387,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       writeJson(SEEN_QUESTIONS_STORAGE_KEY, next);
       return next;
     });
-  }, []);
+    recordTodayActivity();
+  }, [recordTodayActivity]);
 
   const resetSeenQuestions = useCallback((lang: Language) => {
     const prefix = `${lang.toLowerCase()}-`;
@@ -357,6 +405,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setExamHistory([]);
     setVocabulary([]);
     setSeenQuestionIds([]);
+    setActivityDates([]);
     try {
       for (const key of PROGRESS_STORAGE_KEYS) {
         window.localStorage.removeItem(key);
@@ -386,6 +435,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
     return errors.filter((item) => item.language === language && isErrorDue(item, nowMs)).length;
   }, [errors, language]);
 
+  const streak = useMemo(() => computeStreak(activityDates), [activityDates]);
+
   const value = useMemo<AppContextValue>(
     () => ({
       language,
@@ -414,6 +465,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       seenQuestionIds,
       markQuestionsSeen,
       resetSeenQuestions,
+      streak,
       resetAllProgress,
     }),
     [
@@ -440,6 +492,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       seenQuestionIds,
       markQuestionsSeen,
       resetSeenQuestions,
+      streak,
       resetAllProgress,
     ]
   );

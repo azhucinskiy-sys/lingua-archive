@@ -5,6 +5,7 @@ import { ExamsScreen } from './components/exams/ExamsScreen';
 import { PracticeScreen } from './components/practice/PracticeScreen';
 import { RulesScreen } from './components/rules/RulesScreen';
 import { AppProvider, useAppStore } from './store/useAppStore';
+import { AuthProvider } from './store/useAuth';
 
 function AppShell() {
   const { activeTab } = useAppStore();
@@ -26,7 +27,9 @@ function AppShell() {
 export default function App() {
   return (
     <AppProvider>
-      <AppShell />
+      <AuthProvider>
+        <AppShell />
+      </AuthProvider>
     </AppProvider>
   );
 }

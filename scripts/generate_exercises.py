@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Generate 1000 unique, exam-grade exercises (EN B2-C1, DE B1, FR B1-B2/C1, BG A1-B2).
+"""Generate 2350 unique, exam-grade exercises (EN B1-C1, DE A2-B2+, FR A1-C1, BG A1-B2).
 
 Outputs:
-  - frontend/src/data/exams/en.json (250)
-  - frontend/src/data/exams/de.json (250)
-  - frontend/src/data/exams/fr.json (250)
+  - frontend/src/data/exams/en.json (700)
+  - frontend/src/data/exams/de.json (700)
+  - frontend/src/data/exams/fr.json (700)
   - frontend/src/data/exams/bg.json (250)
 """
 
@@ -16,6 +16,9 @@ import re
 from collections import Counter
 from pathlib import Path
 from typing import Any
+
+from ext_de import build_de_extra
+from ext_en import build_en_extra
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 EXAMS_DIR = ROOT_DIR / "frontend" / "src" / "data" / "exams"
@@ -201,7 +204,7 @@ def build_en(rng: random.Random) -> dict[str, Any]:
     tracks = [
         {"id": "ielts", "name": "IELTS Academic 7.5+", "subtitle": "Band 7.5+ · Grammar, Lexis & Cohesion", "levels": ["B2", "C1"]},
         {"id": "cambridge", "name": "Cambridge B2 / C1", "subtitle": "Use of English · Precision", "levels": ["B2", "C1"]},
-        {"id": "general", "name": "General B2–C1", "subtitle": "Collocations, Syntax & Translation", "levels": ["B2", "C1"]},
+        {"id": "general", "name": "General B1–C1", "subtitle": "Tenses, Collocations & Translation", "levels": ["B1", "B2", "C1"]},
     ]
     q: list[dict[str, Any]] = []
     idx = 0
@@ -573,18 +576,28 @@ def build_en(rng: random.Random) -> dict[str, Any]:
             tokens, correct, "Обратите внимание на инверсию или вводную конструкцию.", expl, rng,
         ))
 
+    q.extend(build_en_extra(rng, next_id, {
+        "mc": _make_mc,
+        "fill": _make_fill,
+        "err": _make_err,
+        "order": _make_order,
+        "tr": _make_tr,
+        "dist": _sample_distractors,
+    }))
     return {"tracks": tracks, "questions": q}
 
 
 # ---------------------------------------------------------------------------
-# GERMAN (250 tasks: B1 - Goethe / ÖSD / Telc)
+# GERMAN (700 tasks: A2, A2+, B1, B1+, B2, B2+)
 # ---------------------------------------------------------------------------
 
 def build_de(rng: random.Random) -> dict[str, Any]:
     tracks = [
-        {"id": "goethe", "name": "Goethe-Zertifikat B1", "subtitle": "B1 · Rektion, Satzbau & Wortschatz", "levels": ["B1"]},
-        {"id": "osd", "name": "ÖSD B1", "subtitle": "B1 · Sprachbausteine & Grammatik", "levels": ["B1"]},
-        {"id": "telc", "name": "Telc Deutsch B1", "subtitle": "B1 · Alltag, Beruf & Prüfung", "levels": ["B1"]},
+        {"id": "goethe-a2", "name": "Goethe / ÖSD A2–A2+", "subtitle": "A2–A2+ · Modalverben, Trennbar & Reflexiv", "levels": ["A2", "A2+"]},
+        {"id": "goethe", "name": "Goethe-Zertifikat B1–B1+", "subtitle": "B1–B1+ · Rektion, Relativ & Passiv", "levels": ["B1", "B1+"]},
+        {"id": "goethe-b2", "name": "Goethe / Telc B2–B2+", "subtitle": "B2–B2+ · Genitiv, Konjunktiv & Stil", "levels": ["B2", "B2+"]},
+        {"id": "osd", "name": "ÖSD A2–B2+", "subtitle": "A2–B2+ · Sprachbausteine & Grammatik", "levels": ["A2", "A2+", "B1", "B1+", "B2", "B2+"]},
+        {"id": "telc", "name": "Telc Deutsch A2–B2+", "subtitle": "A2–B2+ · Alltag, Beruf & Prüfung", "levels": ["A2", "A2+", "B1", "B1+", "B2", "B2+"]},
     ]
     q: list[dict[str, Any]] = []
     idx = 0
@@ -944,6 +957,14 @@ def build_de(rng: random.Random) -> dict[str, Any]:
             tokens, correct, "Помните о позиции глагола (Pos. 2 / конец в Nebensatz).", expl, rng,
         ))
 
+    q.extend(build_de_extra(rng, next_id, {
+        "mc": _make_mc,
+        "fill": _make_fill,
+        "err": _make_err,
+        "order": _make_order,
+        "tr": _make_tr,
+        "dist": _sample_distractors,
+    }))
     return {"tracks": tracks, "questions": q}
 
 
@@ -953,6 +974,7 @@ def build_de(rng: random.Random) -> dict[str, Any]:
 
 def build_fr(rng: random.Random) -> dict[str, Any]:
     tracks = [
+        {"id": "delf-a1a2", "name": "DELF A1 / A2", "subtitle": "A1–A2 · Артикли, глаголы и базовые фразы", "levels": ["A1", "A2"]},
         {"id": "delf", "name": "DELF B1 / B2", "subtitle": "B1–B2 · Grammaire, Lexique & Syntaxe", "levels": ["B1", "B2"]},
         {"id": "dalf", "name": "DALF C1", "subtitle": "C1 · Nuances, Connecteurs & Précision", "levels": ["C1"]},
     ]
@@ -1291,7 +1313,788 @@ def build_fr(rng: random.Random) -> dict[str, Any]:
             tokens, correct, "Проверьте порядок местоимений и отрицания.", expl, rng,
         ))
 
+    q.extend(build_fr_a1_a2(rng, next_id))
     return {"tracks": tracks, "questions": q}
+
+
+def _starts_vowel(word: str) -> bool:
+    return word[0].lower() in "aeiouyàâéèêîôùûh"
+
+
+def _elide_je(verb_form: str) -> str:
+    return f"J'{verb_form}" if verb_form[0].lower() in "aeiouyéèêh" else f"Je {verb_form}"
+
+
+def build_fr_a1_a2(rng: random.Random, next_id: Any) -> list[dict[str, Any]]:
+    """Generate 450 unique, natural French A1-A2 exercises via templates & dictionaries."""
+    q: list[dict[str, Any]] = []
+    tr = ["delf-a1a2"]
+
+    # ------------------------------------------------------------------
+    # 1. Articles (95 tasks): 20 def + 20 indef + 30 contracted + 25 partitive
+    # ------------------------------------------------------------------
+    def_nouns = [
+        ("café", "m", False, "le", "J'aime beaucoup ___ café le matin."),
+        ("musique", "f", False, "la", "Sophie écoute ___ musique classique."),
+        ("école", "f", False, "l'", "Les enfants arrivent à ___ école à huit heures."),
+        ("livres", "m", True, "les", "Paul range ___ livres sur la table."),
+        ("chocolat", "m", False, "le", "Ma sœur adore ___ chocolat noir."),
+        ("mer", "f", False, "la", "Nous regardons ___ mer depuis le balcon."),
+        ("hôtel", "m", False, "l'", "Le taxi s'arrête devant ___ hôtel central."),
+        ("vacances", "f", True, "les", "Ils préparent ___ vacances d'été."),
+        ("train", "m", False, "le", "Je prends souvent ___ train pour Lyon."),
+        ("banque", "f", False, "la", "Où est ___ banque la plus proche ?"),
+        ("ordinateur", "m", False, "l'", "Marc allume ___ ordinateur avant la réunion."),
+        ("fruits", "m", True, "les", "Nous lavons ___ fruits avant le repas."),
+        ("soleil", "m", False, "le", "Aujourd'hui, ___ soleil brille dans le ciel."),
+        ("plage", "f", False, "la", "En juillet, ___ plage est très animée."),
+        ("histoire", "f", False, "l'", "Cette classe étudie ___ histoire de France."),
+        ("étudiants", "m", True, "les", "___ étudiants travaillent à la bibliothèque."),
+        ("fromage", "m", False, "le", "En France, on mange souvent ___ fromage."),
+        ("télévision", "f", False, "la", "Mes parents regardent ___ télévision le soir."),
+        ("appartement", "m", False, "l'", "___ appartement de Julie est très lumineux."),
+        ("chaussures", "f", True, "les", "Tu préfères ___ chaussures noires ou bleues ?"),
+    ]
+    def_pool = ["le", "la", "l'", "les"]
+    for noun, gender, is_pl, art, sent in def_nouns:
+        opts = list(def_pool)
+        rng.shuffle(opts)
+        reason = (
+            "Множественное число → les." if is_pl
+            else "Перед гласной или немым h → l'." if art == "l'"
+            else f"«{noun}» — {'мужского' if gender == 'm' else 'женского'} рода → {art}."
+        )
+        q.append(_make_mc(
+            next_id(), "FR", tr, "A1", "Grammar · Articles",
+            "Выберите правильный определенный артикль (le / la / l' / les):",
+            sent, opts, art, "Определите род, число и первую букву слова.", reason,
+        ))
+
+    indef_nouns = [
+        ("croissant", "m", False, "un", "Je voudrais ___ croissant chaud, s'il vous plaît."),
+        ("table", "f", False, "une", "Il y a ___ table libre près de la fenêtre."),
+        ("amis", "m", True, "des", "Claire invite ___ amis pour son anniversaire."),
+        ("stylo", "m", False, "un", "Est-ce que tu as ___ stylo bleu ?"),
+        ("voiture", "f", False, "une", "Mon oncle achète ___ voiture électrique."),
+        ("fleurs", "f", True, "des", "Il offre ___ fleurs à sa mère."),
+        ("sac", "m", False, "un", "Elle porte ___ sac en cuir noir."),
+        ("maison", "f", False, "une", "Nous cherchons ___ maison avec un jardin."),
+        ("tomates", "f", True, "des", "J'achète ___ tomates mûres au marché."),
+        ("billet", "m", False, "un", "Paul réserve ___ billet de train pour Nice."),
+        ("adresse", "f", False, "une", "Vous pouvez écrire ___ adresse e-mail ici."),
+        ("gâteaux", "m", True, "des", "La pâtisserie vend ___ gâteaux délicieux."),
+        ("verre", "m", False, "un", "Apporte-moi ___ verre propre, s'il te plaît."),
+        ("idée", "f", False, "une", "C'est ___ idée très pratique pour l'équipe."),
+        ("lunettes", "f", True, "des", "David porte ___ lunettes pour lire."),
+        ("journal", "m", False, "un", "Le matin, mon père lit ___ journal local."),
+        ("question", "f", False, "une", "Est-ce que je peux poser ___ question ?"),
+        ("photos", "f", True, "des", "Nous prenons ___ photos devant le Louvre."),
+        ("appartement", "m", False, "un", "Ils louent ___ appartement près du parc."),
+        ("veste", "f", False, "une", "Mets ___ veste, il fait un peu frais dehors."),
+    ]
+    indef_pool = ["un", "une", "des", "du"]
+    for noun, gender, is_pl, art, sent in indef_nouns:
+        opts = list(indef_pool)
+        rng.shuffle(opts)
+        reason = (
+            "Множественное число → des." if is_pl
+            else f"«{noun}» — {'мужского' if gender == 'm' else 'женского'} рода → {art}."
+        )
+        q.append(_make_mc(
+            next_id(), "FR", tr, "A1", "Grammar · Articles",
+            "Выберите правильный неопределенный артикль (un / une / des):",
+            sent, opts, art, "Учитывайте род и число существительного.", reason,
+        ))
+
+    # 30 contracted articles (à + le/la/l'/les → au/à la/à l'/aux)
+    places = [
+        ("cinéma", "au", "Je vais ___ cinéma avec Léa samedi.", "à + le = au"),
+        ("plage", "à la", "Les enfants courent ___ plage.", "à + la = à la"),
+        ("école", "à l'", "Lucas marche ___ école tous les matins.", "à + l' = à l' (гласная)"),
+        ("États-Unis", "aux", "Mon frère travaille ___ États-Unis.", "à + les = aux"),
+        ("parc", "au", "Nous pique-niquons ___ parc dimanche.", "à + le = au"),
+        ("gare", "à la", "Le bus arrive ___ gare à midi.", "à + la = à la"),
+        ("aéroport", "à l'", "Elle accompagne sa sœur ___ aéroport.", "à + l' = à l' (гласная)"),
+        ("Pays-Bas", "aux", "Nous voyageons ___ Pays-Bas en avril.", "à + les = aux"),
+        ("musée", "au", "Tu veux aller ___ musée cet après-midi ?", "à + le = au"),
+        ("piscine", "à la", "Ils nagent ___ piscine municipale.", "à + la = à la"),
+        ("université", "à l'", "Nina étudie le droit ___ université.", "à + l' = à l' (гласная)"),
+        ("toilettes", "aux", "Excusez-moi, pour aller ___ toilettes ?", "à + les = aux"),
+        ("supermarché", "au", "Papa achète du lait ___ supermarché.", "à + le = au"),
+        ("boulangerie", "à la", "Je passe ___ boulangerie pour le pain.", "à + la = à la"),
+        ("hôtel", "à l'", "Nous restons ___ hôtel près du lac.", "à + l' = à l' (немое h)"),
+        ("bureau", "au", "Julien arrive tôt ___ bureau lundi.", "à + le = au"),
+        ("bibliothèque", "à la", "Emma révise ___ bibliothèque.", "à + la = à la"),
+        ("hôpital", "à l'", "Le médecin travaille ___ hôpital central.", "à + l' = à l' (немое h)"),
+        ("montagnes", "aux", "En hiver, ils vont ___ montagnes.", "à + les = aux"),
+        ("restaurant", "au", "On dîne ___ restaurant italien ce soir ?", "à + le = au"),
+        ("pharmacie", "à la", "Va ___ pharmacie chercher les vitamines.", "à + la = à la"),
+        ("arrêt", "à l'", "Attends-moi ___ arrêt de tramway.", "à + l' = à l' (гласная)"),
+        ("marché", "au", "Maman va ___ marché chaque samedi.", "à + le = au"),
+        ("banque", "à la", "Je dois passer ___ banque avant seize heures.", "à + la = à la"),
+        ("opéra", "à l'", "Nous allons ___ opéra vendredi soir.", "à + l' = à l' (гласная)"),
+        ("café", "au", "Tu prends un thé ___ café du coin ?", "à + le = au"),
+        ("poste", "à la", "Il envoie un colis ___ poste.", "à + la = à la"),
+        ("exposition", "à l'", "Ils assistent ___ exposition photo.", "à + l' = à l' (гласная)"),
+        ("théâtre", "au", "Ce soir, nous allons ___ théâtre.", "à + le = au"),
+        ("librairie", "à la", "J'achète un roman ___ librairie.", "à + la = à la"),
+    ]
+    contr_pool = ["au", "à la", "à l'", "aux"]
+    for i, (place, ans, sent, reason) in enumerate(places):
+        if i < 15:
+            opts = list(contr_pool)
+            rng.shuffle(opts)
+            q.append(_make_mc(
+                next_id(), "FR", tr, "A1" if i < 10 else "A2", "Grammar · Articles",
+                "Выберите правильный слитный артикль (au / à la / à l' / aux):",
+                sent, opts, ans, f"Учитывайте род/число слова «{place}».", f"Верно: {reason}.",
+            ))
+        else:
+            q.append(_make_fill(
+                next_id(), "FR", tr, "A2", "Grammar · Articles",
+                "Впишите слитный артикль с предлогом à (au / à la / à l' / aux):",
+                sent, ans, f"Определите род и число слова «{place}».", f"Верно: {reason}.",
+            ))
+
+    # 25 partitive articles (du / de la / de l' / des / de)
+    partitives = [
+        ("pain", "du", "Je prends ___ pain avec mon dîner.", "м.р. → du"),
+        ("salade", "de la", "Elle prépare ___ salade verte.", "ж.р. → de la"),
+        ("eau", "de l'", "Vous voulez ___ eau minérale ?", "гласная → de l'"),
+        ("pâtes", "des", "Les enfants mangent ___ pâtes.", "мн.ч. → des"),
+        ("beurre", "du", "Il met ___ beurre sur sa tartine.", "м.р. → du"),
+        ("confiture", "de la", "Tu veux ___ confiture de fraises ?", "ж.р. → de la"),
+        ("huile", "de l'", "Ajoute ___ huile d'olive dans la poêle.", "немое h → de l'"),
+        ("légumes", "des", "Le chef coupe ___ légumes frais.", "мн.ч. → des"),
+        ("lait", "du", "Je bois ___ lait chaud le soir.", "м.р. → du"),
+        ("soupe", "de la", "En hiver, nous mangeons ___ soupe.", "ж.р. → de la"),
+        ("orangeade", "de l'", "Paul commande ___ orangeade bien fraîche.", "гласная → de l'"),
+        ("céréales", "des", "Le matin, Alice prend ___ céréales.", "мн.ч. → des"),
+        ("riz", "du", "On achète ___ riz basmati ?", "м.р. → du"),
+        ("viande", "de la", "Mon voisin ne mange presque pas ___ viande.", "после отрицания → de", True),
+        ("sucre", "de", "Je ne mets jamais ___ sucre dans le thé.", "после ne... jamais → de", True),
+        ("miel", "du", "Elle ajoute ___ miel dans son yaourt.", "м.р. → du"),
+        ("farine", "de la", "Il faut acheter ___ farine pour le gâteau.", "ж.р. → de la"),
+        ("ail", "de l'", "Ce plat contient ___ ail et du persil.", "гласная → de l'"),
+        ("poires", "des", "Je cueille ___ poires dans le jardin.", "мн.ч. → des"),
+        ("poisson", "du", "Vendredi, nous cuisinons ___ poisson.", "м.р. → du"),
+        ("mayonnaise", "de la", "Il n'y a plus ___ mayonnaise? — Non, plus de.", "ж.р. → de la", False),
+        ("limonade", "de la", "Servez-nous ___ limonade maison.", "ж.р. → de la"),
+        ("épices", "des", "Ce marché vend ___ épices rares.", "мн.ч. → des"),
+        ("chocolat", "de", "Je ne veux pas ___ chocolat ce soir.", "после ne... pas → de", True),
+        ("sel", "du", "Passe-moi ___ sel, s'il te plaît.", "м.р. → du"),
+    ]
+    partitives[20] = ("crème", "de la", "Ajoutez ___ crème fraîche sur la tarte.", "ж.р. → de la")
+    part_pool = ["du", "de la", "de l'", "des"]
+    for i, entry in enumerate(partitives):
+        word, ans, sent, reason = entry[0], entry[1], entry[2], entry[3]
+        is_neg = len(entry) > 4 and entry[4]
+        if i < 15:
+            opts = ["de", "du", "de la", "des"] if is_neg else list(part_pool)
+            rng.shuffle(opts)
+            q.append(_make_mc(
+                next_id(), "FR", tr, "A2", "Grammar · Articles",
+                "Выберите правильный частичный артикль (или de после отрицания):",
+                sent, opts, ans, f"Проверьте отрицание и род слова «{word}».", f"Верно: {reason}.",
+            ))
+        else:
+            q.append(_make_fill(
+                next_id(), "FR", tr, "A2", "Grammar · Articles",
+                "Впишите частичный артикль (du / de la / de l' / des / de):",
+                sent, ans, f"Учитывайте отрицание и род слова «{word}».", f"Верно: {reason}.",
+            ))
+
+    # ------------------------------------------------------------------
+    # 2. Présent Conjugation (100 tasks): 36 core irregular + 64 -er verbs
+    # ------------------------------------------------------------------
+    core_verbs = {
+        "être": {
+            "forms": [("Je", "suis"), ("Tu", "es"), ("Il", "est"), ("Nous", "sommes"), ("Vous", "êtes"), ("Ils", "sont")],
+            "complements": [
+                "content aujourd'hui.",
+                "en retard ce matin.",
+                "professeur de français.",
+                "prêts pour le départ.",
+                "très fatigué après le voyage.",
+                "dans le train pour Lille.",
+            ],
+        },
+        "avoir": {
+            "forms": [("Je", "ai"), ("Tu", "as"), ("Elle", "a"), ("Nous", "avons"), ("Vous", "avez"), ("Elles", "ont")],
+            "complements": [
+                "vingt-quatre ans.",
+                "un rendez-vous à midi.",
+                "une nouvelle voiture.",
+                "deux chats à la maison.",
+                "besoin d'un stylo.",
+                "des cours le mardi.",
+            ],
+        },
+        "aller": {
+            "forms": [("Je", "vais"), ("Tu", "vas"), ("On", "va"), ("Nous", "allons"), ("Vous", "allez"), ("Ils", "vont")],
+            "complements": [
+                "au bureau en métro.",
+                "chez le dentiste demain.",
+                "à la mer en été.",
+                "au marché samedi matin.",
+                "à pied jusqu'au parc.",
+                "en Italie pour Noël.",
+            ],
+        },
+        "faire": {
+            "forms": [("Je", "fais"), ("Tu", "fais"), ("Il", "fait"), ("Nous", "faisons"), ("Vous", "faites"), ("Elles", "font")],
+            "complements": [
+                "du sport trois fois par semaine.",
+                "les courses après le travail.",
+                "un gâteau aux pommes.",
+                "une promenade en forêt.",
+                "de la natation le jeudi.",
+                "les devoirs dans le salon.",
+            ],
+        },
+        "vouloir": {
+            "forms": [("Je", "veux"), ("Tu", "veux"), ("Elle", "veut"), ("Nous", "voulons"), ("Vous", "voulez"), ("Ils", "veulent")],
+            "complements": [
+                "un café sans sucre.",
+                "apprendre le français vite.",
+                "réserver une chambre calme.",
+                "visiter le musée d'Orsay.",
+                "payer par carte bancaire.",
+                "partir tôt demain matin.",
+            ],
+        },
+        "pouvoir": {
+            "forms": [("Je", "peux"), ("Tu", "peux"), ("On", "peut"), ("Nous", "pouvons"), ("Vous", "pouvez"), ("Elles", "peuvent")],
+            "complements": [
+                "t'aider avec tes valises.",
+                "répéter plus lentement ?",
+                "entrer dans la salle maintenant.",
+                "commencer la réunion à dix heures.",
+                "ouvrir la fenêtre, s'il vous plaît ?",
+                "venir au dîner samedi.",
+            ],
+        },
+    }
+    count_core = 0
+    for verb, data in core_verbs.items():
+        all_forms = [f for _, f in data["forms"]]
+        for (subj, form), comp in zip(data["forms"], data["complements"]):
+            subj_display = "J'" if subj == "Je" and form[0].lower() in "aeiouy" else f"{subj} "
+            sent = f"{subj_display}___ ({verb}) {comp}"
+            lvl = "A1" if verb in ("être", "avoir", "aller", "faire") else "A2"
+            if count_core % 2 == 0:
+                opts = _sample_distractors(all_forms + ["est", "ait", "font", "vont", "sommes", "avez"], form, rng, 3)
+                q.append(_make_mc(
+                    next_id(), "FR", tr, lvl, "Tenses · Présent",
+                    f"Выберите правильную форму глагола «{verb}» в Présent:",
+                    sent, opts, form, f"Подлежащее — {subj}.", f"{subj} + {verb} → {form}.",
+                ))
+            else:
+                q.append(_make_fill(
+                    next_id(), "FR", tr, lvl, "Tenses · Présent",
+                    f"Поставьте глагол «{verb}» в Présent:",
+                    sent, form, f"Вспомните спряжение {verb} для {subj}.", f"{subj} + {verb} → {form}.",
+                ))
+            count_core += 1
+
+    # 64 regular -er verbs (16 verbs x 4 distinct subjects/contexts)
+    er_verbs = [
+        ("parler", "parl", ["français au bureau.", "avec la voisine.", "très vite au téléphone.", "de leur voyage."], False),
+        ("habiter", "habit", ["à Toulouse.", "dans une petite rue.", "près de la rivière.", "en centre-ville."], False),
+        ("travailler", "travaill", ["dans une librairie.", "le samedi matin.", "à distance le lundi.", "toute la journée."], False),
+        ("aimer", "aim", ["les films français.", "courir le matin.", "le jazz et le blues.", "voyager en train."], False),
+        ("écouter", "écout", ["un podcast chaque jour.", "la radio en cuisinant.", "de la musique douce.", "les explications du guide."], False),
+        ("regarder", "regard", ["un documentaire.", "les photos de vacances.", "la carte du métro.", "le match ensemble."], False),
+        ("manger", "mang", ["une pomme à midi.", "au café du quartier.", "du poisson frais.", "rarement tard le soir."], "ger"),
+        ("commencer", "commenc", ["le cours à neuf heures.", "un nouveau cahier.", "la journée tôt.", "l'exercice numéro deux."], "cer"),
+        ("voyager", "voyag", ["en bus régional.", "souvent pour le travail.", "avec un sac léger.", "en Europe cet été."], "ger"),
+        ("chercher", "cherch", ["mes clés partout.", "une boulangerie ouverte.", "un hôtel pas cher.", "un bon dictionnaire."], False),
+        ("jouer", "jou", ["au tennis le dimanche.", "de la guitare le soir.", "aux échecs après dîner.", "dans le parc voisin."], False),
+        ("étudier", "étudi", ["la grammaire française.", "à la médiathèque.", "tous les soirs.", "l'art contemporain."], False),
+        ("donner", "donn", ["mon numéro à Julie.", "un bon conseil.", "les tickets au contrôleur.", "le menu aux clients."], False),
+        ("fermer", "ferm", ["la porte à clé.", "le magasin à vingt heures.", "les fenêtres avant la pluie.", "mon ordinateur tard."], False),
+        ("visiter", "visit", ["la cathédrale de Reims.", "le château de Chambord.", "les vieux quartiers.", "des musées gratuits."], False),
+        ("préparer", "prépar", ["le petit-déjeuner.", "une valise pour Lyon.", "le repas de fête.", "un exposé clair."], False),
+    ]
+    er_endings = {
+        "Je": "e",
+        "Tu": "es",
+        "Il": "e",
+        "Elle": "e",
+        "Nous": "ons",
+        "Vous": "ez",
+        "Ils": "ent",
+        "Elles": "ent",
+    }
+    subj_cycle = [
+        ("Je", "Tu", "Nous", "Ils"),
+        ("Tu", "Elle", "Vous", "Elles"),
+        ("Il", "Nous", "Vous", "Ils"),
+        ("Je", "Elle", "Nous", "Elles"),
+    ]
+
+    def conj_er(stem: str, subj: str, rule: Any) -> str:
+        end = er_endings[subj]
+        if rule == "ger" and subj == "Nous":
+            return f"{stem}eons"
+        if rule == "cer" and subj == "Nous":
+            return f"{stem[:-1]}çons"
+        return f"{stem}{end}"
+
+    er_idx = 0
+    for v_idx, (verb, stem, comps, rule) in enumerate(er_verbs):
+        subjects = subj_cycle[v_idx % len(subj_cycle)]
+        forms_all = [conj_er(stem, s, rule) for s in ["Je", "Tu", "Il", "Nous", "Vous", "Ils"]]
+        for subj, comp in zip(subjects, comps):
+            form = conj_er(stem, subj, rule)
+            subj_prefix = "J'" if subj == "Je" and form[0].lower() in "aeiouyéèêh" else f"{subj} "
+            sent = f"{subj_prefix}___ ({verb}) {comp}"
+            lvl = "A2" if rule in ("ger", "cer") and subj == "Nous" else "A1"
+            expl = (
+                f"Глагол на -ger: для nous сохраняется e → {form}." if rule == "ger" and subj == "Nous"
+                else f"Глагол на -cer: для nous пишется ç → {form}." if rule == "cer" and subj == "Nous"
+                else f"1-я группа (-er): для {subj} окончание -{er_endings[subj]} → {form}."
+            )
+            if er_idx % 2 == 0:
+                extra_bad = [f"{stem}ons", f"{stem}e", f"{stem}es", f"{stem}ez", f"{stem}ent", f"{stem}s"]
+                opts = _sample_distractors(forms_all + extra_bad, form, rng, 3)
+                q.append(_make_mc(
+                    next_id(), "FR", tr, lvl, "Tenses · Présent",
+                    f"Выберите правильную форму глагола «{verb}»:",
+                    sent, opts, form, f"Обратите внимание на лицо ({subj}) и окончание.", expl,
+                ))
+            else:
+                q.append(_make_fill(
+                    next_id(), "FR", tr, lvl, "Tenses · Présent",
+                    f"Поставьте глагол «{verb}» в Présent:",
+                    sent, form, f"Спряжение глагола 1-й группы (-er) для {subj}.", expl,
+                ))
+            er_idx += 1
+
+    # ------------------------------------------------------------------
+    # 3. Possessive Adjectives (35 tasks: 20 MC + 15 fill)
+    # ------------------------------------------------------------------
+    poss_items = [
+        ("C'est ___ frère, il s'appelle Thomas.", "mon", ["ma", "mes", "sa"], "A1", "frère (м.р. ед.ч.) → mon."),
+        ("Voici ___ sœur, elle habite à Nantes.", "ma", ["mon", "mes", "ton"], "A1", "sœur (ж.р. ед.ч.) → ma."),
+        ("Je cherche ___ clés dans la cuisine.", "mes", ["mon", "ma", "tes"], "A1", "clés (мн.ч.) → mes."),
+        ("Où est ___ sac à dos ?", "ton", ["ta", "tes", "son"], "A1", "sac (м.р. ед.ч.) → ton."),
+        ("Tu as pris ___ carte bancaire ?", "ta", ["ton", "tes", "ma"], "A1", "carte (ж.р. ед.ч.) → ta."),
+        ("N'oublie pas ___ lunettes de soleil !", "tes", ["ton", "ta", "ses"], "A1", "lunettes (мн.ч.) → tes."),
+        ("Paul prépare ___ valise pour demain.", "sa", ["son", "ses", "leur"], "A1", "valise (ж.р. ед.ч.) → sa."),
+        ("Julie lit ___ journal préféré.", "son", ["sa", "ses", "ma"], "A1", "journal (м.р. ед.ч.) → son."),
+        ("Il range ___ chaussures dans l'entrée.", "ses", ["son", "sa", "leurs"], "A1", "chaussures (мн.ч.) → ses."),
+        ("C'est ___ amie italienne, Laura.", "mon", ["ma", "mes", "sa"], "A2", "amie начинается с гласной → mon amie."),
+        ("Tu aimes ___ école de langue ?", "ton", ["ta", "tes", "son"], "A2", "école начинается с гласной → ton école."),
+        ("Marc adore ___ entreprise actuelle.", "son", ["sa", "ses", "ma"], "A2", "entreprise (ж.р. на гласную) → son entreprise."),
+        ("Elle nous raconte ___ histoire d'enfance.", "son", ["sa", "ses", "ton"], "A2", "histoire (ж.р., немое h) → son histoire."),
+        ("Notez ___ adresse ici, s'il vous plaît.", "votre", ["vos", "ton", "notre"], "A1", "adresse (ед.ч., вы) → votre."),
+        ("Montrez-moi ___ billets, s'il vous plaît.", "vos", ["votre", "nos", "leurs"], "A1", "billets (мн.ч., вы) → vos."),
+        ("Nous aimons beaucoup ___ quartier.", "notre", ["nos", "votre", "leur"], "A1", "quartier (ед.ч., мы) → notre."),
+        ("Nous invitons ___ voisins au barbecue.", "nos", ["notre", "vos", "ses"], "A1", "voisins (мн.ч., мы) → nos."),
+        ("Les enfants rangent ___ chambre.", "leur", ["leurs", "son", "ses"], "A2", "chambre (ед.ч., они) → leur."),
+        ("Ils lavent ___ voitures le week-end.", "leurs", ["leur", "nos", "vos"], "A2", "voitures (мн.ч., они) → leurs."),
+        ("C'est ___ idée pour le projet d'été.", "mon", ["ma", "mes", "ta"], "A2", "idée (ж.р. на гласную) → mon idée."),
+        # 15 fill-blank
+        ("J'apporte ___ passeport à l'aéroport. (мой)", "mon", ["A1"], "passeport (м.р. ед.ч.) → mon."),
+        ("Je prends ___ veste grise. (моя)", "ma", ["A1"], "veste (ж.р. ед.ч.) → ma."),
+        ("Je fais ___ devoirs maintenant. (мои)", "mes", ["A1"], "devoirs (мн.ч.) → mes."),
+        ("Tu connais ___ adresse e-mail ? (твой/твоя)", "ton", ["A2"], "adresse начинается с гласной → ton adresse."),
+        ("Tu as perdu ___ téléphone ? (твой)", "ton", ["A1"], "téléphone (м.р. ед.ч.) → ton."),
+        ("Tu ranges ___ affaires ? (твои)", "tes", ["A1"], "affaires (мн.ч.) → tes."),
+        ("Marie appelle ___ père chaque soir. (её)", "son", ["A1"], "père (м.р. ед.ч.) → son."),
+        ("Lucas vend ___ bicyclette bleue. (его)", "sa", ["A1"], "bicyclette (ж.р. ед.ч.) → sa."),
+        ("Elle aide ___ cousins samedi. (её)", "ses", ["A1"], "cousins (мн.ч.) → ses."),
+        ("Nous préparons ___ café ensemble. (наш)", "notre", ["A1"], "café (ед.ч.) → notre."),
+        ("Nous prenons ___ parapluies. (наши)", "nos", ["A2"], "parapluies (мн.ч.) → nos."),
+        ("Vous aimez ___ nouveau bureau ? (ваш)", "votre", ["A1"], "bureau (ед.ч.) → votre."),
+        ("Vous oubliez ___ gants sur le banc. (ваши)", "vos", ["A2"], "gants (мн.ч.) → vos."),
+        ("Ils aiment ___ professeur de maths. (их)", "leur", ["A2"], "professeur (ед.ч.) → leur."),
+        ("Elles cherchent ___ clés partout. (их)", "leurs", ["A2"], "clés (мн.ч.) → leurs."),
+    ]
+    for i, item in enumerate(poss_items):
+        if i < 20:
+            sent, ans, dist, lvl, expl = item
+            opts = dist + [ans]
+            rng.shuffle(opts)
+            q.append(_make_mc(
+                next_id(), "FR", tr, lvl, "Grammar · Possessifs",
+                "Выберите правильное притяжательное прилагательное:",
+                sent, opts, ans, "Согласуйте с родом и числом самого предмета.", expl,
+            ))
+        else:
+            sent, ans, lvl_list, expl = item
+            q.append(_make_fill(
+                next_id(), "FR", tr, lvl_list[0], "Grammar · Possessifs",
+                "Впишите притяжательное прилагательное:",
+                sent, ans, "Помните про правило гласной для ж.р. (mon/ton/son).", expl,
+            ))
+
+    # ------------------------------------------------------------------
+    # 4. Futur Proche (30) & Passé Composé A2 (35) = 65 tasks
+    # ------------------------------------------------------------------
+    fut_proche = [
+        ("Je", "vais", "prendre le métro ce soir."),
+        ("Tu", "vas", "acheter des baguettes demain."),
+        ("Il", "va", "regarder le film tout à l'heure."),
+        ("Elle", "va", "préparer une tarte ce week-end."),
+        ("Nous", "allons", "partir en vacances lundi."),
+        ("Vous", "allez", "visiter Bordeaux bientôt."),
+        ("Ils", "vont", "manger au restaurant ce soir."),
+        ("Elles", "vont", "étudier pour l'examen demain."),
+        ("On", "va", "boire un café après la pause."),
+        ("Je", "vais", "téléphoner à ma grand-mère ce soir."),
+        ("Tu", "vas", "finir ce livre cette semaine."),
+        ("Il", "va", "pleuvoir cet après-midi."),
+        ("Nous", "allons", "réserver deux billets tout de suite."),
+        ("Vous", "allez", "rencontrer le directeur demain."),
+        ("Ils", "vont", "déménager à Lyon en septembre."),
+        ("Je", "vais", "faire du sport demain matin."),
+        ("Tu", "vas", "dormir tôt ce soir."),
+        ("Elle", "va", "envoyer le message bientôt."),
+        ("On", "va", "prendre le bus numéro 12."),
+        ("Nous", "allons", "cuisiner des pâtes ensemble."),
+        ("Vous", "allez", "ouvrir le magasin à neuf heures."),
+        ("Elles", "vont", "prendre le train de huit heures."),
+        ("Il", "va", "changer de travail ce mois-ci."),
+        ("Je", "vais", "écouter ce disque ce soir."),
+        ("Tu", "vas", "apprendre cette chanson vite."),
+        ("Nous", "allons", "nettoyer l'appartement samedi."),
+        ("Ils", "vont", "jouer au football dans le parc."),
+        ("Elle", "va", "choisir une robe rouge."),
+        ("Vous", "allez", "commander une salade fraîche."),
+        ("Je", "vais", "écrire une carte postale de Nice."),
+    ]
+    aller_pool = ["vais", "vas", "va", "allons", "allez", "vont"]
+    for i, (subj, form, rest) in enumerate(fut_proche):
+        sent = f"{subj} ___ {rest}"
+        if i < 15:
+            opts = _sample_distractors(aller_pool, form, rng, 3)
+            q.append(_make_mc(
+                next_id(), "FR", tr, "A1", "Tenses · Futur Proche",
+                "Соберите Futur Proche — выберите форму глагола aller:",
+                sent, opts, form, f"Подлежащее — {subj}.", f"Futur Proche: {subj} {form} + inf.",
+            ))
+        else:
+            q.append(_make_fill(
+                next_id(), "FR", tr, "A2", "Tenses · Futur Proche",
+                "Впишите нужную форму aller для Futur Proche:",
+                sent, form, "Futur Proche = aller (в Présent) + инфинитив.", f"{subj} {form} + inf.",
+            ))
+
+    pc_items = [
+        ("Hier, j'___ mangé dans un petit bistrot.", "ai", "A2", "manger спрягается с avoir (j'ai mangé)."),
+        ("Elle ___ arrivée à la gare à dix heures.", "est", "A2", "arriver — глагол движения с être."),
+        ("Nous ___ visité le château hier matin.", "avons", "A2", "visiter спрягается с avoir."),
+        ("Ils ___ allés au cinéma vendredi.", "sont", "A2", "aller спрягается с être (ils sont allés)."),
+        ("Tu ___ fini ton déjeuner ?", "as", "A2", "finir → tu as fini."),
+        ("Marie est ___ (partir) en Espagne lundi.", "partie", "A2", "С être согласование ж.р.: partie."),
+        ("Paul et Marc sont ___ (venir) en bus.", "venus", "A2", "С être согласование м.р. мн.ч.: venus."),
+        ("Elles sont ___ (rester) chez elles.", "restées", "A2", "С être согласование ж.р. мн.ч.: restées."),
+        ("J'ai ___ (prendre) un jus d'orange.", "pris", "A2", "Participe passé от prendre — pris."),
+        ("Elle a ___ (faire) un très bon gâteau.", "fait", "A2", "Participe passé от faire — fait."),
+        ("Nous avons ___ (boire) de l'eau gazeuse.", "bu", "A2", "Participe passé от boire — bu."),
+        ("Tu as ___ (lire) ce message ?", "lu", "A2", "Participe passé от lire — lu."),
+        ("Il a ___ (voir) un chien dans la rue.", "vu", "A2", "Participe passé от voir — vu."),
+        ("Vous avez ___ (écrire) une belle lettre.", "écrit", "A2", "Participe passé от écrire — écrit."),
+        ("Ils ont ___ (dire) bonjour à tous.", "dit", "A2", "Participe passé от dire — dit."),
+        ("Elle a ___ (mettre) son manteau gris.", "mis", "A2", "Participe passé от mettre — mis."),
+        ("J'ai ___ (avoir) une journée très chargée.", "eu", "A2", "Participe passé от avoir — eu."),
+        ("Nous avons ___ (être) très contents.", "été", "A2", "Participe passé от être — été."),
+        ("Il est ___ (descendre) au deuxième arrêt.", "descendu", "A2", "descendre (без прямого доп.) → être."),
+        ("Elles sont ___ (entrer) dans la boutique.", "entrées", "A2", "entrer с être, ж.р. мн.ч. → entrées."),
+        # 15 fill-blank
+        ("Hier soir, nous ___ (regarder, только aux.) un film.", "avons", "A2", "regarder → avons regardé."),
+        ("Samedi, elle ___ (aller, только aux.) à la plage.", "est", "A2", "aller → est allée."),
+        ("J'___ (parler, только aux.) avec le vendeur.", "ai", "A2", "parler → ai parlé."),
+        ("Ils ___ (naître, только aux.) à Marseille.", "sont", "A2", "naître всегда спрягается с être."),
+        ("Tu ___ (écouter, только aux.) la radio ?", "as", "A2", "écouter → as écouté."),
+        ("Claire est ___ (tomber) dans le jardin.", "tombée", "A2", "tomber с être, ж.р. → tombée."),
+        ("Lucas est ___ (sortir) avec son chien.", "sorti", "A2", "sortir с être, м.р. → sorti."),
+        ("Nous sommes ___ (monter) au cinquième étage.", "montés", "A2", "monter с être, мн.ч. → montés."),
+        ("J'ai ___ (dormir) huit heures cette nuit.", "dormi", "A2", "dormir → dormi."),
+        ("Elle a ___ (choisir) une jupe verte.", "choisi", "A2", "choisir → choisi."),
+        ("Tu as ___ (attendre) longtemps ?", "attendu", "A2", "attendre → attendu."),
+        ("Nous avons ___ (vendre) l'ancien vélo.", "vendu", "A2", "vendre → vendu."),
+        ("Il a ___ (comprendre) la règle facilement.", "compris", "A2", "comprendre → compris."),
+        ("Vous avez ___ (ouvrir) la boîte ?", "ouvert", "A2", "ouvrir → ouvert."),
+        ("Elles ont ___ (pouvoir) arriver à l'heure.", "pu", "A2", "pouvoir → pu."),
+    ]
+    for i, (sent, ans, lvl, expl) in enumerate(pc_items):
+        if i < 20:
+            if ans in ("ai", "as", "a", "avons", "avez", "ont", "est", "sont"):
+                opts = _sample_distractors(["ai", "as", "avons", "est", "sont", "suis"], ans, rng, 3)
+            elif ans in ("partie", "venus", "restées", "entrées", "descendu"):
+                base = ans.rstrip("es")
+                opts = _sample_distractors([base, base + "e", base + "s", base + "es", "parti", "venu", "resté", "entré"], ans, rng, 3)
+            else:
+                opts = _sample_distractors(["pris", "fait", "bu", "lu", "vu", "écrit", "dit", "mis", "eu", "été"], ans, rng, 3)
+            q.append(_make_mc(
+                next_id(), "FR", tr, lvl, "Tenses · Passé Composé",
+                "Выберите правильную форму для Passé Composé:",
+                sent, opts, ans, "Проверьте вспомогательный глагол (avoir/être) и причастие.", expl,
+            ))
+        else:
+            q.append(_make_fill(
+                next_id(), "FR", tr, lvl, "Tenses · Passé Composé",
+                "Впишите недостающее слово в Passé Composé:",
+                sent, ans, "Помните про согласование с être.", expl,
+            ))
+
+    # ------------------------------------------------------------------
+    # 5. Negation (20 MC) & A1-A2 Error Correction (15) = 35 tasks
+    # ------------------------------------------------------------------
+    neg_mc = [
+        ("Je ___ parle ___ italien.", "ne ... pas", ["ne ... jamais", "ne ... rien", "pas ... ne"], "A1", "Базовое отрицание: ne ... pas."),
+        ("Il ___ va ___ à la piscine en hiver.", "ne ... jamais", ["ne ... pas encore", "n' ... aucun", "pas ... jamais"], "A2", "«Никогда» → ne ... jamais."),
+        ("Nous n'avons ___ de café à la maison.", "plus", ["pas de", "jamais de", "rien de"], "A2", "ne ... plus de = больше нет."),
+        ("Tu as un chien ? — Non, je n'ai pas ___ chien.", "de", ["un", "le", "du"], "A1", "После ne... pas артикль un → de."),
+        ("Elle ne mange pas ___ poisson.", "de", ["du", "le", "des"], "A2", "После отрицания частичный du → de."),
+        ("Il n'achète pas ___ pommes aujourd'hui.", "de", ["des", "les", "un"], "A2", "После отрицания des → de."),
+        ("Ce n'est pas ___ problème grave.", "un", ["de", "du", "d'"], "A2", "С глаголом être артикль un НЕ меняется на de."),
+        ("Il ne regarde ___ le matin.", "rien", ["personne", "jamais de", "plus de"], "A2", "«Ничего не смотрит» → ne ... rien."),
+        ("Je ne connais ___ dans cette ville.", "personne", ["rien", "pas de", "jamais"], "A2", "«Никого не знаю» → ne ... personne."),
+        ("Elle ___ habite ___ à Paris.", "n' ... plus", ["ne ... pas de", "ne ... rien", "pas ... plus"], "A2", "Элизия перед гласной: n'habite plus."),
+        ("Tu prends du sucre ? — Non, je ___ prends pas ___ sucre.", "ne ... de", ["n' ... du", "ne ... le", "ne ... un"], "A2", "ne ... pas de + сущ."),
+        ("Je ___ vais pas travailler demain.", "ne", ["n'", "non", "pas"], "A1", "Отрицание в Futur Proche обнимает aller."),
+        ("Nous ___ avons pas vu le film.", "n'", ["ne", "non", "pas"], "A2", "Элизия ne → n' перед avons."),
+        ("Il ___ est jamais en retard.", "n'", ["ne", "pas", "non"], "A2", "Элизия n' перед est."),
+        ("Elle ne veut ___ de thé ___ de café.", "ni ... ni", ["pas ... pas", "plus ... jamais", "rien ... rien"], "A2", "ni ... ni = ни ... ни."),
+        ("Je n'ai pas ___ ordinateur portable.", "d'", ["un", "de le", "du"], "A2", "Перед гласной de → d'."),
+        ("Il n'y a ___ bruit dans ce parc.", "aucun", ["pas", "rien", "plus"], "A2", "aucun + м.р. ед.ч. (никакого шума)."),
+        ("Non merci, je ___ bois pas d'alcool.", "ne", ["n'", "non", "ni"], "A1", "Перед согласной пишется ne."),
+        ("Tu travailles le dimanche ? — Non, ___ !", "jamais", ["rien", "personne", "pas de"], "A1", "Краткий ответ «никогда» — jamais."),
+        ("Est-ce qu'il a des frères ? — Non, il n'a pas ___ frères.", "de", ["des", "les", "du"], "A1", "После ne... pas артикль des → de."),
+    ]
+    for sent, ans, dist, lvl, expl in neg_mc:
+        opts = dist + [ans]
+        rng.shuffle(opts)
+        q.append(_make_mc(
+            next_id(), "FR", tr, lvl, "Grammar · Négation",
+            "Выберите правильную форму отрицания:", sent, opts, ans,
+            "Следите за элизией (ne → n') и заменой артикля на de/d'.", expl,
+        ))
+
+    a1a2_errors = [
+        ("Je suis vingt-deux ans.", "J'ai", ["ai", "j'ai vingt-deux ans"], "A1", "Возраст выражается через avoir: J'ai 22 ans."),
+        ("Vous faisez beaucoup de sport.", "faites", ["vous faites"], "A1", "Форма faire для vous — faites."),
+        ("Nous mangons au restaurant ce soir.", "mangeons", ["nous mangeons"], "A1", "У глаголов на -ger для nous нужна e: mangeons."),
+        ("Nous commencons la leçon à neuf heures.", "commençons", ["nous commençons"], "A1", "У глаголов на -cer для nous пишется ç."),
+        ("C'est ma école préférée.", "mon", ["mon école"], "A2", "Перед женским существительным на гласную → mon."),
+        ("Je vais à le cinéma samedi.", "au", ["au cinéma"], "A1", "Слияние: à + le = au."),
+        ("Il revient de le parc à midi.", "du", ["du parc"], "A1", "Слияние: de + le = du."),
+        ("Est-ce que il parle anglais ?", "qu'il", ["est-ce qu'il"], "A1", "Элизия: que + il → qu'il."),
+        ("J'ai un sœur et deux frères.", "une", ["une sœur"], "A1", "sœur — женского рода → une sœur."),
+        ("Je veux acheter deux journals.", "journaux", ["deux journaux"], "A2", "Слова на -al образуют мн.ч. на -aux."),
+        ("Ils vont à les États-Unis en juin.", "aux", ["aux États-Unis"], "A1", "Слияние: à + les = aux."),
+        ("Je vais pas ne travailler demain.", "ne vais pas", ["je ne vais pas"], "A2", "В Futur Proche ne... pas обнимает aller."),
+        ("Elle est allé à Lyon hier.", "allée", ["est allée"], "A2", "С être нужно согласование ж.р.: allée."),
+        ("Il y a une bonne boulangerie près le métro.", "près du", ["du"], "A2", "Управление: près de + le = près du."),
+        ("Je n'ai pas un vélo.", "de", ["de vélo", "pas de vélo"], "A1", "После ne... pas артикль un → de."),
+    ]
+    for sent, ans, acc, lvl, expl in a1a2_errors:
+        q.append(_make_err(
+            next_id(), "FR", tr, lvl, "Grammar · Error Correction",
+            "Исправьте базовую ошибку (впишите только исправленное слово/фразу):",
+            sent, ans, acc, "Проверьте артикль, род, спряжение или слияние.", expl,
+        ))
+
+    # ------------------------------------------------------------------
+    # 6. Questions (20) & Prepositions of Place/Time (25) = 45 tasks
+    # ------------------------------------------------------------------
+    questions_items = [
+        ("___ habitez-vous ? — À Bordeaux.", "Où", ["Quand", "Pourquoi", "Combien"], "A1", "Вопрос о месте → Où (где)."),
+        ("___ arrive le train ? — À quatorze heures.", "Quand", ["Où", "Comment", "Qui"], "A1", "Вопрос о времени → Quand (когда)."),
+        ("___ étudiez-vous le français ? — Parce que j'adore la culture.", "Pourquoi", ["Quand", "Où", "Combien"], "A1", "Ответ parce que → вопрос Pourquoi."),
+        ("___ ça va aujourd'hui ?", "Comment", ["Combien", "Où", "Quel"], "A1", "Вопрос о состоянии → Comment ça va ?"),
+        ("___ coûte ce pull bleu ?", "Combien", ["Comment", "Quand", "Pourquoi"], "A1", "Вопрос о цене/количестве → Combien."),
+        ("___ est-ce que tu appelles ? — Mon frère.", "Qui", ["Que", "Où", "Quand"], "A1", "Вопрос о человеке → Qui (кого/кто)."),
+        ("___ est-ce que tu veux manger ?", "Qu'", ["Qui", "Où", "Comment"], "A1", "Перед гласной que → Qu' (Qu'est-ce que)."),
+        ("___ heure est-il ?", "Quelle", ["Quel", "Quels", "Quelles"], "A1", "heure — ж.р. ед.ч. → Quelle."),
+        ("___ est ton numéro de téléphone ?", "Quel", ["Quelle", "Quels", "Quelles"], "A1", "numéro — м.р. ед.ч. → Quel."),
+        ("___ sports aimez-vous pratiquer ?", "Quels", ["Quel", "Quelle", "Quelles"], "A2", "sports — м.р. мн.ч. → Quels."),
+        ("___ langues parles-tu ?", "Quelles", ["Quels", "Quelle", "Quel"], "A2", "langues — ж.р. мн.ч. → Quelles."),
+        ("___-ce que vous prenez le métro ?", "Est", ["Avez", "Faites", "Êtes"], "A1", "Универсальный оборот вопроса: Est-ce que."),
+        ("Est-ce ___ tu travailles lundi ?", "que", ["qu'", "qui", "quoi"], "A1", "Перед согласной (tu) пишется que."),
+        ("Est-ce ___ elle parle espagnol ?", "qu'", ["que", "qui", "où"], "A1", "Перед гласной (elle) → qu'."),
+        ("___ de personnes viennent ce soir ?", "Combien", ["Comment", "Quand", "Quel"], "A2", "Combien de + сущ. (сколько человек)."),
+        ("De ___ ville venez-vous ?", "quelle", ["quel", "quelles", "quels"], "A2", "ville — ж.р. ед.ч. → quelle."),
+        ("À ___ heure ouvre la banque ?", "quelle", ["quel", "quels", "quelles"], "A1", "heure — ж.р. ед.ч. → quelle."),
+        ("___ jour sommes-nous aujourd'hui ?", "Quel", ["Quelle", "Quels", "Quelles"], "A1", "jour — м.р. ед.ч. → Quel."),
+        ("Tu pars ___ vacances ? — En août.", "quand en", ["où en", "comment en", "pourquoi en"], "A2", "Вопрос о времени → quand en."),
+        ("___ est le mot de passe du wi-fi ?", "Quel", ["Quelle", "Qui", "Où"], "A1", "mot — м.р. ед.ч. → Quel."),
+    ]
+    for i, (sent, ans, dist, lvl, expl) in enumerate(questions_items):
+        if i < 12:
+            opts = dist + [ans]
+            rng.shuffle(opts)
+            q.append(_make_mc(
+                next_id(), "FR", tr, lvl, "Syntax · Questions",
+                "Выберите правильное вопросительное слово:", sent, opts, ans,
+                "Определите, о чем спрашивают (место, время, причина, род/число).", expl,
+            ))
+        else:
+            q.append(_make_fill(
+                next_id(), "FR", tr, lvl, "Syntax · Questions",
+                "Впишите вопросительное слово / частицу:", sent, ans,
+                "Учитывайте род существительного и элизию.", expl,
+            ))
+
+    prep_items = [
+        ("J'habite ___ Paris depuis deux ans.", "à", ["en", "au", "dans"], "A1", "С городами всегда предлог à."),
+        ("Elle voyage ___ France en septembre.", "en", ["à", "au", "aux"], "A1", "Страна ж.р. → en France."),
+        ("Nous partons ___ Canada l'été prochain.", "au", ["en", "à", "aux"], "A1", "Страна м.р. → au Canada."),
+        ("Ils vivent ___ États-Unis.", "aux", ["en", "au", "à"], "A1", "Страна мн.ч. → aux États-Unis."),
+        ("Ce soir, je dîne ___ mes parents.", "chez", ["à", "dans", "sur"], "A1", "К людям домой → chez + лицо."),
+        ("Le chat dort ___ le canapé.", "sur", ["en", "chez", "depuis"], "A1", "На поверхности → sur."),
+        ("Les clés sont ___ mon sac.", "dans", ["sur", "chez", "avant"], "A1", "Внутри → dans."),
+        ("Mes chaussures sont ___ le lit.", "sous", ["dans", "en", "chez"], "A1", "Под предметом → sous."),
+        ("La voiture est garée ___ la maison.", "devant", ["en", "au", "chez"], "A2", "Перед зданием → devant."),
+        ("Le jardin se trouve ___ l'école.", "derrière", ["en", "depuis", "pendant"], "A2", "Позади → derrière."),
+        ("Je travaille ici ___ 2022.", "depuis", ["pendant", "dans", "avant"], "A2", "Действие продолжается до сих пор → depuis."),
+        ("Nous avons marché ___ une heure.", "pendant", ["depuis", "chez", "à"], "A2", "Завершенная длительность → pendant."),
+        ("Le train arrive ___ dix minutes.", "dans", ["depuis", "pendant", "sur"], "A2", "Через (в будущем) → dans."),
+        ("Le magasin est ouvert ___ neuf heures à dix-neuf heures.", "de", ["à", "en", "chez"], "A2", "Промежуток: de ... à ..."),
+        ("Je vais ___ le médecin demain matin.", "chez", ["à", "dans", "au"], "A1", "К специалисту (профессии) → chez."),
+        ("On se retrouve ___ la gare ?", "à", ["en", "chez", "sous"], "A1", "Место встречи → à la gare."),
+        ("___ été, il fait très chaud à Nice.", "En", ["À", "Au", "Dans"], "A1", "Времена года (кроме весны) → en été."),
+        ("Les fleurs poussent ___ printemps.", "au", ["en", "à", "aux"], "A2", "Исключение: au printemps (весной)."),
+        ("Je me lève ___ sept heures précises.", "à", ["en", "sur", "pendant"], "A1", "Точное время → à 7 heures."),
+        ("Nous étudions le français ___ le soir.", "jusque dans", ["chez", "sous", "depuis"], "A2", "уточнить!"),  # replaced below
+        ("Je vais à Lyon ___ train.", "en", ["par", "sur", "chez"], "A1", "Транспорт (внутри) → en train / en bus."),
+        ("Elle va à l'école ___ pied.", "à", ["en", "par", "sur"], "A1", "Пешком / на велосипеде → à pied / à vélo."),
+        ("La boulangerie est ___ face de la poste.", "en", ["au", "sur", "à"], "A2", "en face de — напротив."),
+        ("Le café est à côté ___ parc.", "du", ["de le", "au", "en"], "A2", "à côté de + le = à côté du."),
+        ("Il part ___ Espagne pour une semaine.", "en", ["au", "à", "aux"], "A1", "Страна ж.р. на гласную → en Espagne."),
+    ]
+    prep_items[19] = ("Lave-toi les mains ___ de manger.", "avant", ["après", "depuis", "chez"], "A2", "avant de + infinitif (перед едой).")
+    for i, (sent, ans, dist, lvl, expl) in enumerate(prep_items):
+        if i < 15:
+            opts = dist + [ans]
+            rng.shuffle(opts)
+            q.append(_make_mc(
+                next_id(), "FR", tr, lvl, "Grammar · Prépositions",
+                "Выберите правильный предлог места или времени:", sent, opts, ans,
+                "Проверьте страну/город, транспорт или маркер времени.", expl,
+            ))
+        else:
+            q.append(_make_fill(
+                next_id(), "FR", tr, lvl, "Grammar · Prépositions",
+                "Впишите подходящий предлог:", sent, ans,
+                "Внимание на устойчивые предлоги (à/en/au/chez).", expl,
+            ))
+
+    # ------------------------------------------------------------------
+    # 7. Short Phrases Translation RU -> FR (45 tasks: 30 MC + 15 written)
+    # ------------------------------------------------------------------
+    tr_a1a2_mc = [
+        ("Меня зовут Анна.", "Je m'appelle Anna.", ["Je suis appelle Anna.", "Mon nom appelle Anna.", "Je m'appelles Anna."], "A1", "s'appeler → je m'appelle."),
+        ("Мне двадцать лет.", "J'ai vingt ans.", ["Je suis vingt ans.", "J'avais vingt ans.", "Je fais vingt ans."], "A1", "Возраст выражается с avoir."),
+        ("Сколько это стоит?", "Combien ça coûte ?", ["Comment ça coûte ?", "Où ça coûte ?", "Quand ça coûte ?"], "A1", "Combien ça coûte ?"),
+        ("Счёт, пожалуйста.", "L'addition, s'il vous plaît.", ["La carte, s'il vous plaît.", "Le ticket, s'il vous plaît.", "La table, s'il vous plaît."], "A1", "l'addition — счёт в кафе/ресторане."),
+        ("Где находится станция метро ?", "Où est la station de métro ?", ["Quand est la station de métro ?", "Qui est la station de métro ?", "Combien est la station de métro ?"], "A1", "Où est ... ?"),
+        ("Я не понимаю.", "Je ne comprends pas.", ["Je ne comprend pas.", "Je pas comprends.", "Je ne sais pas comprendre."], "A1", "comprendre → je comprends."),
+        ("Говорите медленнее, пожалуйста.", "Parlez plus lentement, s'il vous plaît.", ["Parle plus lent.", "Parlez trop vite.", "Parler lentement merci."], "A2", "plus lentement — медленнее."),
+        ("Я живу в Париже.", "J'habite à Paris.", ["J'habite en Paris.", "Je suis habite à Paris.", "J'habite au Paris."], "A1", "С городами — предлог à."),
+        ("Я иду в булочную.", "Je vais à la boulangerie.", ["Je vais au boulangerie.", "Je vais en boulangerie.", "Je suis vais à la boulangerie."], "A1", "boulangerie ж.р. → à la."),
+        ("Кофе с молоком, пожалуйста.", "Un café au lait, s'il vous plaît.", ["Un café à lait.", "Un café du lait.", "Un café de lait."], "A1", "устойчиво: un café au lait."),
+        ("Стакан воды, пожалуйста.", "Un verre d'eau, s'il vous plaît.", ["Un verre de l'eau.", "Un verre du eau.", "Un verre eau."], "A1", "количество + de/d' + сущ."),
+        ("Я хочу купить хлеб.", "Je veux acheter du pain.", ["Je veux acheter le pain.", "Je veux acheter de pain.", "Je veux achète du pain."], "A2", "частичный артикль du pain."),
+        ("Завтра я буду работать дома.", "Demain, je vais travailler à la maison.", ["Demain, je travaille pas maison.", "Demain, j'ai travaillé à maison.", "Demain, je suis travailler maison."], "A2", "Futur Proche: je vais travailler."),
+        ("Вчера она уехала в Ниццу.", "Hier, elle est partie à Nice.", ["Hier, elle a parti à Nice.", "Hier, elle est parti à Nice.", "Hier, elle part à Nice."], "A2", "partir с être + ж.р. partie."),
+        ("Я люблю слушать музыку.", "J'aime écouter de la musique.", ["J'aime écoute la musique.", "Je aime écouter musique.", "J'aime écouter du musique."], "A1", "aimer + infinitif."),
+        ("Мы едем на поезде.", "Nous allons en train.", ["Nous allons à train.", "Nous allons au train.", "Nous allons chez train."], "A1", "en train / en bus."),
+        ("Он ходит пешком на работу.", "Il va au travail à pied.", ["Il va en travail en pied.", "Il va à le travail à pied.", "Il va au travail sur pied."], "A2", "au travail + à pied."),
+        ("Который сейчас час?", "Quelle heure est-il ?", ["Quel heure est-il ?", "Quelles heure est-il ?", "Combien heure est-il ?"], "A1", "heure ж.р. → Quelle heure."),
+        ("Сегодня хорошая погода.", "Il fait beau aujourd'hui.", ["Il est beau aujourd'hui.", "C'est fait beau aujourd'hui.", "Il a beau aujourd'hui."], "A1", "Погода выражается через il fait."),
+        ("У меня нет времени.", "Je n'ai pas le temps.", ["Je ne suis pas temps.", "Je n'ai pas un temps.", "Je pas ai le temps."], "A1", "avoir le temps → pas le temps."),
+        ("Прямо, потом налево.", "Tout droit, puis à gauche.", ["Tout gauche, puis à droit.", "Toujours droit, puis gauche.", "En face, puis de gauche."], "A1", "tout droit, puis à gauche."),
+        ("Можно заплатить картой ?", "Est-ce que je peux payer par carte ?", ["Est-ce que je peut payer carte ?", "Puis-je payer de carte ?", "Est-ce que peux je payer par carte ?"], "A2", "pouvoir → je peux + par carte."),
+        ("Я ищу остановку автобуса.", "Je cherche l'arrêt de bus.", ["Je cherche le arrêt bus.", "Je cherche à l'arrêt de bus.", "Je cherche une arrêt de bus."], "A2", "arrêt (гласная) → l'arrêt de bus."),
+        ("Моя подруга говорит по-французски.", "Mon amie parle français.", ["Ma amie parle français.", "Mon amie parlent français.", "Ma amie parles français."], "A2", "Перед гласной ж.р. → mon amie."),
+        ("Мы едим сыр каждый день.", "Nous mangeons du fromage tous les jours.", ["Nous mangons du fromage.", "Nous mangeons de fromage.", "Nous mangeons au fromage."], "A2", "manger → nous mangeons + du."),
+        ("Где вы работаете ?", "Où est-ce que vous travaillez ?", ["Où vous travaillez pas ?", "Quand est-ce que vous travaillez ?", "Pourquoi est-ce que vous travaillez ?"], "A1", "Où est-ce que..."),
+        ("До скорой встречи !", "À bientôt !", ["À hier !", "En bientôt !", "Au bientôt !"], "A1", "À bientôt !"),
+        ("Повторите, пожалуйста.", "Répétez, s'il vous plaît.", ["Répéter merci.", "Répètez s'il te.", "Vous répétez pas."], "A1", "Вежливый императив: Répétez."),
+        ("Это рядом с вокзалом.", "C'est près de la gare.", ["C'est près la gare.", "C'est près à la gare.", "C'est près du gare."], "A1", "près de la gare."),
+        ("Я очень рад вас видеть.", "Je suis ravi de vous voir.", ["Je suis ravi à vous voir.", "J'ai ravi de vous voir.", "Je suis ravi vous voir."], "A2", "être ravi de + infinitif."),
+    ]
+    for ru, correct, dist, lvl, expl in tr_a1a2_mc:
+        opts = dist + [correct]
+        rng.shuffle(opts)
+        q.append(_make_tr(
+            next_id(), "FR", tr, lvl, "Translation",
+            "Выберите точный перевод короткой фразы (RU → FR):",
+            ru, correct, "Базовая фраза DELF A1–A2.", expl, options=opts,
+        ))
+
+    tr_a1a2_written = [
+        ("добрый день (1 слово)", "bonjour", [], "A1", "bonjour."),
+        ("до свидания (2 слова)", "au revoir", [], "A1", "au revoir."),
+        ("спасибо большое (2 слова)", "merci beaucoup", [], "A1", "merci beaucoup."),
+        ("да, пожалуйста (4 слова)", "oui, s'il vous plaît", ["s'il vous plaît"], "A1", "s'il vous plaît."),
+        ("добрый вечер (1 слово)", "bonsoir", [], "A1", "bonsoir."),
+        ("спокойной ночи (2 слова)", "bonne nuit", [], "A1", "bonne nuit."),
+        ("я француз (3 слова, м.р.)", "je suis français", [], "A1", "je suis français."),
+        ("я говорю по-французски (3 слова)", "je parle français", [], "A1", "je parle français."),
+        ("я иду в кино (4 слова)", "je vais au cinéma", [], "A1", "je vais au cinéma."),
+        ("я живу в Лионе (4 слова)", "j'habite à lyon", ["j'habite à Lyon"], "A1", "J'habite à Lyon."),
+        ("налево (2 слова)", "à gauche", [], "A1", "à gauche."),
+        ("направо (2 слова)", "à droite", [], "A1", "à droite."),
+        ("прямо (2 слова)", "tout droit", [], "A1", "tout droit."),
+        ("хлеб (с неопредел. артиклем)", "un pain", ["du pain"], "A1", "un pain / du pain."),
+        ("завтра вечером (2 слова)", "demain soir", [], "A2", "demain soir."),
+    ]
+    for ru, correct, acc, lvl, expl in tr_a1a2_written:
+        q.append(_make_tr(
+            next_id(), "FR", tr, lvl, "Translation",
+            "Переведите короткую фразу на французский:",
+            ru, correct, "Уровень A1–A2, проверьте артикли и предлоги.", expl, accepted=acc or None,
+        ))
+
+    # ------------------------------------------------------------------
+    # 8. Word Order A1-A2 (30 tasks)
+    # ------------------------------------------------------------------
+    a1a2_orders = [
+        (["Je", "suis", "étudiant", "à", "Paris."], "Je suis étudiant à Paris.", "A1", "Порядок SVO."),
+        (["Tu", "habites", "près", "du", "parc", "?"], "Tu habites près du parc ?", "A1", "Интонационный вопрос."),
+        (["Elle", "aime", "le", "chocolat", "chaud."], "Elle aime le chocolat chaud.", "A1", "Прилагательное цвета/свойства после сущ."),
+        (["Nous", "allons", "au", "cinéma", "ce", "soir."], "Nous allons au cinéma ce soir.", "A1", "Место, затем время."),
+        (["Est-ce", "que", "vous", "parlez", "anglais", "?"], "Est-ce que vous parlez anglais ?", "A1", "Est-ce que + S + V + O."),
+        (["Je", "ne", "mange", "pas", "de", "viande."], "Je ne mange pas de viande.", "A1", "ne... pas + de."),
+        (["Il", "n'a", "pas", "le", "temps", "aujourd'hui."], "Il n'a pas le temps aujourd'hui.", "A1", "n'a pas le temps."),
+        (["Je", "vais", "acheter", "du", "pain", "frais."], "Je vais acheter du pain frais.", "A1", "Futur Proche."),
+        (["Demain,", "nous", "allons", "visiter", "le", "musée."], "Demain, nous allons visiter le musée.", "A1", "Время в начале + Futur Proche."),
+        (["Hier,", "j'ai", "pris", "le", "train", "tôt."], "Hier, j'ai pris le train tôt.", "A2", "Passé Composé с avoir."),
+        (["Marie", "est", "arrivée", "en", "retard", "hier."], "Marie est arrivée en retard hier.", "A2", "Passé Composé с être + ж.р."),
+        (["Où", "est", "la", "boulangerie", "la", "plus", "proche", "?"], "Où est la boulangerie la plus proche ?", "A2", "Вопрос о месте."),
+        (["C'est", "une", "petite", "ville", "très", "calme."], "C'est une petite ville très calme.", "A2", "petite перед сущ., calme после."),
+        (["Combien", "coûte", "un", "billet", "de", "métro", "?"], "Combien coûte un billet de métro ?", "A1", "Вопрос о цене."),
+        (["Je", "voudrais", "un", "café", "et", "un", "croissant."], "Je voudrais un café et un croissant.", "A1", "Заказ в кафе."),
+        (["Ils", "travaillent", "ensemble", "tous", "les", "jours."], "Ils travaillent ensemble tous les jours.", "A1", "Частотность в конце."),
+        (["Mon", "amie", "habite", "dans", "un", "grand", "appartement."], "Mon amie habite dans un grand appartement.", "A2", "mon amie + grand перед сущ."),
+        (["Nous", "ne", "voulons", "pas", "prendre", "le", "taxi."], "Nous ne voulons pas prendre le taxi.", "A2", "Отрицание перед инфинитивом."),
+        (["Est-ce", "qu'il", "fait", "beau", "à", "Lyon", "?"], "Est-ce qu'il fait beau à Lyon ?", "A1", "Вопрос о погоде."),
+        (["Elle", "achète", "des", "pommes", "rouges", "au", "marché."], "Elle achète des pommes rouges au marché.", "A1", "Цвет (rouges) после сущ."),
+        (["Quand", "est-ce", "que", "le", "cours", "commence", "?"], "Quand est-ce que le cours commence ?", "A2", "Quand est-ce que + S + V."),
+        (["Je", "me", "lève", "à", "sept", "heures", "chaque", "matin."], "Je me lève à sept heures chaque matin.", "A2", "Возвратный глагол + время."),
+        (["Vous", "devez", "tourner", "à", "gauche", "ici."], "Vous devez tourner à gauche ici.", "A2", "Указание дороги."),
+        (["Paul", "lit", "son", "journal", "devant", "la", "fenêtre."], "Paul lit son journal devant la fenêtre.", "A1", "Притяжательное + предлог места."),
+        (["Nous", "sommes", "restés", "à", "la", "maison", "dimanche."], "Nous sommes restés à la maison dimanche.", "A2", "Passé Composé с être."),
+        (["Pourquoi", "est-ce", "que", "tu", "es", "fatigué", "?"], "Pourquoi est-ce que tu es fatigué ?", "A1", "Вопрос с pourquoi."),
+        (["Il", "y", "a", "deux", "chaises", "dans", "la", "chambre."], "Il y a deux chaises dans la chambre.", "A1", "Конструкция il y a."),
+        (["Elle", "va", "mettre", "sa", "nouvelle", "robe", "bleue."], "Elle va mettre sa nouvelle robe bleue.", "A2", "Futur Proche + порядок прилагательных."),
+        (["Je", "ne", "vais", "pas", "regarder", "la", "télé", "ce", "soir."], "Je ne vais pas regarder la télé ce soir.", "A2", "Отрицательный Futur Proche."),
+        (["Tu", "veux", "venir", "chez", "moi", "samedi", "?"], "Tu veux venir chez moi samedi ?", "A1", "Приглашение с chez moi."),
+    ]
+    for tokens, correct, level, expl in a1a2_orders:
+        q.append(_make_order(
+            next_id(), "FR", tr, level, "Syntax · Word Order",
+            "Соберите правильное французское предложение:",
+            tokens, correct, "Проверьте порядок слов, отрицание и прилагательные.", expl, rng,
+        ))
+
+    return q
 
 
 # ---------------------------------------------------------------------------
@@ -1660,6 +2463,7 @@ def validate_dataset(lang: str, dataset: dict[str, Any]) -> None:
     questions = dataset["questions"]
     seen_ids: set[str] = set()
     seen_keys: set[tuple[str, str, str]] = set()
+    seen_prompts: set[tuple[str, str]] = set()
 
     for item in questions:
         qid = item["id"]
@@ -1673,6 +2477,13 @@ def validate_dataset(lang: str, dataset: dict[str, Any]) -> None:
         )
         assert key not in seen_keys, f"[{lang}] Duplicate question key: {key}"
         seen_keys.add(key)
+
+        prompt_key = (
+            item["prompt"].strip().lower(),
+            (item.get("sentence") or item["correctAnswer"]).strip().lower(),
+        )
+        assert prompt_key not in seen_prompts, f"[{lang}] Duplicate formulation: {prompt_key}"
+        seen_prompts.add(prompt_key)
 
         if item.get("options"):
             opts = item["options"]
@@ -1714,7 +2525,7 @@ def main() -> None:
     }
 
     total = sum(len(ds["questions"]) for ds in datasets.values())
-    assert 500 <= total <= 1200, f"Expected 500..1200 total tasks, got {total}"
+    assert 500 <= total <= 3000, f"Expected 500..3000 total tasks, got {total}"
 
     EXAMS_DIR.mkdir(parents=True, exist_ok=True)
     for lang, ds in datasets.items():

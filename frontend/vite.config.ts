@@ -4,6 +4,20 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          const normalized = id.replace(/\\/g, '/');
+          if (normalized.includes('/src/data/exams/en.json')) return 'exams-en';
+          if (normalized.includes('/src/data/exams/de.json')) return 'exams-de';
+          if (normalized.includes('/src/data/exams/fr.json')) return 'exams-fr';
+          if (normalized.includes('/src/data/exams/bg.json')) return 'exams-bg';
+          return undefined;
+        },
+      },
+    },
+  },
   plugins: [
     react(),
     tailwindcss(),
@@ -13,7 +27,7 @@ export default defineConfig({
       manifest: {
         name: 'LinguaArchive',
         short_name: 'LinguaArchive',
-        description: 'Minimalist offline-first language archive and exam trainer (EN / DE / FR)',
+        description: 'Minimalist offline-first language archive and exam trainer (EN / DE / FR / BG)',
         theme_color: '#0A0A0A',
         background_color: '#0A0A0A',
         display: 'standalone',
@@ -35,6 +49,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,json,woff2}'],
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
       },
     }),
   ],

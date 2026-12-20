@@ -1,5 +1,180 @@
 [
   {
+    "id": "fr-articles",
+    "language": "FR",
+    "title": "Les Articles (le/la/les, un/une/des, au/du)",
+    "level": "A1",
+    "category": "grammar",
+    "formula": [
+      { "text": "Def: le / la / l' / les", "role": "subject" },
+      { "text": " | ", "role": "operator" },
+      { "text": "Indef: un / une / des", "role": "verb" },
+      { "text": " | ", "role": "operator" },
+      { "text": "Contr.: à+le=au, à+les=aux, de+le=du, de+les=des", "role": "aux" }
+    ],
+    "usage": [
+      "Определенный артикль (le/la/l'/les) — конкретный предмет или общее понятие (J'aime le café).",
+      "Неопределенный (un/une/des) — предмет впервые в речи; перед гласной/h немой le/la → l'.",
+      "Слияния обязательны: à + le = au, à + les = aux, de + le = du, de + les = des (à la и de la не сливаются)."
+    ],
+    "signalWords": ["le / la / l' / les", "un / une / des", "au / aux", "du / des"],
+    "commonMistake": {
+      "wrong": "Je vais à le cinéma et je reviens de le parc.",
+      "right": "Je vais au cinéma et je reviens du parc.",
+      "explanation": "Предлоги à и de всегда сливаются с мужским артиклем le (au, du)."
+    }
+  },
+  {
+    "id": "fr-gender-number",
+    "language": "FR",
+    "title": "Genre et Nombre des noms",
+    "level": "A1",
+    "category": "grammar",
+    "formula": [
+      { "text": "Féminin: + -e", "role": "subject" },
+      { "text": " | ", "role": "operator" },
+      { "text": "Pluriel: + -s / -x", "role": "verb" },
+      { "text": " | ", "role": "operator" },
+      { "text": "-eau → -eaux, -al → -aux", "role": "aux" }
+    ],
+    "usage": [
+      "Обычно ж.р. оканчивается на -tion, -sion, -té, -ette; м.р. — на -age, -ment, -eau, -eur.",
+      "Множественное число чаще всего добавляет -s (не произносится): un livre → des livres.",
+      "Слова на -eau/-au/-eu получают -x (des bateaux), на -al → -aux (un journal → des journaux)."
+    ],
+    "signalWords": ["un / une", "-tion / -ment", "-eau → -eaux", "-al → -aux"],
+    "commonMistake": {
+      "wrong": "J'achète deux journals et trois gâteaus.",
+      "right": "J'achète deux journaux et trois gâteaux.",
+      "explanation": "Существительные на -al меняют окончание на -aux, а на -eau берут -x."
+    }
+  },
+  {
+    "id": "fr-present-core-verbs",
+    "language": "FR",
+    "title": "Présent : être, avoir, aller, faire",
+    "level": "A1",
+    "category": "tenses",
+    "formula": [
+      { "text": "être: suis/es/est/sommes/êtes/sont", "role": "subject" },
+      { "text": " | ", "role": "operator" },
+      { "text": "avoir: ai/as/a/avons/avez/ont", "role": "aux" },
+      { "text": " | ", "role": "operator" },
+      { "text": "aller: vais/vas/va · faire: fais/fait/faisons/faites/font", "role": "verb" }
+    ],
+    "usage": [
+      "être — состояние, профессия, национальность (Je suis médecin); avoir — обладание и возраст (J'ai 25 ans).",
+      "aller — движение и построение Futur Proche (Je vais à Paris, Je vais travailler).",
+      "faire — действия, спорт и погода (faire du sport, il fait beau); запомни vous faites и ils font."
+    ],
+    "signalWords": ["je suis", "j'ai", "je vais", "je fais", "il fait beau"],
+    "commonMistake": {
+      "wrong": "Je suis 28 ans et vous faisez du sport.",
+      "right": "J'ai 28 ans et vous faites du sport.",
+      "explanation": "Возраст выражается через avoir, а форма faire для vous — faites."
+    }
+  },
+  {
+    "id": "fr-present-er",
+    "language": "FR",
+    "title": "Verbes en -er au Présent",
+    "level": "A1",
+    "category": "tenses",
+    "formula": [
+      { "text": "Radical (без -er)", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "-e / -es / -e / -ons / -ez / -ent", "role": "verb" }
+    ],
+    "usage": [
+      "Охватывает ~90% французских глаголов (parler, habiter, travailler, aimer, écouter).",
+      "Окончания -e, -es, -e, -ent не произносятся — звучат одинаково (je parle = ils parlent).",
+      "У глаголов на -ger для nous сохраняется e (nous mangeons), на -cer пишется ç (nous commençons)."
+    ],
+    "signalWords": ["maintenant", "tous les jours", "souvent", "parler", "manger"],
+    "commonMistake": {
+      "wrong": "Nous mangons au café et ils parlons français.",
+      "right": "Nous mangeons au café et ils parlent français.",
+      "explanation": "После g перед o нужна буква e (mangeons), а для ils окончание -ent (parlent)."
+    }
+  },
+  {
+    "id": "fr-questions",
+    "language": "FR",
+    "title": "Les Questions (est-ce que, où, quand, pourquoi)",
+    "level": "A1",
+    "category": "syntax",
+    "formula": [
+      { "text": "Mot interrogatif", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "est-ce que", "role": "text" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Sujet", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verbe", "role": "verb" }
+    ],
+    "usage": [
+      "Нейтральный универсальный способ — Est-ce que + прямой порядок слов (Est-ce que tu parles français ?).",
+      "Вопросительные слова: où (где/куда), quand (когда), pourquoi (почему), comment (как), combien (сколько).",
+      "На вопрос pourquoi (почему) отвечают parce que (потому что); перед гласной que → qu'."
+    ],
+    "signalWords": ["est-ce que", "où", "quand", "pourquoi", "comment", "combien"],
+    "commonMistake": {
+      "wrong": "Est-ce que il habite à Lyon ?",
+      "right": "Est-ce qu'il habite à Lyon ?",
+      "explanation": "Перед гласной (il, elle, on) est-ce que сокращается до est-ce qu'."
+    }
+  },
+  {
+    "id": "fr-possessives",
+    "language": "FR",
+    "title": "Adjectifs possessifs (mon/ma/mes)",
+    "level": "A1",
+    "category": "grammar",
+    "formula": [
+      { "text": "mon / ma / mes", "role": "subject" },
+      { "text": " | ", "role": "operator" },
+      { "text": "ton / ta / tes · son / sa / ses", "role": "aux" },
+      { "text": " | ", "role": "operator" },
+      { "text": "notre / nos · votre / vos · leur / leurs", "role": "verb" }
+    ],
+    "usage": [
+      "Согласуются в роде и числе с существительным (вещью), а НЕ с владельцем: son livre (его или её книга).",
+      "Перед существительным ж.р., начинающимся с гласной или немого h, вместо ma/ta/sa ставят mon/ton/son.",
+      "Во множественном числе род не различается (mes, tes, ses, nos, vos, leurs)."
+    ],
+    "signalWords": ["mon / ma / mes", "ton / ta / tes", "son / sa / ses", "mon amie"],
+    "commonMistake": {
+      "wrong": "C'est ma amie et ma école.",
+      "right": "C'est mon amie et mon école.",
+      "explanation": "Перед женским существительным на гласную (amie, école) используется mon/ton/son."
+    }
+  },
+  {
+    "id": "fr-futur-proche",
+    "language": "FR",
+    "title": "Futur Proche",
+    "level": "A1",
+    "category": "tenses",
+    "formula": [
+      { "text": "Sujet", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "aller (Présent)", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Infinitif", "role": "verb" }
+    ],
+    "usage": [
+      "Самое частое будущее время в устной речи: ближайшие планы и намерения.",
+      "Отрицание обнимает только aller: Je ne vais pas travailler demain.",
+      "С возвратными глаголами местоимение согласуется с подлежащим: Je vais me lever tôt."
+    ],
+    "signalWords": ["demain", "ce soir", "bientôt", "tout à l'heure", "ce week-end"],
+    "commonMistake": {
+      "wrong": "Je vais pas ne manger ici ce soir.",
+      "right": "Je ne vais pas manger ici ce soir.",
+      "explanation": "Отрицание ne ... pas окружает спрягаемый глагол aller, а инфинитив стоит после pas."
+    }
+  },
+  {
     "id": "fr-passe-compose",
     "language": "FR",
     "title": "Passé Composé",

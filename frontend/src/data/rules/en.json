@@ -1,5 +1,174 @@
 [
   {
+    "id": "en-present-simple-continuous",
+    "language": "EN",
+    "title": "Present Simple vs Continuous",
+    "level": "A2",
+    "category": "tenses",
+    "formula": [
+      { "text": "Simple: S + V1(-s)", "role": "subject" },
+      { "text": " | ", "role": "operator" },
+      { "text": "Continuous: S + am/is/are + V-ing", "role": "verb" }
+    ],
+    "usage": [
+      "Present Simple — привычки, расписание и постоянные факты (Water boils at 100°C).",
+      "Present Continuous — действие прямо сейчас, временная ситуация или личная договоренность.",
+      "Глаголы состояния (know, believe, prefer, own) не ставятся в Continuous."
+    ],
+    "signalWords": ["usually", "every day", "right now", "currently", "at the moment"],
+    "commonMistake": {
+      "wrong": "I am living in London since birth; I am liking it.",
+      "right": "I have lived in London since birth; I like it.",
+      "explanation": "С глаголами состояния (like, know) используется Simple, а не Continuous."
+    }
+  },
+  {
+    "id": "en-articles",
+    "language": "EN",
+    "title": "Articles (a / an / the / Ø)",
+    "level": "A2",
+    "category": "grammar",
+    "formula": [
+      { "text": "a / an (впервые, ед.ч.)", "role": "aux" },
+      { "text": " | ", "role": "operator" },
+      { "text": "the (известно / уникально)", "role": "verb" },
+      { "text": " | ", "role": "operator" },
+      { "text": "Ø (общее мн.ч. / неисчисл.)", "role": "object" }
+    ],
+    "usage": [
+      "a / an выбирается по звуку, а не по букве: an hour, an MBA, a university.",
+      "the нужен с превосходной степенью (the best), уникальными объектами и повторным упоминанием.",
+      "Без артикля (Ø): абстрактные понятия и множественное число в общем смысле (Education matters)."
+    ],
+    "signalWords": ["a / an", "the best", "the UK / US", "an hour", "a university"],
+    "commonMistake": {
+      "wrong": "The life is harder without an advice from a honest mentor.",
+      "right": "Life is harder without advice from an honest mentor.",
+      "explanation": "Общие абстракции (life) и неисчисляемое advice идут без артикля; honest начинается с гласного звука."
+    }
+  },
+  {
+    "id": "en-future-forms",
+    "language": "EN",
+    "title": "Future Forms (will / going to / Present Cont.)",
+    "level": "B1",
+    "category": "tenses",
+    "formula": [
+      { "text": "will + V1", "role": "aux" },
+      { "text": " | ", "role": "operator" },
+      { "text": "be going to + V1", "role": "verb" },
+      { "text": " | ", "role": "operator" },
+      { "text": "am/is/are + V-ing (arrangements)", "role": "subject" }
+    ],
+    "usage": [
+      "will — спонтанное решение, обещание или прогноз на основе мнения (I think it will rise).",
+      "be going to — уже принятое намерение или очевидный прогноз (Look at the clouds).",
+      "Present Continuous — фиксированная договоренность с датой/временем; расписание — Present Simple."
+    ],
+    "signalWords": ["tomorrow", "next week", "I think", "probably", "by Friday"],
+    "commonMistake": {
+      "wrong": "When I will arrive, I will text you.",
+      "right": "When I arrive, I will text you.",
+      "explanation": "После союзов времени (when, as soon as, before) будущее время передается через Present Simple."
+    }
+  },
+  {
+    "id": "en-relative-clauses",
+    "language": "EN",
+    "title": "Defining & Non-Defining Relative Clauses",
+    "level": "B1",
+    "category": "syntax",
+    "formula": [
+      { "text": "Noun", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "who / which / that / whose / where", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Clause", "role": "verb" }
+    ],
+    "usage": [
+      "Defining (без запятых): уточняет, о ком именно речь; можно заменять who/which на that.",
+      "Non-defining (в запятых): добавочный факт; слово that запрещено, опускать местоимение нельзя.",
+      "После предлога для людей всегда ставь whom (the colleague with whom I worked)."
+    ],
+    "signalWords": ["who", "which", "that", "whose", "where", "whom"],
+    "commonMistake": {
+      "wrong": "London, that is a global hub, attracts thousands of students.",
+      "right": "London, which is a global hub, attracts thousands of students.",
+      "explanation": "В non-defining clause (выделенном запятыми) нельзя использовать that — только which."
+    }
+  },
+  {
+    "id": "en-reported-speech",
+    "language": "EN",
+    "title": "Reported Speech & Backshift",
+    "level": "B2",
+    "category": "grammar",
+    "formula": [
+      { "text": "Subject + said (that) / told + Object", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Clause (1 шаг назад во времени)", "role": "verb" }
+    ],
+    "usage": [
+      "При глаголе в прошлом время сдвигается назад: Present → Past, Past/Present Perf → Past Perf, will → would.",
+      "say НЕ требует дополнения (He said that...), tell ОБЯЗАТЕЛЬНО требует (He told me that...).",
+      "В косвенных вопросах порядок слов всегда прямой: She asked where I lived."
+    ],
+    "signalWords": ["said that", "told me", "asked if / whether", "the day before", "would"],
+    "commonMistake": {
+      "wrong": "She asked me where did I work.",
+      "right": "She asked me where I worked.",
+      "explanation": "В косвенном вопросе нет инверсии и вспомогательного did — прямой порядок слов."
+    }
+  },
+  {
+    "id": "en-gerund-infinitive",
+    "language": "EN",
+    "title": "Gerund vs Infinitive (Meaning Shift)",
+    "level": "B2",
+    "category": "grammar",
+    "formula": [
+      { "text": "stop / remember / regret / try", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "V-ing (прошлое / процесс) | to V1 (цель / будущее)", "role": "verb" }
+    ],
+    "usage": [
+      "stop doing — бросить привычку; stop to do — остановиться, чтобы сделать другое действие.",
+      "remember doing — помнить факт из прошлого; remember to do — не забыть сделать.",
+      "regret doing — сожалеть о прошлом; regret to tell — с сожалением сообщать (новость)."
+    ],
+    "signalWords": ["avoid + V-ing", "look forward to + V-ing", "suggest + V-ing", "afford + to V1"],
+    "commonMistake": {
+      "wrong": "I stopped to drink coffee because it hurt my sleep.",
+      "right": "I stopped drinking coffee because it hurt my sleep.",
+      "explanation": "Чтобы сказать «бросить привычку», после stop нужен герундий (V-ing)."
+    }
+  },
+  {
+    "id": "en-cleft-participle-clauses",
+    "language": "EN",
+    "title": "Cleft Sentences & Participle Clauses",
+    "level": "C1",
+    "category": "syntax",
+    "formula": [
+      { "text": "It was X that/who...", "role": "aux" },
+      { "text": " | ", "role": "operator" },
+      { "text": "What S + V is...", "role": "subject" },
+      { "text": " | ", "role": "operator" },
+      { "text": "Having + V3, S + V", "role": "verb" }
+    ],
+    "usage": [
+      "Cleft sentences усиливают фокус на ключевом аргументе в IELTS Writing/Speaking и эссе C1.",
+      "Participle clauses заменяют длинные придаточные (Written in 2020, the paper remains influential).",
+      "Подлежащее причастного оборота и главного предложения обязательно должно совпадать."
+    ],
+    "signalWords": ["What matters is", "It was ... that", "Having done", "Considering"],
+    "commonMistake": {
+      "wrong": "Walking down the street, the weather suddenly improved.",
+      "right": "Walking down the street, I noticed the weather suddenly improved.",
+      "explanation": "Dangling participle: действие walking должен выполнять тот же субъект, что и в главной части."
+    }
+  },
+  {
     "id": "en-present-perfect",
     "language": "EN",
     "title": "Present Perfect",

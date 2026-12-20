@@ -1,5 +1,237 @@
 [
   {
+    "id": "de-read-a2-1",
+    "language": "DE",
+    "title": "Ein Tag im Homeoffice",
+    "level": "A2",
+    "sourceTag": "Alltag · A2",
+    "paragraphs": [
+      "Montags und donnerstags arbeite ich von zu Hause. Ich stehe um halb acht auf, mache mir einen Kaffee und schalte meinen Laptop ein. Um neun Uhr habe ich ein kurzes Treffen mit meinem Team.",
+      "In der Mittagspause koche ich eine einfache Suppe und gehe zwanzig Minuten im Park spazieren. Ohne den langen Arbeitsweg bin ich am Abend weniger müde und habe mehr Zeit für Sport."
+    ],
+    "translation": [
+      "По понедельникам и четвергам я работаю из дома. Я встаю в половине восьмого, делаю себе кофе и включаю ноутбук. В девять часов у меня короткая встреча с командой.",
+      "В обеденный перерыв я варю простой суп и двадцать минут гуляю в парке. Без долгой дороги на работу вечером я меньше устаю и у меня больше времени на спорт."
+    ],
+    "glossary": {
+      "montags": { "translation": "по понедельникам", "partOfSpeech": "adv" },
+      "stehe": { "translation": "встаю (aufstehen)", "partOfSpeech": "verb" },
+      "schalte": { "translation": "включаю (einschalten)", "partOfSpeech": "verb" },
+      "treffen": { "translation": "встреча", "partOfSpeech": "noun" },
+      "mittagspause": { "translation": "обеденный перерыв", "partOfSpeech": "noun" },
+      "einfache": { "translation": "простой", "partOfSpeech": "adj" },
+      "spazieren": { "translation": "гулять (spazieren gehen)", "partOfSpeech": "verb" },
+      "arbeitsweg": { "translation": "дорога на работу", "partOfSpeech": "noun" },
+      "weniger": { "translation": "меньше", "partOfSpeech": "adv" },
+      "müde": { "translation": "уставший", "partOfSpeech": "adj" }
+    },
+    "questions": [
+      {
+        "id": "de-ra2-1-q1",
+        "type": "tfng",
+        "prompt": "Die Person arbeitet zweimal pro Woche im Homeoffice.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "По понедельникам и четвергам — два раза в неделю («Montags und donnerstags»)."
+      },
+      {
+        "id": "de-ra2-1-q2",
+        "type": "tfng",
+        "prompt": "Das Team-Treffen dauert zwei Stunden.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "Not Given",
+        "explanation": "Точная длительность встречи не указана, написано только «ein kurzes Treffen»."
+      },
+      {
+        "id": "de-ra2-1-q3",
+        "type": "multiple-choice",
+        "prompt": "Was macht die Person in der Mittagspause?",
+        "options": [
+          "Sie fährt ins Büro",
+          "Sie kocht Suppe und geht im Park spazieren",
+          "Sie schläft eine Stunde",
+          "Sie kauft neue Kleidung"
+        ],
+        "correctAnswer": "Sie kocht Suppe und geht im Park spazieren",
+        "explanation": "Прямо сказано во втором абзаце."
+      }
+    ]
+  },
+  {
+    "id": "de-read-a2p-1",
+    "language": "DE",
+    "title": "Mit dem Deutschlandticket unterwegs",
+    "level": "A2+",
+    "sourceTag": "Reisen · A2+",
+    "paragraphs": [
+      "Mit dem Deutschlandticket kann man in ganz Deutschland Regionalzüge, Busse und Straßenbahnen nutzen. Es gilt nicht in schnellen ICE-Zügen, aber für Wochenendausflüge in der Umgebung ist es sehr praktisch.",
+      "Vor der Abfahrt prüfe ich meistens die App, weil es manchmal Bauarbeiten gibt. Wenn ein Zug ausfällt, nehme ich einfach die nächste Verbindung eine Stunde später."
+    ],
+    "translation": [
+      "С билетом Deutschlandticket можно по всей Германии пользоваться региональными поездами, автобусами и трамваями. Он не действует в скоростных поездах ICE, но для поездок на выходных по окрестностям это очень удобно.",
+      "Перед отправлением я обычно проверяю приложение, потому что иногда ведутся ремонтные работы. Если поезд отменяют, я просто еду следующим рейсом через час."
+    ],
+    "glossary": {
+      "unterwegs": { "translation": "в пути, в поездке", "partOfSpeech": "adv" },
+      "regionalzüge": { "translation": "региональные поезда", "partOfSpeech": "noun" },
+      "nutzen": { "translation": "пользоваться", "partOfSpeech": "verb" },
+      "gilt": { "translation": "действует (gelten)", "partOfSpeech": "verb" },
+      "wochenendausflüge": { "translation": "поездки на выходных", "partOfSpeech": "noun" },
+      "umgebung": { "translation": "окрестности", "partOfSpeech": "noun" },
+      "abfahrt": { "translation": "отправление", "partOfSpeech": "noun" },
+      "bauarbeiten": { "translation": "ремонтные работы", "partOfSpeech": "noun" },
+      "ausfällt": { "translation": "отменяется (ausfallen)", "partOfSpeech": "verb" },
+      "verbindung": { "translation": "рейс, сообщение", "partOfSpeech": "noun" }
+    },
+    "questions": [
+      {
+        "id": "de-ra2p-1-q1",
+        "type": "tfng",
+        "prompt": "Das Deutschlandticket ist im ICE gültig.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "В тексте указано: «Es gilt nicht in schnellen ICE-Zügen»."
+      },
+      {
+        "id": "de-ra2p-1-q2",
+        "type": "tfng",
+        "prompt": "Die Person schaut vor der Fahrt oft in eine App.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "«Vor der Abfahrt prüfe ich meistens die App»."
+      },
+      {
+        "id": "de-ra2p-1-q3",
+        "type": "multiple-choice",
+        "prompt": "Warum kontrolliert die Person die App?",
+        "options": [
+          "Wegen möglicher Bauarbeiten",
+          "Um Hotelpreise zu vergleichen",
+          "Um ICE-Sitzplätze zu kaufen",
+          "Wegen des Wetters am Meer"
+        ],
+        "correctAnswer": "Wegen möglicher Bauarbeiten",
+        "explanation": "«weil es manchmal Bauarbeiten gibt»."
+      }
+    ]
+  },
+  {
+    "id": "de-read-b1p-1",
+    "language": "DE",
+    "title": "Bewerbung und Vorstellungsgespräch",
+    "level": "B1+",
+    "sourceTag": "Beruf · B1+",
+    "paragraphs": [
+      "Wer sich auf eine neue Stelle bewirbt, sollte neben einem übersichtlichen Lebenslauf auch ein konkretes Anschreiben einreichen. Personalabteilungen achten besonders darauf, ob die bisherigen Erfahrungen zu den Aufgaben des Unternehmens passen.",
+      "Im Vorstellungsgespräch lohnt es sich, eigene Rückfragen vorzubereiten, statt nur Antworten zu geben. So zeigt man echtes Interesse an der Arbeitskultur und kann realistisch einschätzen, ob die Stelle wirklich passt."
+    ],
+    "translation": [
+      "Тот, кто подает заявку на новую должность, должен вместе с наглядным резюме отправить конкретное сопроводительное письмо. Отделы кадров особенно обращают внимание на то, подходит ли прошлый опыт под задачи компании.",
+      "На собеседовании стоит подготовить собственные вопросы, вместо того чтобы только отвечать. Так можно показать искренний интерес к рабочей культуре и реалистично оценить, действительно ли подходит вакансия."
+    ],
+    "glossary": {
+      "bewirbt": { "translation": "подает заявку (sich bewerben)", "partOfSpeech": "verb" },
+      "übersichtlichen": { "translation": "наглядным, понятным", "partOfSpeech": "adj" },
+      "anschreiben": { "translation": "сопроводительное письмо", "partOfSpeech": "noun" },
+      "einreichen": { "translation": "подать, отправить", "partOfSpeech": "verb" },
+      "personalabteilungen": { "translation": "отделы кадров", "partOfSpeech": "noun" },
+      "bisherigen": { "translation": "предыдущие, текущие", "partOfSpeech": "adj" },
+      "vorstellungsgespräch": { "translation": "собеседование", "partOfSpeech": "noun" },
+      "rückfragen": { "translation": "встречные вопросы", "partOfSpeech": "noun" },
+      "arbeitskultur": { "translation": "рабочая культура", "partOfSpeech": "noun" },
+      "einschätzen": { "translation": "оценить", "partOfSpeech": "verb" }
+    },
+    "questions": [
+      {
+        "id": "de-rb1p-1-q1",
+        "type": "tfng",
+        "prompt": "Ein Anschreiben sollte möglichst auf die konkrete Stelle eingehen.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "Требуется «ein konkretes Anschreiben», а опыт сравнивается с задачами компании."
+      },
+      {
+        "id": "de-rb1p-1-q2",
+        "type": "tfng",
+        "prompt": "Eigene Fragen im Gespräch wirken laut Text unhöflich.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Наоборот, встречные вопросы показывают искренний интерес к компании."
+      },
+      {
+        "id": "de-rb1p-1-q3",
+        "type": "multiple-choice",
+        "prompt": "Worauf achten Personalabteilungen besonders?",
+        "options": [
+          "Auf möglichst viele Hobbys",
+          "Auf den Bezug zwischen Erfahrung und Aufgaben",
+          "Auf teures Bewerbungspapier",
+          "Auf die kürzeste Antwortzeit"
+        ],
+        "correctAnswer": "Auf den Bezug zwischen Erfahrung und Aufgaben",
+        "explanation": "«ob die bisherigen Erfahrungen zu den Aufgaben des Unternehmens passen»."
+      }
+    ]
+  },
+  {
+    "id": "de-read-b2p-1",
+    "language": "DE",
+    "title": "Künstliche Intelligenz am Arbeitsplatz",
+    "level": "B2+",
+    "sourceTag": "Zukunft · B2+",
+    "paragraphs": [
+      "Aufgrund der rasanten Entwicklung generativer KI-Werkzeuge verändern sich zahlreiche Berufsbilder spürbar. Während Routineaufgaben zunehmend automatisiert werden, gewinnt die kritische Überprüfung von Ergebnissen deutlich an Bedeutung.",
+      "Je gezielter Unternehmen ihre Beschäftigten im Umgang mit neuen Technologien schulen, desto größer fällt der Produktivitätsgewinn aus. Entscheidend bleibt jedoch, dass Verantwortung und abschließende Entscheidungen weiterhin bei Menschen liegen."
+    ],
+    "translation": [
+      "Вследствие стремительного развития генеративных ИИ-инструментов многие профессии ощутимо меняются. В то время как рутинные задачи всё чаще автоматизируются, критическая проверка результатов приобретает гораздо большее значение.",
+      "Чем целенаправленнее компании обучают сотрудников работе с новыми технологиями, тем выше оказывается прирост продуктивности. Однако решающим остаётся то, что ответственность и финальные решения по-прежнему остаются за людьми."
+    ],
+    "glossary": {
+      "aufgrund": { "translation": "вследствие, из-за (+ Gen.)", "partOfSpeech": "prep" },
+      "rasanten": { "translation": "стремительного", "partOfSpeech": "adj" },
+      "berufsbilder": { "translation": "профессии, профили", "partOfSpeech": "noun" },
+      "spürbar": { "translation": "ощутимо, заметно", "partOfSpeech": "adv" },
+      "zunehmend": { "translation": "всё больше, нарастающе", "partOfSpeech": "adv" },
+      "überprüfung": { "translation": "проверка", "partOfSpeech": "noun" },
+      "beschäftigten": { "translation": "сотрудники", "partOfSpeech": "noun" },
+      "schulen": { "translation": "обучать, тренировать", "partOfSpeech": "verb" },
+      "produktivitätsgewinn": { "translation": "прирост продуктивности", "partOfSpeech": "noun" },
+      "abschließende": { "translation": "окончательные", "partOfSpeech": "adj" }
+    },
+    "questions": [
+      {
+        "id": "de-rb2p-1-q1",
+        "type": "tfng",
+        "prompt": "Durch KI verliert die kritische Prüfung von Arbeitsergebnissen an Bedeutung.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Наоборот: «gewinnt die kritische Überprüfung ... deutlich an Bedeutung»."
+      },
+      {
+        "id": "de-rb2p-1-q2",
+        "type": "tfng",
+        "prompt": "Gezielte Schulungen steigern laut Text den Produktivitätsgewinn.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "Связка «Je gezielter ..., desto größer fällt der Produktivitätsgewinn aus»."
+      },
+      {
+        "id": "de-rb2p-1-q3",
+        "type": "multiple-choice",
+        "prompt": "Was soll weiterhin in menschlicher Hand bleiben?",
+        "options": [
+          "Nur die Datenarchivierung",
+          "Verantwortung und abschließende Entscheidungen",
+          "Die vollständige Vermeidung von Software",
+          "Routineaufgaben im E-Mail-Eingang"
+        ],
+        "correctAnswer": "Verantwortung und abschließende Entscheidungen",
+        "explanation": "Последнее предложение прямо указывает на ответственность и финальные решения."
+      }
+    ]
+  },
+  {
     "id": "de-read-1",
     "language": "DE",
     "title": "Nachhaltige Mobilität in der Stadt",

@@ -1,5 +1,188 @@
 [
   {
+    "id": "de-modalverben",
+    "language": "DE",
+    "title": "Modalverben (Präsens & Präteritum)",
+    "level": "A2",
+    "category": "grammar",
+    "formula": [
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Modalverb (Pos. 2)", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Infinitiv (Ende)", "role": "verb" }
+    ],
+    "usage": [
+      "können (уметь/мочь), müssen (должен), dürfen (можно/нельзя), sollen (следует), wollen (хотеть), mögen/möchten.",
+      "В 1-м и 3-м лице ед. числа окончания совпадают и нет -t (ich/er kann, muss, darf, will, soll).",
+      "В Präteritum умлаут исчезает: konnte, musste, durfte, sollte, wollte."
+    ],
+    "signalWords": ["können", "müssen", "dürfen", "sollen", "wollen", "nicht dürfen"],
+    "commonMistake": {
+      "wrong": "Er kannt gut Deutsch sprechen.",
+      "right": "Er kann gut Deutsch sprechen.",
+      "explanation": "У модальных глаголов в 3-м лице ед. числа нет окончания -t (ich/er kann)."
+    }
+  },
+  {
+    "id": "de-trennbare-verben",
+    "language": "DE",
+    "title": "Trennbare & untrennbare Verben",
+    "level": "A2",
+    "category": "syntax",
+    "formula": [
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verbstamm (Pos. 2)", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Präfix (Ende)", "role": "aux" }
+    ],
+    "usage": [
+      "Отделяемые приставки (ударные): ab-, an-, auf-, aus-, ein-, mit-, vor-, zurück-, zu- — уходят в конец.",
+      "Неотделяемые (безударные): be-, emp-, ent-, er-, ge-, miss-, ver-, zer- — не отделяются и без ge- в Perfekt.",
+      "В придаточном (Nebensatz) и с модальными глаголами глагол снова пишется слитно."
+    ],
+    "signalWords": ["aufstehen", "anrufen", "einkaufen", "verstehen", "bezahlen"],
+    "commonMistake": {
+      "wrong": "Ich anrufe dich morgen um zehn.",
+      "right": "Ich rufe dich morgen um zehn an.",
+      "explanation": "Отделяемая приставка an- всегда уходит в конец главного предложения."
+    }
+  },
+  {
+    "id": "de-reflexive-verben",
+    "language": "DE",
+    "title": "Reflexive Verben (Akkusativ / Dativ)",
+    "level": "A2+",
+    "category": "grammar",
+    "formula": [
+      { "text": "Subjekt", "role": "subject" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verb (Pos. 2)", "role": "verb" },
+      { "text": " + ", "role": "operator" },
+      { "text": "mich/dich/sich | mir/dir/sich", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" }
+    ],
+    "usage": [
+      "По умолчанию возвратное местоимение стоит в Akkusativ (ich freue mich, du beeilst dich).",
+      "Если в предложении уже есть прямое дополнение (Akk), местоимение уходит в Dativ (ich putze mir die Zähne).",
+      "Для er/sie/es, wir, ihr, sie/Sie формы совпадают с личными: sich, uns, euch, sich."
+    ],
+    "signalWords": ["sich freuen", "sich beeilen", "sich erinnern", "sich waschen", "mir / dir"],
+    "commonMistake": {
+      "wrong": "Ich wasche mich die Hände vor dem Essen.",
+      "right": "Ich wasche mir die Hände vor dem Essen.",
+      "explanation": "Поскольку die Hände — прямое дополнение (Akk.), возвратное местоимение стоит в Dativ (mir)."
+    }
+  },
+  {
+    "id": "de-relativsaetze",
+    "language": "DE",
+    "title": "Relativsätze (der / die / das / denen / deren)",
+    "level": "B1+",
+    "category": "syntax",
+    "formula": [
+      { "text": "Bezugswort, ", "role": "subject" },
+      { "text": "(Präp.) + Relativpronomen", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Rest", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Verb (Ende)", "role": "verb" }
+    ],
+    "usage": [
+      "Род и число берем от слова в главном предложении, а падеж — по роли внутри придаточного.",
+      "Отличие от обычного артикля: Dat. Pl. → denen, Gen. m/n → dessen, Gen. f/Pl. → deren.",
+      "Предлог (mit, über, für, in) всегда ставится прямо перед относительным местоимением."
+    ],
+    "signalWords": ["der / den / dem", "denen", "dessen / deren", "worüber / wofür"],
+    "commonMistake": {
+      "wrong": "Das sind die Kollegen, mit die ich arbeite.",
+      "right": "Das sind die Kollegen, mit denen ich arbeite.",
+      "explanation": "После mit нужен Dativ Plural, форма относительного местоимения — denen."
+    }
+  },
+  {
+    "id": "de-infinitiv-zu",
+    "language": "DE",
+    "title": "Infinitiv mit «zu» (um / ohne / statt ... zu)",
+    "level": "B1+",
+    "category": "syntax",
+    "formula": [
+      { "text": "Hauptsatz, ", "role": "text" },
+      { "text": "(um / ohne / statt)", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Objekt", "role": "object" },
+      { "text": " + ", "role": "operator" },
+      { "text": "zu + Infinitiv", "role": "verb" }
+    ],
+    "usage": [
+      "У отделяемых глаголов zu вклинивается внутрь: anzurufen, aufzuräumen, mitzukommen.",
+      "um ... zu — цель (чтобы); ohne ... zu — без того чтобы; statt ... zu — вместо того чтобы.",
+      "Если подлежащее разное, вместо um... zu используй союз damit + Nebensatz."
+    ],
+    "signalWords": ["um ... zu", "ohne ... zu", "statt ... zu", "versuchen zu", "anzufangen"],
+    "commonMistake": {
+      "wrong": "Er hat vergessen, mich zu anrufen.",
+      "right": "Er hat vergessen, mich anzurufen.",
+      "explanation": "У глаголов с отделяемой приставкой zu ставится между приставкой и корнем."
+    }
+  },
+  {
+    "id": "de-zweiteilige-konnektoren",
+    "language": "DE",
+    "title": "Zweiteilige Konnektoren",
+    "level": "B2",
+    "category": "syntax",
+    "formula": [
+      { "text": "sowohl ... als auch", "role": "aux" },
+      { "text": " | ", "role": "operator" },
+      { "text": "weder ... noch · nicht nur ... sondern auch", "role": "text" },
+      { "text": " | ", "role": "operator" },
+      { "text": "je + Komp. (Ende), desto + Komp. + Verb", "role": "verb" }
+    ],
+    "usage": [
+      "sowohl... als auch (как... так и), nicht nur... sondern auch (не только... но и) — соединение.",
+      "weder... noch (ни... ни) — отрицание; entweder... oder (или... или) — выбор.",
+      "je... desto/umso (чем... тем): в je-части глагол в конце, в desto-части — сразу после прилагательного."
+    ],
+    "signalWords": ["sowohl ... als auch", "weder ... noch", "entweder ... oder", "je ... desto", "zwar ... aber"],
+    "commonMistake": {
+      "wrong": "Je mehr ich übe, desto ich spreche besser.",
+      "right": "Je mehr ich übe, desto besser spreche ich.",
+      "explanation": "В части с desto порядок слов: desto + сравнительная степень + глагол + подлежащее."
+    }
+  },
+  {
+    "id": "de-nominalisierung-partizipial",
+    "language": "DE",
+    "title": "Nominalisierung & Partizipialattribute",
+    "level": "B2+",
+    "category": "grammar",
+    "formula": [
+      { "text": "aufgrund / infolge / trotz / während", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "Genitiv-Nomen", "role": "object" },
+      { "text": " | ", "role": "operator" },
+      { "text": "der [in Berlin lebende] Autor", "role": "verb" }
+    ],
+    "usage": [
+      "Переводит придаточные в сжатый стиль B2+/C1: weil es regnet → wegen/aufgrund des Regens.",
+      "Partizip I (-end) выражает активное одновременное действие (die wachsende Nachfrage).",
+      "Partizip II выражает завершенное пассивное действие (der gestern gelieferte Bericht)."
+    ],
+    "signalWords": ["aufgrund", "infolge", "anlässlich", "trotz", "laut", "Partizip I / II"],
+    "commonMistake": {
+      "wrong": "Aufgrund der steigenden Nachfrage wurde das gebaute Haus schnell verkauft.",
+      "right": "Aufgrund der steigenden Nachfrage wurde das neu gebaute Haus schnell verkauft.",
+      "explanation": "Используйте Partizip I (steigend) для процесса и Partizip II (gebaut) для завершенного результата с уточнением."
+    }
+  },
+  {
     "id": "de-perfekt",
     "language": "DE",
     "title": "Perfekt",

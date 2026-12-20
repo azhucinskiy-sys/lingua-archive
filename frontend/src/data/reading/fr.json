@@ -1,5 +1,252 @@
 [
   {
+    "id": "fr-read-a1-1",
+    "language": "FR",
+    "title": "Bonjour, je m'appelle Lucas",
+    "level": "A1",
+    "sourceTag": "Знакомство · A1",
+    "paragraphs": [
+      "Bonjour ! Je m'appelle Lucas et j'ai vingt-cinq ans. Je suis français, mais j'habite à Bruxelles pour mon travail. Je suis informaticien dans une petite entreprise.",
+      "Le week-end, j'aime écouter de la musique et faire du vélo avec mon amie Claire. Elle est belge et elle parle français, anglais et néerlandais."
+    ],
+    "translation": [
+      "Привет! Меня зовут Люка, и мне двадцать пять лет. Я француз, но живу в Брюсселе из-за работы. Я программист в небольшой компании.",
+      "На выходных я люблю слушать музыку и кататься на велосипеде со своей подругой Клер. Она бельгийка и говорит по-французски, по-английски и по-нидерландски."
+    ],
+    "glossary": {
+      "bonjour": { "translation": "привет, здравствуйте", "partOfSpeech": "interj" },
+      "appelle": { "translation": "зовут (s'appeler)", "partOfSpeech": "verb" },
+      "vingt-cinq": { "translation": "двадцать пять", "partOfSpeech": "num" },
+      "ans": { "translation": "лет, годы", "partOfSpeech": "noun" },
+      "français": { "translation": "француз / французский", "partOfSpeech": "adj" },
+      "habite": { "translation": "живу (habiter)", "partOfSpeech": "verb" },
+      "travail": { "translation": "работа", "partOfSpeech": "noun" },
+      "informaticien": { "translation": "программист, айтишник", "partOfSpeech": "noun" },
+      "petite": { "translation": "маленькая", "partOfSpeech": "adj" },
+      "entreprise": { "translation": "компания", "partOfSpeech": "noun" },
+      "écouter": { "translation": "слушать", "partOfSpeech": "verb" },
+      "musique": { "translation": "музыка", "partOfSpeech": "noun" },
+      "vélo": { "translation": "велосипед", "partOfSpeech": "noun" },
+      "amie": { "translation": "подруга", "partOfSpeech": "noun" },
+      "parle": { "translation": "говорит (parler)", "partOfSpeech": "verb" }
+    },
+    "questions": [
+      {
+        "id": "fr-ra1-1-q1",
+        "type": "tfng",
+        "prompt": "Lucas habite à Bruxelles.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "В тексте прямо сказано: «j'habite à Bruxelles pour mon travail»."
+      },
+      {
+        "id": "fr-ra1-1-q2",
+        "type": "tfng",
+        "prompt": "Claire est française.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Клер — бельгийка («Elle est belge»)."
+      },
+      {
+        "id": "fr-ra1-1-q3",
+        "type": "multiple-choice",
+        "prompt": "Qu'est-ce que Lucas aime faire le week-end ?",
+        "options": [
+          "Regarder la télévision",
+          "Écouter de la musique et faire du vélo",
+          "Étudier le néerlandais",
+          "Travailler à l'entreprise"
+        ],
+        "correctAnswer": "Écouter de la musique et faire du vélo",
+        "explanation": "Во втором абзаце: «j'aime écouter de la musique et faire du vélo»."
+      }
+    ]
+  },
+  {
+    "id": "fr-read-a1-2",
+    "language": "FR",
+    "title": "Un petit-déjeuner au café",
+    "level": "A1",
+    "sourceTag": "Кафе · A1",
+    "paragraphs": [
+      "Le matin, Marie va dans un petit café près de la gare. Elle demande au serveur un café au lait, un croissant et un verre d'eau fraîche.",
+      "Le café est chaud et le croissant est très bon. Avant de partir, Marie demande l'addition : ça coûte six euros cinquante. Elle paie par carte et dit merci."
+    ],
+    "translation": [
+      "Утром Мари заходит в маленькое кафе рядом с вокзалом. Она просит у официанта кофе с молоком, круассан и стакан холодной воды.",
+      "Кофе горячий, и круассан очень вкусный. Перед уходом Мари просит счёт: это стоит шесть евро пятьдесят центов. Она платит картой и говорит спасибо."
+    ],
+    "glossary": {
+      "matin": { "translation": "утро", "partOfSpeech": "noun" },
+      "près": { "translation": "рядом (près de)", "partOfSpeech": "prep" },
+      "gare": { "translation": "вокзал", "partOfSpeech": "noun" },
+      "demande": { "translation": "просит (demander)", "partOfSpeech": "verb" },
+      "serveur": { "translation": "официант", "partOfSpeech": "noun" },
+      "lait": { "translation": "молоко", "partOfSpeech": "noun" },
+      "verre": { "translation": "стакан", "partOfSpeech": "noun" },
+      "eau": { "translation": "вода", "partOfSpeech": "noun" },
+      "fraîche": { "translation": "свежая, прохладная", "partOfSpeech": "adj" },
+      "chaud": { "translation": "горячий", "partOfSpeech": "adj" },
+      "partir": { "translation": "уходить, уезжать", "partOfSpeech": "verb" },
+      "addition": { "translation": "счёт (в кафе)", "partOfSpeech": "noun" },
+      "coûte": { "translation": "стоит (coûter)", "partOfSpeech": "verb" },
+      "paie": { "translation": "платит (payer)", "partOfSpeech": "verb" },
+      "carte": { "translation": "карта (банковская)", "partOfSpeech": "noun" }
+    },
+    "questions": [
+      {
+        "id": "fr-ra1-2-q1",
+        "type": "tfng",
+        "prompt": "Marie commande un thé noir.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Она заказывает кофе с молоком («un café au lait»)."
+      },
+      {
+        "id": "fr-ra1-2-q2",
+        "type": "tfng",
+        "prompt": "Le petit-déjeuner coûte moins de sept euros.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "6,50 € меньше 7 € («six euros cinquante»)."
+      },
+      {
+        "id": "fr-ra1-2-q3",
+        "type": "multiple-choice",
+        "prompt": "Comment Marie paie-t-elle l'addition ?",
+        "options": ["En espèces", "Par carte", "Par chèque", "Elle ne paie pas"],
+        "correctAnswer": "Par carte",
+        "explanation": "«Elle paie par carte et dit merci»."
+      }
+    ]
+  },
+  {
+    "id": "fr-read-a2-1",
+    "language": "FR",
+    "title": "Des courses au marché",
+    "level": "A2",
+    "sourceTag": "Покупки · A2",
+    "paragraphs": [
+      "Samedi matin, Paul et Sophie vont au marché du quartier pour acheter des fruits et des légumes frais. Paul prend un kilo de pommes rouges, des tomates et un beau fromage de chèvre.",
+      "Ensuite, ils passent à la boulangerie parce qu'il n'y a plus de pain à la maison. Ils achètent deux baguettes chaudes et rentrent préparer le déjeuner ensemble."
+    ],
+    "translation": [
+      "В субботу утром Поль и Софи идут на районный рынок, чтобы купить свежих фруктов и овощей. Поль берёт килограмм красных яблок, помидоры и хороший козий сыр.",
+      "Затем они заходят в булочную, потому что дома больше нет хлеба. Они покупают два тёплых багета и возвращаются домой вместе готовить обед."
+    ],
+    "glossary": {
+      "samedi": { "translation": "суббота", "partOfSpeech": "noun" },
+      "marché": { "translation": "рынок", "partOfSpeech": "noun" },
+      "quartier": { "translation": "район, квартал", "partOfSpeech": "noun" },
+      "acheter": { "translation": "покупать", "partOfSpeech": "verb" },
+      "fruits": { "translation": "фрукты", "partOfSpeech": "noun" },
+      "légumes": { "translation": "овощи", "partOfSpeech": "noun" },
+      "frais": { "translation": "свежие", "partOfSpeech": "adj" },
+      "pommes": { "translation": "яблоки", "partOfSpeech": "noun" },
+      "fromage": { "translation": "сыр", "partOfSpeech": "noun" },
+      "chèvre": { "translation": "коза (de chèvre — козий)", "partOfSpeech": "noun" },
+      "ensuite": { "translation": "затем, потом", "partOfSpeech": "adv" },
+      "boulangerie": { "translation": "булочная", "partOfSpeech": "noun" },
+      "pain": { "translation": "хлеб", "partOfSpeech": "noun" },
+      "baguettes": { "translation": "багеты", "partOfSpeech": "noun" },
+      "déjeuner": { "translation": "обед", "partOfSpeech": "noun" }
+    },
+    "questions": [
+      {
+        "id": "fr-ra2-1-q1",
+        "type": "tfng",
+        "prompt": "Paul et Sophie font leurs courses le dimanche soir.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Они идут на рынок в субботу утром («Samedi matin»)."
+      },
+      {
+        "id": "fr-ra2-1-q2",
+        "type": "tfng",
+        "prompt": "Il n'y a plus de pain chez eux.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "«parce qu'il n'y a plus de pain à la maison»."
+      },
+      {
+        "id": "fr-ra2-1-q3",
+        "type": "multiple-choice",
+        "prompt": "Qu'achètent-ils à la boulangerie ?",
+        "options": [
+          "Un gâteau au chocolat",
+          "Deux baguettes chaudes",
+          "Un kilo de pommes",
+          "Du fromage de chèvre"
+        ],
+        "correctAnswer": "Deux baguettes chaudes",
+        "explanation": "В булочной они берут два тёплых багета."
+      }
+    ]
+  },
+  {
+    "id": "fr-read-a2-2",
+    "language": "FR",
+    "title": "Se déplacer en ville",
+    "level": "A2",
+    "sourceTag": "Транспорт · A2",
+    "paragraphs": [
+      "Aujourd'hui, Emma visite une nouvelle ville. Pour aller du centre au musée d'art moderne, elle ne prend pas de taxi : le métro est plus rapide et beaucoup moins cher.",
+      "Elle descend à la station République, tourne à gauche dans la grande avenue et marche pendant cinq minutes. Le musée se trouve juste en face du parc, près de l'arrêt de bus."
+    ],
+    "translation": [
+      "Сегодня Эмма осматривает новый город. Чтобы добраться из центра до музея современного искусства, она не берёт такси: метро быстрее и намного дешевле.",
+      "Она выходит на станции Репюблик, поворачивает налево на широкий проспект и идёт пять минут. Музей находится прямо напротив парка, рядом с автобусной остановкой."
+    ],
+    "glossary": {
+      "déplacer": { "translation": "передвигаться (se déplacer)", "partOfSpeech": "verb" },
+      "aujourd'hui": { "translation": "сегодня", "partOfSpeech": "adv" },
+      "visite": { "translation": "посещает, осматривает", "partOfSpeech": "verb" },
+      "nouvelle": { "translation": "новая", "partOfSpeech": "adj" },
+      "musée": { "translation": "музей", "partOfSpeech": "noun" },
+      "métro": { "translation": "метро", "partOfSpeech": "noun" },
+      "rapide": { "translation": "быстрый", "partOfSpeech": "adj" },
+      "cher": { "translation": "дорогой", "partOfSpeech": "adj" },
+      "descend": { "translation": "выходит из транспорта (descendre)", "partOfSpeech": "verb" },
+      "tourne": { "translation": "поворачивает", "partOfSpeech": "verb" },
+      "gauche": { "translation": "налево", "partOfSpeech": "adv" },
+      "avenue": { "translation": "проспект", "partOfSpeech": "noun" },
+      "marche": { "translation": "идёт пешком", "partOfSpeech": "verb" },
+      "pendant": { "translation": "в течение", "partOfSpeech": "prep" },
+      "arrêt": { "translation": "остановка", "partOfSpeech": "noun" }
+    },
+    "questions": [
+      {
+        "id": "fr-ra2-2-q1",
+        "type": "tfng",
+        "prompt": "Emma prend le métro parce qu'il est plus rapide et moins cher que le taxi.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "Прямо сказано в первом абзаце."
+      },
+      {
+        "id": "fr-ra2-2-q2",
+        "type": "tfng",
+        "prompt": "Le billet de métro coûte deux euros.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "Not Given",
+        "explanation": "Точная цена билета на метро в тексте не указана."
+      },
+      {
+        "id": "fr-ra2-2-q3",
+        "type": "multiple-choice",
+        "prompt": "Où se trouve le musée ?",
+        "options": [
+          "À côté de la gare",
+          "En face du parc, près de l'arrêt de bus",
+          "À droite de la grande avenue",
+          "Dans la station République"
+        ],
+        "correctAnswer": "En face du parc, près de l'arrêt de bus",
+        "explanation": "«Le musée se trouve juste en face du parc, près de l'arrêt de bus»."
+      }
+    ]
+  },
+  {
     "id": "fr-read-1",
     "language": "FR",
     "title": "Les tiers-lieux dans les villes moyennes",

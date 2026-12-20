@@ -6,7 +6,7 @@ export type RuleCategory = 'tenses' | 'grammar' | 'syntax';
 
 export type RuleFilter = 'all' | RuleCategory | 'compare';
 
-export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+export type CefrLevel = 'A1' | 'A2' | 'A2+' | 'B1' | 'B1+' | 'B2' | 'B2+' | 'C1';
 
 export type FormulaRole = 'subject' | 'aux' | 'verb' | 'object' | 'operator' | 'text';
 
@@ -206,6 +206,7 @@ export interface ReadingPassage {
   level: CefrLevel;
   sourceTag: string;
   paragraphs: string[];
+  translation?: string[];
   glossary: Record<string, ReadingGlossaryEntry>;
   questions: ReadingQuestion[];
 }
@@ -216,3 +217,17 @@ export interface BackendHealth {
   model: string;
   whisperAvailable: boolean;
 }
+
+export interface UserProfile {
+  id: string;
+  email: string;
+  username: string;
+  friend_code: string;
+  completed_count: number;
+  streak: number;
+  errors_count: number;
+  active_lang: Language;
+  updated_at: string;
+}
+
+export type SyncStatus = 'idle' | 'syncing' | 'synced' | 'error';

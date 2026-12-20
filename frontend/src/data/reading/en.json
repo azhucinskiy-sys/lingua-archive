@@ -1,5 +1,229 @@
 [
   {
+    "id": "en-read-a2-1",
+    "language": "EN",
+    "title": "A Weekend Trip to Edinburgh",
+    "level": "A2",
+    "sourceTag": "Travel · A2",
+    "paragraphs": [
+      "Last Friday, Tom took an early train from London to Edinburgh. The journey lasted about four hours, and he enjoyed reading a book while watching the green hills outside the window.",
+      "On Saturday morning, he walked up to Edinburgh Castle and took dozens of photos. In the afternoon, he visited a small coffee shop because it started to rain, then bought a wool scarf for his sister."
+    ],
+    "translation": [
+      "В прошлую пятницу Том сел на ранний поезд из Лондона в Эдинбург. Поездка заняла около четырёх часов, и ему понравилось читать книгу, глядя на зелёные холмы за окном.",
+      "В субботу утром он поднялся к Эдинбургскому замку и сделал десятки фотографий. Днём он зашёл в маленькую кофейню, потому что пошёл дождь, а потом купил шерстяной шарф для сестры."
+    ],
+    "glossary": {
+      "journey": { "translation": "поездка, путешествие", "partOfSpeech": "noun" },
+      "lasted": { "translation": "длилась (last)", "partOfSpeech": "verb" },
+      "hills": { "translation": "холмы", "partOfSpeech": "noun" },
+      "castle": { "translation": "замок", "partOfSpeech": "noun" },
+      "dozens": { "translation": "десятки", "partOfSpeech": "noun" },
+      "started": { "translation": "начался", "partOfSpeech": "verb" },
+      "wool": { "translation": "шерстяной, шерсть", "partOfSpeech": "noun" },
+      "scarf": { "translation": "шарф", "partOfSpeech": "noun" }
+    },
+    "questions": [
+      {
+        "id": "en-ra2-1-q1",
+        "type": "tfng",
+        "prompt": "Tom traveled to Edinburgh by plane.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Он поехал на поезде («took an early train»)."
+      },
+      {
+        "id": "en-ra2-1-q2",
+        "type": "tfng",
+        "prompt": "It began raining on Saturday afternoon.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "«In the afternoon, he visited a small coffee shop because it started to rain»."
+      },
+      {
+        "id": "en-ra2-1-q3",
+        "type": "multiple-choice",
+        "prompt": "What did Tom buy for his sister?",
+        "options": ["A book", "A wool scarf", "Coffee beans", "Postcards"],
+        "correctAnswer": "A wool scarf",
+        "explanation": "В конце текста: «bought a wool scarf for his sister»."
+      }
+    ]
+  },
+  {
+    "id": "en-read-b1-1",
+    "language": "EN",
+    "title": "Switching to a Four-Day Workweek",
+    "level": "B1",
+    "sourceTag": "Work · B1",
+    "paragraphs": [
+      "Several medium-sized companies have recently tested a four-day workweek without reducing salaries. Managers worried that shorter schedules might slow down projects, yet most teams actually maintained the same output.",
+      "Employees reported lower stress levels and better focus during meetings. However, experts note that the model works best when firms simplify unnecessary calls and define clear weekly priorities."
+    ],
+    "translation": [
+      "Несколько компаний среднего размера недавно протестировали четырёхдневную рабочую неделю без снижения зарплат. Руководители опасались, что сокращённый график замедлит проекты, однако большинство команд сохранили ту же продуктивность.",
+      "Сотрудники отметили более низкий уровень стресса и лучшую концентрацию на встречах. Однако эксперты подчёркивают, что модель работает лучше всего, когда компании сокращают лишние созвоны и чётко определяют приоритеты на неделю."
+    ],
+    "glossary": {
+      "recently": { "translation": "недавно", "partOfSpeech": "adv" },
+      "reducing": { "translation": "снижая (reduce)", "partOfSpeech": "verb" },
+      "salaries": { "translation": "зарплаты", "partOfSpeech": "noun" },
+      "schedules": { "translation": "графики, расписания", "partOfSpeech": "noun" },
+      "maintained": { "translation": "сохранили", "partOfSpeech": "verb" },
+      "output": { "translation": "результативность, объем работы", "partOfSpeech": "noun" },
+      "simplify": { "translation": "упростить, сократить", "partOfSpeech": "verb" },
+      "priorities": { "translation": "приоритеты", "partOfSpeech": "noun" }
+    },
+    "questions": [
+      {
+        "id": "en-rb1-1-q1",
+        "type": "tfng",
+        "prompt": "Companies in the trial cut employee pay by 20 percent.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Указано: «without reducing salaries» — без снижения зарплат."
+      },
+      {
+        "id": "en-rb1-1-q2",
+        "type": "tfng",
+        "prompt": "Most participating teams kept their previous level of output.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "«most teams actually maintained the same output»."
+      },
+      {
+        "id": "en-rb1-1-q3",
+        "type": "multiple-choice",
+        "prompt": "What helps a four-day schedule succeed?",
+        "options": [
+          "Adding longer daily meetings",
+          "Cutting unnecessary calls and setting clear priorities",
+          "Banning written emails",
+          "Working late every Sunday"
+        ],
+        "correctAnswer": "Cutting unnecessary calls and setting clear priorities",
+        "explanation": "Последнее предложение прямо формулирует это условие."
+      }
+    ]
+  },
+  {
+    "id": "en-read-b2-1",
+    "language": "EN",
+    "title": "The Rise of Repairable Electronics",
+    "level": "B2",
+    "sourceTag": "Tech · B2",
+    "paragraphs": [
+      "Growing awareness of electronic waste has pushed European lawmakers to introduce right-to-repair regulations. Under these rules, manufacturers must supply spare parts and clear maintenance guides for years after a device leaves the market.",
+      "While some brands worry about design constraints and lower replacement sales, advocates point out that modular products build long-term customer loyalty and substantially shrink raw-material demand."
+    ],
+    "translation": [
+      "Растущее осознание проблемы электронных отходов побудило европейских законодателей ввести правила «права на ремонт». Согласно этим нормам, производители обязаны поставлять запчасти и понятные инструкции по ремонту в течение многих лет после снятия устройства с продажи.",
+      "Хотя некоторые бренды опасаются ограничений в дизайне и падения продаж замен, сторонники указывают, что модульные устройства формируют долгосрочную лояльность клиентов и существенно снижают спрос на сырьё."
+    ],
+    "glossary": {
+      "awareness": { "translation": "осознание, осведомлённость", "partOfSpeech": "noun" },
+      "lawmakers": { "translation": "законодатели", "partOfSpeech": "noun" },
+      "manufacturers": { "translation": "производители", "partOfSpeech": "noun" },
+      "spare": { "translation": "запасные (spare parts)", "partOfSpeech": "adj" },
+      "maintenance": { "translation": "обслуживание, ремонт", "partOfSpeech": "noun" },
+      "constraints": { "translation": "ограничения", "partOfSpeech": "noun" },
+      "advocates": { "translation": "сторонники", "partOfSpeech": "noun" },
+      "modular": { "translation": "модульные", "partOfSpeech": "adj" },
+      "loyalty": { "translation": "лояльность", "partOfSpeech": "noun" },
+      "shrink": { "translation": "сократить", "partOfSpeech": "verb" }
+    },
+    "questions": [
+      {
+        "id": "en-rb2-1-q1",
+        "type": "tfng",
+        "prompt": "Manufacturers must provide spare parts after products are discontinued.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "«must supply spare parts ... for years after a device leaves the market»."
+      },
+      {
+        "id": "en-rb2-1-q2",
+        "type": "tfng",
+        "prompt": "All smartphone brands welcome right-to-repair laws without concern.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "False",
+        "explanation": "Некоторые бренды обеспокоены ограничениями дизайна и снижением продаж новых устройств."
+      },
+      {
+        "id": "en-rb2-1-q3",
+        "type": "multiple-choice",
+        "prompt": "What benefit do advocates associate with modular devices?",
+        "options": [
+          "Eliminating software updates",
+          "Customer loyalty and lower demand for raw materials",
+          "Shorter battery life",
+          "Higher shipping costs"
+        ],
+        "correctAnswer": "Customer loyalty and lower demand for raw materials",
+        "explanation": "Указано в последнем предложении текста."
+      }
+    ]
+  },
+  {
+    "id": "en-read-c1-1",
+    "language": "EN",
+    "title": "Urban Heat Islands and Green Architecture",
+    "level": "C1",
+    "sourceTag": "IELTS · C1",
+    "paragraphs": [
+      "Dense metropolitan districts routinely record temperatures several degrees higher than surrounding rural areas, a phenomenon known as the urban heat island effect. Dark asphalt, sparse vegetation, and waste heat from cooling systems exacerbate peak summer discomfort and strain electrical grids.",
+      "To mitigate these ramifications, urban planners increasingly integrate reflective roofing, shaded corridors, and pocket parks into building codes. Such pragmatic interventions not only curb energy consumption but also render city centers far more resilient to prolonged heatwaves."
+    ],
+    "translation": [
+      "Плотно застроенные мегаполисные районы регулярно фиксируют температуры на несколько градусов выше окружающих сельских территорий — это явление известно как эффект городского острова тепла. Тёмный асфальт, редкая растительность и сброс тепла от систем охлаждения усугубляют летний дискомфорт и перегружают электросети.",
+      "Чтобы смягчить эти последствия, градостроители всё чаще включают в строительные нормы светоотражающие крыши, тенистые коридоры и карманные парки. Такие прагматичные меры не только сдерживают потребление энергии, но и делают центры городов гораздо устойчивее к затяжным волнам жары."
+    ],
+    "glossary": {
+      "routinely": { "translation": "регулярно, постоянно", "partOfSpeech": "adv" },
+      "sparse": { "translation": "редкая, скудная", "partOfSpeech": "adj" },
+      "vegetation": { "translation": "растительность", "partOfSpeech": "noun" },
+      "exacerbate": { "translation": "усугублять", "partOfSpeech": "verb" },
+      "mitigate": { "translation": "смягчать", "partOfSpeech": "verb" },
+      "ramifications": { "translation": "последствия", "partOfSpeech": "noun" },
+      "reflective": { "translation": "светоотражающие", "partOfSpeech": "adj" },
+      "pragmatic": { "translation": "прагматичные", "partOfSpeech": "adj" },
+      "curb": { "translation": "сдерживать, сокращать", "partOfSpeech": "verb" },
+      "resilient": { "translation": "устойчивый", "partOfSpeech": "adj" },
+      "prolonged": { "translation": "затяжной, продолжительный", "partOfSpeech": "adj" }
+    },
+    "questions": [
+      {
+        "id": "en-rc1-1-q1",
+        "type": "tfng",
+        "prompt": "Urban heat islands are partly aggravated by heat released from cooling systems.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "True",
+        "explanation": "«waste heat from cooling systems exacerbate peak summer discomfort»."
+      },
+      {
+        "id": "en-rc1-1-q2",
+        "type": "tfng",
+        "prompt": "Reflective roofs completely eliminate the need for air conditioning.",
+        "options": ["True", "False", "Not Given"],
+        "correctAnswer": "Not Given",
+        "explanation": "О полном отказе от кондиционирования в тексте не говорится."
+      },
+      {
+        "id": "en-rc1-1-q3",
+        "type": "multiple-choice",
+        "prompt": "Why do planners incorporate pocket parks and shaded corridors?",
+        "options": [
+          "To expand parking capacity",
+          "To reduce energy use and improve heatwave resilience",
+          "To replace public transit routes",
+          "To raise commercial rents"
+        ],
+        "correctAnswer": "To reduce energy use and improve heatwave resilience",
+        "explanation": "«not only curb energy consumption but also render city centers far more resilient to prolonged heatwaves»."
+      }
+    ]
+  },
+  {
     "id": "en-read-1",
     "language": "EN",
     "title": "Remote Work and Urban Migration",

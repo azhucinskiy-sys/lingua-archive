@@ -7,6 +7,22 @@ function cleanToken(raw: string): string {
   return raw.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '').toLowerCase();
 }
 
+function lookupGlossary(
+  glossary: Record<string, { translation: string; partOfSpeech: string }>,
+  key: string
+): { key: string; entry?: { translation: string; partOfSpeech: string } } {
+  if (!key) return { key };
+  if (glossary[key]) return { key, entry: glossary[key] };
+  const parts = key.split(/['’]/);
+  if (parts.length > 1) {
+    const stem = parts[parts.length - 1];
+    if (stem && glossary[stem]) {
+      return { key: stem, entry: glossary[stem] };
+    }
+  }
+  return { key };
+}
+
 export function ReadingTab() {
   const { language, vocabulary, addVocabItem, removeVocabItem } = useAppStore();
   const passages = READING_BY_LANGUAGE[language];
@@ -14,12 +30,14 @@ export function ReadingTab() {
   const [selectedWord, setSelectedWord] = useState<{ raw: string; key: string } | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [showVocab, setShowVocab] = useState(false);
+  const [showTranslation, setShowTranslation] = useState(false);
 
   useEffect(() => {
     setSelectedId(passages[0].id);
     setSelectedWord(null);
     setAnswers({});
     setShowVocab(false);
+    setShowTranslation(false);
   }, [language, passages]);
 
   const activePassage = useMemo(
@@ -32,19 +50,21 @@ export function ReadingTab() {
     [vocabulary, language]
   );
 
-  const selectedEntry = selectedWord
-    ? activePassage.glossary[selectedWord.key]
+  const selectedLookup = selectedWord
+    ? lookupGlossary(activePassage.glossary, selectedWord.key)
     : undefined;
+  const selectedEntry = selectedLookup?.entry;
+  const selectedSaveKey = selectedLookup?.key ?? selectedWord?.key ?? '';
 
   const isSaved = selectedWord
-    ? langVocab.some((item) => item.word.toLowerCase() === selectedWord.key)
+    ? langVocab.some((item) => item.word.toLowerCase() === selectedSaveKey)
     : false;
 
   const handleSaveWord = () => {
-    if (!selectedWord) return;
+    if (!selectedWord || !selectedSaveKey) return;
     addVocabItem({
       language,
-      word: selectedWord.key,
+      word: selectedSaveKey,
       translation: selectedEntry?.translation ?? 'Добавить перевод',
       partOfSpeech: selectedEntry?.partOfSpeech ?? 'word',
       context: activePassage.title,
@@ -65,6 +85,7 @@ export function ReadingTab() {
                   setSelectedId(passage.id);
                   setSelectedWord(null);
                   setAnswers({});
+                  setShowTranslation(false);
                 }}
                 className={`shrink-0 rounded-full px-3 py-1.5 text-xs transition-colors ${
                   active
@@ -153,7 +174,7 @@ export function ReadingTab() {
             <p key={pIdx} className="flex flex-wrap gap-x-1 gap-y-0.5">
               {paragraph.split(' ').map((token, wIdx) => {
                 const key = cleanToken(token);
-                const hasGlossary = Boolean(key && activePassage.glossary[key]);
+                const hasGlossary = Boolean(lookupGlossary(activePassage.glossary, key).entry);
                 const isSelected = selectedWord?.key === key && key.length > 0;
                 return (
                   <button
@@ -181,7 +202,7 @@ export function ReadingTab() {
             <div className="min-w-0 space-y-0.5">
               <div className="flex items-center gap-2">
                 <span className="font-mono text-sm font-semibold text-white">
-                  {selectedWord.key}
+                  {selectedSaveKey || selectedWord.key}
                 </span>
                 {selectedEntry && (
                   <span className="rounded border border-[#262626] bg-[#141414] px-1.5 py-0.5 font-mono text-[10px] text-[#A1A1AA]">
@@ -225,6 +246,24 @@ export function ReadingTab() {
                 <X className="h-4 w-4" />
               </button>
             </div>
+          </div>
+        )}
+        {activePassage.translation && activePassage.translation.length > 0 && (
+          <div className="border-t border-[#262626] pt-3 space-y-2">
+            <button
+              type="button"
+              onClick={() => setShowTranslation((prev) => !prev)}
+              className="text-xs font-medium text-[#A1A1AA] underline underline-offset-4 hover:text-white"
+            >
+              {showTranslation ? 'Скрыть перевод' : 'Показать перевод'}
+            </button>
+            {showTranslation && (
+              <div className="space-y-2 rounded-lg border border-[#262626] bg-[#1C1C1E] p-3 text-xs text-[#A1A1AA] leading-relaxed">
+                {activePassage.translation.map((line, tIdx) => (
+                  <p key={tIdx}>{line}</p>
+                ))}
+              </div>
+            )}
           </div>
         )}
       </article>
