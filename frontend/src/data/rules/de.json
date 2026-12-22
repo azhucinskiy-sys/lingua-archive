@@ -390,5 +390,42 @@
       "right": "Ich fahre morgen wegen der Arbeit nach München.",
       "explanation": "По правилу TeKaMoLo: время (morgen) → причина (wegen) → место (nach München)."
     }
+  },
+  {
+    "id": "de-pronominaladverbien",
+    "language": "DE",
+    "title": "Местоименные наречия (Pronominaladverbien: wo- / da-)",
+    "level": "B1",
+    "category": "grammar",
+    "formula": [
+      { "text": "wo- / da-", "role": "aux" },
+      { "text": " + ", "role": "operator" },
+      { "text": "(r) + Präposition", "role": "verb" },
+      { "text": " (вещи)", "role": "object" },
+      { "text": " | ", "role": "operator" },
+      { "text": "Präposition + wen / wem / Pronomen", "role": "subject" },
+      { "text": " (люди)", "role": "object" }
+    ],
+    "usage": [
+      "Вопросы (wo- + предлог: wofür, womit, wovor) и ответы (da- + предлог: dafür, damit, davor) используются только для неодушевлённых предметов, фактов и действий.",
+      "Перед предлогом на гласную (an, auf, über, in, um) вставляется -r-: worüber, darüber, worauf, darauf, woran, daran.",
+      "С людьми (одушевлёнными) wo-/da- не применяются — нужен предлог + падеж: für wen? / für ihn, vor wem? / vor ihr, mit wem? / mit ihnen.",
+      "Wofür dankst du? — Ich danke dafür. (За что ты благодаришь? — Я благодарю за это.) · Wovor hast du Angst? — Ich habe Angst davor. (Чего ты боишься? — Я боюсь этого.)",
+      "Worauf freust du dich? — Auf den Urlaub / darauf. (Чему в будущем ты рад?) · Worüber freust du dich? — Über das Geschenk / darüber. (Чему уже случившемуся ты рад?) · Mit wem gehst du? — Mit ihr. (С кем ты идёшь? — С ней.)"
+    ],
+    "signalWords": [
+      "wofür / dafür",
+      "womit / damit",
+      "wovor / davor",
+      "worauf / darauf",
+      "worüber / darüber",
+      "woran / daran",
+      "für wen / mit wem"
+    ],
+    "commonMistake": {
+      "wrong": "Auf wen wartest du? — Ich warte darauf. / Wofür kaufst du Blumen? (для мамы)",
+      "right": "Auf wen wartest du? — Ich warte auf ihn. / Für wen kaufst du Blumen?",
+      "explanation": "Для людей всегда используется предлог + местоимение в нужном падеже, а не wo-/da-."
+    }
   }
 ]

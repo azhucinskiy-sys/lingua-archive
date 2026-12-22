@@ -16066,6 +16066,568 @@
       "correctAnswer": "damit",
       "explanation": "Цель с глаголом в конце вводится союзом damit (чтобы).",
       "ruleId": "de-nebensatz"
+    },
+    {
+      "id": "de-pronadv-01",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное вопросительное местоименное наречие (речь о действии/предмете):",
+      "sentence": "___ dankst du deinem Kollegen? — Für die schnelle Hilfe.",
+      "options": [
+        "Wofür",
+        "Womit",
+        "Wovor",
+        "Für wen"
+      ],
+      "correctAnswer": "Wofür",
+      "explanation": "Управление глагола danken für + неодушевлённое (помощь) → wofür.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-02",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное указательное местоименное наречие:",
+      "sentence": "Du hast mir sehr geholfen. Ich danke dir herzlich ___!",
+      "options": [
+        "dafür",
+        "damit",
+        "davor",
+        "darauf"
+      ],
+      "correctAnswer": "dafür",
+      "explanation": "danken für + действие (помощь) заменяется на dafür.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-03",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (Angst haben vor + неодушевлённое):",
+      "sentence": "___ hast du Angst? — Vor der Prüfung.",
+      "options": [
+        "Wovor",
+        "Wofür",
+        "Womit",
+        "Vor wem"
+      ],
+      "correctAnswer": "Wovor",
+      "explanation": "Angst haben vor + предмет/событие (экзамен) → wovor.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-04",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный ответ:",
+      "sentence": "Morgen haben wir einen Vortrag, aber ich habe keine Angst ___.",
+      "options": [
+        "davor",
+        "dafür",
+        "damit",
+        "darüber"
+      ],
+      "correctAnswer": "davor",
+      "explanation": "Angst haben vor + событие (доклад) заменяется на davor.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-05",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное вопросительное слово:",
+      "sentence": "___ fährst du zur Arbeit? — Mit der U-Bahn.",
+      "options": [
+        "Womit",
+        "Wofür",
+        "Wovor",
+        "Wovon"
+      ],
+      "correctAnswer": "Womit",
+      "explanation": "Средство передвижения (mit + транспорт) → womit.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-06",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (zufrieden sein mit):",
+      "sentence": "Der Kurs war praxisnah. Alle Teilnehmer waren ___ sehr zufrieden.",
+      "options": [
+        "damit",
+        "dafür",
+        "davor",
+        "davon"
+      ],
+      "correctAnswer": "damit",
+      "explanation": "zufrieden sein mit + неодушевлённое (курс) → damit.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-07",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (будущее событие):",
+      "sentence": "Nächste Woche fliegen wir nach Rom. Ich freue mich schon sehr ___.",
+      "options": [
+        "darauf",
+        "darüber",
+        "dafür",
+        "daran"
+      ],
+      "correctAnswer": "darauf",
+      "explanation": "sich freuen auf + будущее событие (поездка) → darauf.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-08",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (прошедшее/текущее событие):",
+      "sentence": "Du hast das Examen bestanden! Ich freue mich wirklich ___.",
+      "options": [
+        "darüber",
+        "darauf",
+        "daran",
+        "davor"
+      ],
+      "correctAnswer": "darüber",
+      "explanation": "sich freuen über + уже случившийся факт → darüber.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-09",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (träumen von):",
+      "sentence": "___ träumst du? — Von einem ruhigen Haus am Meer.",
+      "options": [
+        "Wovon",
+        "Worüber",
+        "Wofür",
+        "Wovor"
+      ],
+      "correctAnswer": "Wovon",
+      "explanation": "träumen von + предмет/мечта (неодушевлённое) → wovon.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-10",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное местоименное наречие (denken an):",
+      "sentence": "Vergiss den Termin nicht! — Keine Sorge, ich denke ___.",
+      "options": [
+        "daran",
+        "darauf",
+        "darüber",
+        "davon"
+      ],
+      "correctAnswer": "daran",
+      "explanation": "denken an + предмет/событие (встреча) → daran.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-11",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите грамматически правильную форму (правило -r-):",
+      "sentence": "___ wartest du hier? — Auf den Bus.",
+      "options": [
+        "Worauf",
+        "Woauf",
+        "Warauf",
+        "Wofür"
+      ],
+      "correctAnswer": "Worauf",
+      "explanation": "Предлог auf начинается с гласной, поэтому вставляется -r-: wo + r + auf = worauf.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-12",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное написание (вставка -r-):",
+      "sentence": "Sie hat ein schönes Buch bekommen und sich sehr ___ gefreut.",
+      "options": [
+        "darüber",
+        "daüber",
+        "dorüber",
+        "darfür"
+      ],
+      "correctAnswer": "darüber",
+      "explanation": "Перед предлогом über на гласную между da- и über нужна -r-: darüber.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-13",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (вставка -r-):",
+      "sentence": "___ erkennst du, dass der Text alt ist?",
+      "options": [
+        "Woran",
+        "Woan",
+        "Worn",
+        "Wofür"
+      ],
+      "correctAnswer": "Woran",
+      "explanation": "erkennen an + признак: перед гласной an вставляется -r- → woran.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-14",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (вставка -r-):",
+      "sentence": "Ich muss noch den Vertrag lesen. Ich arbeite gerade ___.",
+      "options": [
+        "daran",
+        "daan",
+        "daren",
+        "damit"
+      ],
+      "correctAnswer": "daran",
+      "explanation": "arbeiten an + документ: перед гласной an вставляется -r- → daran.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-15",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (вставка -r-):",
+      "sentence": "___ sprecht ihr die ganze Zeit? — Über das neue Projekt.",
+      "options": [
+        "Worüber",
+        "Woüber",
+        "Wovon",
+        "Womit"
+      ],
+      "correctAnswer": "Worüber",
+      "explanation": "sprechen über + тема: перед гласной über вставляется -r- → worüber.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-16",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (вставка -r-):",
+      "sentence": "Die Wohnung ist klein, aber es gibt einen Balkon. Ich freue mich ___.",
+      "options": [
+        "darüber",
+        "daauf",
+        "daüber",
+        "davor"
+      ],
+      "correctAnswer": "darüber",
+      "explanation": "sich freuen über + уже существующий факт: с -r- → darüber.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-17",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму (вставка -r- перед in):",
+      "sentence": "Das ist eine tolle Idee! Ich sehe kein Problem ___.",
+      "options": [
+        "darin",
+        "dain",
+        "daran",
+        "darauf"
+      ],
+      "correctAnswer": "darin",
+      "explanation": "ein Problem sehen in + идея: перед гласной in вставляется -r- → darin.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-18",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Осторожно, речь о человеке! Выберите правильный вопрос:",
+      "sentence": "___ kaufst du diese Blumen? — Für meine Mutter.",
+      "options": [
+        "Für wen",
+        "Wofür",
+        "Für wem",
+        "Womit"
+      ],
+      "correctAnswer": "Für wen",
+      "explanation": "Мама — одушевлённый человек, поэтому wofür нельзя; нужен предлог + Akk. (für wen).",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-19",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Осторожно, речь о человеке! Выберите правильный ответ:",
+      "sentence": "Gehen wir heute mit Anna ins Kino? — Ja, ich gehe gern ___.",
+      "options": [
+        "mit ihr",
+        "damit",
+        "mit sie",
+        "dafür"
+      ],
+      "correctAnswer": "mit ihr",
+      "explanation": "Для человека (Анна) используется предлог + Dativ (mit ihr), а не damit.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-20",
+      "language": "DE",
+      "trackIds": [
+        "goethe-a2",
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "A2",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Осторожно, речь о человеке! Выберите правильный вопрос:",
+      "sentence": "___ hat das Kind Angst? — Vor dem neuen Zahnarzt.",
+      "options": [
+        "Vor wem",
+        "Wovor",
+        "Vor wen",
+        "Wofür"
+      ],
+      "correctAnswer": "Vor wem",
+      "explanation": "Врач — человек, поэтому предлог vor + Dativ (vor wem), а не wovor.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-21",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Осторожно, речь о человеке! Выберите правильный ответ:",
+      "sentence": "Wartest du auf deinen Bruder? — Ja, ich warte schon zehn Minuten ___.",
+      "options": [
+        "auf ihn",
+        "darauf",
+        "auf ihm",
+        "dafür"
+      ],
+      "correctAnswer": "auf ihn",
+      "explanation": "Брат — человек, поэтому warten auf + Akk. (auf ihn), а не darauf.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-22",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Осторожно, речь о людях! Выберите правильный ответ:",
+      "sentence": "Wir haben lange über unsere Nachbarn gesprochen. — Und was sagt ihr ___?",
+      "options": [
+        "über sie",
+        "darüber",
+        "über ihnen",
+        "davon"
+      ],
+      "correctAnswer": "über sie",
+      "explanation": "Соседи — люди (мн. ч.), поэтому sprechen über + Akk. (über sie), а не darüber.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-23",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Осторожно, речь о человеке! Выберите правильный вопрос:",
+      "sentence": "___ denkst du so oft? — An meine Großmutter.",
+      "options": [
+        "An wen",
+        "Woran",
+        "An wem",
+        "Worauf"
+      ],
+      "correctAnswer": "An wen",
+      "explanation": "Бабушка — человек, поэтому denken an + Akk. (an wen), а не woran.",
+      "ruleId": "de-pronominaladverbien"
+    },
+    {
+      "id": "de-pronadv-24",
+      "language": "DE",
+      "trackIds": [
+        "goethe",
+        "osd",
+        "telc"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronominaladverbien",
+      "type": "multiple-choice",
+      "prompt": "Осторожно, речь о человеке! Выберите правильный ответ:",
+      "sentence": "Das Geschenk ist für Paul. Ich habe es extra ___ ausgesucht.",
+      "options": [
+        "für ihn",
+        "dafür",
+        "für ihm",
+        "damit"
+      ],
+      "correctAnswer": "für ihn",
+      "explanation": "Пауль — человек, поэтому нужен предлог für + Akk. (für ihn), а не dafür.",
+      "ruleId": "de-pronominaladverbien"
     }
   ]
 }
