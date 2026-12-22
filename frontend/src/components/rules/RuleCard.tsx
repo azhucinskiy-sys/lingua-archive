@@ -1,3 +1,4 @@
+import { Play } from 'lucide-react';
 import type { FormulaRole, RuleItem } from '../../types';
 
 const ROLE_STYLES: Record<FormulaRole, string> = {
@@ -22,7 +23,13 @@ const CATEGORY_LABELS: Record<RuleItem['category'], string> = {
   syntax: 'Syntax',
 };
 
-export function RuleCard({ rule }: { rule: RuleItem }) {
+interface RuleCardProps {
+  rule: RuleItem;
+  questionCount?: number;
+  onStartTest?: () => void;
+}
+
+export function RuleCard({ rule, questionCount, onStartTest }: RuleCardProps) {
   const presentRoles = new Set(rule.formula.map((token) => token.role));
 
   return (
@@ -108,6 +115,19 @@ export function RuleCard({ rule }: { rule: RuleItem }) {
           <p className="pt-0.5 text-xs text-[#A1A1AA]">{rule.commonMistake.explanation}</p>
         </div>
       </section>
+
+      {onStartTest && questionCount !== undefined && questionCount > 0 && (
+        <div className="pt-1">
+          <button
+            type="button"
+            onClick={onStartTest}
+            className="flex w-full items-center justify-center gap-1.5 rounded-lg border border-[#262626] bg-[#1C1C1E] py-2.5 text-xs font-semibold text-[#E4E4E7] transition-colors hover:border-[#3F3F46] hover:text-white"
+          >
+            <Play className="h-3.5 w-3.5 fill-current" />
+            Пройти тест по правилу ({questionCount})
+          </button>
+        </div>
+      )}
     </article>
   );
 }

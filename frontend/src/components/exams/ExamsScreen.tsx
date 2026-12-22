@@ -8,20 +8,12 @@ import type {
   QuestionSkill,
   QuizAnswerRecord,
 } from '../../types';
+import { prepareQuestionForRun, shuffle } from '../../utils/quiz';
 import { ExamResults } from './ExamResults';
 import { ExamSelector } from './ExamSelector';
 import { QuizRunner } from './QuizRunner';
 
 type ScreenPhase = 'selector' | 'running' | 'results';
-
-function shuffle<T>(list: T[]): T[] {
-  const copy = [...list];
-  for (let i = copy.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [copy[i], copy[j]] = [copy[j], copy[i]];
-  }
-  return copy;
-}
 
 function matchesSkill(q: ExamQuestion, skill: QuestionSkill): boolean {
   if (skill === 'all') return true;
@@ -51,24 +43,6 @@ function matchesSkill(q: ExamQuestion, skill: QuestionSkill): boolean {
   );
 }
 
-function prepareQuestionForRun(q: ExamQuestion): ExamQuestion {
-  const cloned: ExamQuestion = { ...q };
-  if (q.options && q.options.length > 0) {
-    cloned.options = shuffle(q.options);
-  }
-  if (q.type === 'word-order' && q.tokens && q.tokens.length > 0) {
-    let shuffledTokens = shuffle(q.tokens);
-    if (q.tokens.length > 2) {
-      for (let attempt = 0; attempt < 8; attempt += 1) {
-        if (shuffledTokens.join(' ') !== q.correctAnswer) break;
-        shuffledTokens = shuffle(q.tokens);
-      }
-    }
-    cloned.tokens = shuffledTokens;
-  }
-  return cloned;
-}
-
 export function ExamsScreen() {
   const {
     language,
@@ -76,6 +50,7 @@ export function ExamsScreen() {
     recordExamResult,
     seenQuestionIds,
     markQuestionsSeen,
+    markQuestionsMastered,
     resetSeenQuestions,
   } = useAppStore();
   const dataset = EXAMS_BY_LANGUAGE[language];
@@ -168,6 +143,9 @@ export function ExamsScreen() {
     (finalRecords: QuizAnswerRecord[], duration: number) => {
       const score = finalRecords.filter((r) => r.isCorrect).length;
       markQuestionsSeen(finalRecords.map((r) => r.question.id));
+      markQuestionsMastered(
+        finalRecords.filter((r) => r.isCorrect).map((r) => r.question.id)
+      );
       setResults(finalRecords);
       setElapsedSeconds(duration);
       setPhase('results');
@@ -183,7 +161,15 @@ export function ExamsScreen() {
         completedAt: new Date().toISOString(),
       });
     },
-    [activeTrack.name, language, markQuestionsSeen, mode, recordExamResult, selectedLevel]
+    [
+      activeTrack.name,
+      language,
+      markQuestionsMastered,
+      markQuestionsSeen,
+      mode,
+      recordExamResult,
+      selectedLevel,
+    ]
   );
 
   if (phase === 'running' && sessionQuestions.length > 0) {

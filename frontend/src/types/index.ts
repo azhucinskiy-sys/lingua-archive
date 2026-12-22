@@ -6,6 +6,8 @@ export type RuleCategory = 'tenses' | 'grammar' | 'syntax';
 
 export type RuleFilter = 'all' | RuleCategory | 'compare';
 
+export type TopicFilter = 'all' | 'tenses' | 'other';
+
 export type CefrLevel = 'A1' | 'A2' | 'A2+' | 'B1' | 'B1+' | 'B2' | 'B2+' | 'C1';
 
 export type FormulaRole = 'subject' | 'aux' | 'verb' | 'object' | 'operator' | 'text';
@@ -130,6 +132,7 @@ export interface ExamQuestion {
   trackIds: string[];
   level: CefrLevel;
   category: string;
+  ruleId?: string;
   type: QuestionType;
   prompt: string;
   sentence?: string;

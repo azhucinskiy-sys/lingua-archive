@@ -7,6 +7,7 @@ interface ExamResultsProps {
   mode: ExamMode;
   records: QuizAnswerRecord[];
   elapsedSeconds: number;
+  backLabel?: string;
   onRetry: () => void;
   onBack: () => void;
 }
@@ -16,6 +17,7 @@ export function ExamResults({
   mode,
   records,
   elapsedSeconds,
+  backLabel = 'К трекам',
   onRetry,
   onBack,
 }: ExamResultsProps) {
@@ -95,7 +97,7 @@ export function ExamResults({
               onClick={onBack}
               className="rounded-lg bg-[#E4E4E7] py-2.5 text-xs font-semibold text-[#0A0A0A] hover:bg-white"
             >
-              К трекам
+              {backLabel}
             </button>
           )}
         </div>
@@ -111,7 +113,7 @@ export function ExamResults({
             onClick={onBack}
             className="text-xs text-[#A1A1AA] underline underline-offset-4 hover:text-white"
           >
-            К трекам
+            {backLabel}
           </button>
         </div>
 

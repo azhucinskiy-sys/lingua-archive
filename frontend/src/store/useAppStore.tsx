@@ -109,6 +109,14 @@ function getVocabDailyStorageKey(scope: string): string {
   return `${STORAGE_PREFIX}vocab_daily_${scope}`;
 }
 
+function getMasteredQuestionsStorageKey(scope: string): string {
+  return `${STORAGE_PREFIX}mastered_questions_${scope}`;
+}
+
+function readMasteredQuestionsForScope(scope: string): string[] {
+  return readJsonArray<string>(getMasteredQuestionsStorageKey(scope));
+}
+
 export function getVocabEasyIntervalLabel(stage: SrsStage): string {
   switch (stage) {
     case 0:
@@ -376,6 +384,8 @@ interface AppContextValue {
   seenQuestionIds: string[];
   markQuestionsSeen: (ids: string[]) => void;
   resetSeenQuestions: (language: Language) => void;
+  masteredQuestionIds: string[];
+  markQuestionsMastered: (ids: string[]) => void;
   streak: number;
   resetAllProgress: () => void;
 }
@@ -407,6 +417,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [seenQuestionIds, setSeenQuestionIds] = useState<string[]>(() =>
     readJsonArray<string>(SEEN_QUESTIONS_STORAGE_KEY)
   );
+  const [masteredQuestionIds, setMasteredQuestionIds] = useState<string[]>(() =>
+    readMasteredQuestionsForScope('guest')
+  );
   const [activityDates, setActivityDates] = useState<string[]>(() =>
     readJsonArray<string>(ACTIVITY_DATES_STORAGE_KEY)
   );
@@ -419,6 +432,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setVocabulary(readVocabForScope(nextScope));
       setVocabSrs(readVocabSrsForScope(nextScope));
       setVocabDailyState(readVocabDailyForScope(nextScope));
+      setMasteredQuestionIds(readMasteredQuestionsForScope(nextScope));
       return nextScope;
     });
   }, []);
@@ -786,6 +800,29 @@ export function AppProvider({ children }: { children: ReactNode }) {
     });
   }, []);
 
+  const markQuestionsMastered = useCallback(
+    (ids: string[]) => {
+      if (ids.length === 0) return;
+      const storageKey = getMasteredQuestionsStorageKey(accountScope);
+      setMasteredQuestionIds((prev) => {
+        const existing = new Set(prev);
+        let changed = false;
+        for (const id of ids) {
+          if (!existing.has(id)) {
+            existing.add(id);
+            changed = true;
+          }
+        }
+        if (!changed) return prev;
+        const next = Array.from(existing);
+        writeJson(storageKey, next);
+        return next;
+      });
+      recordTodayActivity();
+    },
+    [accountScope, recordTodayActivity]
+  );
+
   const resetAllProgress = useCallback(() => {
     setErrors([]);
     setExamHistory([]);
@@ -793,6 +830,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setVocabSrs({});
     setVocabDailyState(createEmptyVocabDailyState());
     setSeenQuestionIds([]);
+    setMasteredQuestionIds([]);
     setActivityDates([]);
     try {
       for (const key of PROGRESS_STORAGE_KEYS) {
@@ -802,6 +840,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       window.localStorage.removeItem(getVocabStorageKey(accountScope));
       window.localStorage.removeItem(getVocabSrsStorageKey(accountScope));
       window.localStorage.removeItem(getVocabDailyStorageKey(accountScope));
+      window.localStorage.removeItem(getMasteredQuestionsStorageKey(accountScope));
       for (const key of LEGACY_STORAGE_KEYS) {
         window.localStorage.removeItem(key);
       }
@@ -878,6 +917,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       seenQuestionIds,
       markQuestionsSeen,
       resetSeenQuestions,
+      masteredQuestionIds,
+      markQuestionsMastered,
       streak,
       resetAllProgress,
     }),
@@ -910,6 +951,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       seenQuestionIds,
       markQuestionsSeen,
       resetSeenQuestions,
+      masteredQuestionIds,
+      markQuestionsMastered,
       streak,
       resetAllProgress,
     ]

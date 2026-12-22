@@ -1890,7 +1890,8 @@
       "sentence": "Several cities are committed ___ achieving net-zero transit by 2040.",
       "correctAnswer": "to",
       "hint": "Вспомните фиксированное управление слова.",
-      "explanation": "Верно: committed to + V-ing — приверженный."
+      "explanation": "Верно: committed to + V-ing — приверженный.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q092",
@@ -1941,7 +1942,8 @@
       "sentence": "Residents objected ___ the construction of a freight depot nearby.",
       "correctAnswer": "to",
       "hint": "Вспомните фиксированное управление слова.",
-      "explanation": "Верно: object to + N/V-ing — возражать против."
+      "explanation": "Верно: object to + N/V-ing — возражать против.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q095",
@@ -2066,7 +2068,8 @@
       "correctAnswer": "would have evacuated",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Инвертированный Type 3: Had + S + V3 → would have + V3.",
-      "sentence": "Had the warning arrived earlier, residents ___ the coastal zone in time."
+      "sentence": "Had the warning arrived earlier, residents ___ the coastal zone in time.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q102",
@@ -2089,7 +2092,8 @@
       "correctAnswer": "would be appointed",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Инвертированный Type 2: Were + S + to V → would + V.",
-      "sentence": "Were the minister to resign today, an interim cabinet ___ immediately."
+      "sentence": "Were the minister to resign today, an interim cabinet ___ immediately.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q103",
@@ -2112,7 +2116,8 @@
       "correctAnswer": "wouldn't be working",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Смешанное условие (прошлое → настоящее): wouldn't be working.",
-      "sentence": "If she hadn't studied economics, she ___ as a senior analyst now."
+      "sentence": "If she hadn't studied economics, she ___ as a senior analyst now.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q104",
@@ -2135,7 +2140,8 @@
       "correctAnswer": "have we witnessed",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Отрицательное наречие Rarely в начале требует инверсии have we witnessed.",
-      "sentence": "Rarely ___ such remarkable consensus across competing parties."
+      "sentence": "Rarely ___ such remarkable consensus across competing parties.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q105",
@@ -2158,7 +2164,8 @@
       "correctAnswer": "did the director realize",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Little в начале предложения запускает инверсию: did + S + V1.",
-      "sentence": "Little ___ that the draft memo would leak within an hour."
+      "sentence": "Little ___ that the draft memo would leak within an hour.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q106",
@@ -2181,7 +2188,8 @@
       "correctAnswer": "did the board grasp",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "После Only after ... нужна инверсия в главном предложении.",
-      "sentence": "Only after the audit finished ___ the scale of the deficit."
+      "sentence": "Only after the audit finished ___ the scale of the deficit.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q107",
@@ -2204,7 +2212,8 @@
       "correctAnswer": "than",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Устойчивая пара: No sooner ... than ...",
-      "sentence": "No sooner had the server restarted ___ traffic spiked again."
+      "sentence": "No sooner had the server restarted ___ traffic spiked again.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q108",
@@ -2227,7 +2236,8 @@
       "correctAnswer": "when",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Устойчивая пара: Scarcely / Hardly ... when ...",
-      "sentence": "Scarcely had he begun his presentation ___ the projector failed."
+      "sentence": "Scarcely had he begun his presentation ___ the projector failed.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q109",
@@ -2250,7 +2260,8 @@
       "correctAnswer": "be",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Mandative subjunctive после recommend that: базовая форма be.",
-      "sentence": "The tribunal recommended that the contract ___ suspended pending review."
+      "sentence": "The tribunal recommended that the contract ___ suspended pending review.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q110",
@@ -2273,7 +2284,8 @@
       "correctAnswer": "submit",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "После It is vital that употребляется инфинитив без to (submit).",
-      "sentence": "It is vital that every applicant ___ proof of residency."
+      "sentence": "It is vital that every applicant ___ proof of residency.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q111",
@@ -2342,7 +2354,8 @@
       "correctAnswer": "so as not to",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Отрицательная цель с инфинитивом: so as not to + V1.",
-      "sentence": "She took detailed notes ___ miss any technical specification."
+      "sentence": "She took detailed notes ___ miss any technical specification.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q114",
@@ -2365,7 +2378,8 @@
       "correctAnswer": "who",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Cleft sentence для одушевленного подлежащего: It was X who...",
-      "sentence": "It was the chief engineer ___ spotted the anomaly during testing."
+      "sentence": "It was the chief engineer ___ spotted the anomaly during testing.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q115",
@@ -2388,7 +2402,8 @@
       "correctAnswer": "is",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Wh-cleft (What + clause) согласуется с глаголом в ед. числе (is).",
-      "sentence": "What the proposal lacks ___ a realistic implementation timeline."
+      "sentence": "What the proposal lacks ___ a realistic implementation timeline.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q116",
@@ -2411,7 +2426,8 @@
       "correctAnswer": "Founded",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Страдательное причастие Founded (= which was founded).",
-      "sentence": "___ in 1998, the archive now holds over two million scanned letters."
+      "sentence": "___ in 1998, the archive now holds over two million scanned letters.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q117",
@@ -2434,7 +2450,8 @@
       "correctAnswer": "Having",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Перфектное причастие Having finished подчеркивает предшествование.",
-      "sentence": "___ finished the pilot, the team published its preliminary findings."
+      "sentence": "___ finished the pilot, the team published its preliminary findings.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q118",
@@ -2457,7 +2474,8 @@
       "correctAnswer": "to have eased",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Пассивный оборот о прошлом: is believed to have + V3.",
-      "sentence": "The policy is widely believed ___ inflation over the past year."
+      "sentence": "The policy is widely believed ___ inflation over the past year.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q119",
@@ -2480,7 +2498,8 @@
       "correctAnswer": "to have been living",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Процесс в прошлом после is thought: to have been V-ing.",
-      "sentence": "He is thought ___ in Zurich when the patent was filed."
+      "sentence": "He is thought ___ in Zurich when the patent was filed.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q120",
@@ -2503,7 +2522,8 @@
       "correctAnswer": "can't have",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Отрицательное предположение о прошлом: can't have + V3.",
-      "sentence": "You ___ left the confidential folder on the train — it's right here in my bag."
+      "sentence": "You ___ left the confidential folder on the train — it's right here in my bag.",
+      "ruleId": "en-modals-deduction"
     },
     {
       "id": "en-q121",
@@ -2526,7 +2546,8 @@
       "correctAnswer": "couldn't have",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Невозможность события в прошлом: couldn't have + V3.",
-      "sentence": "She ___ forgotten the deadline; her report arrived ten minutes ago."
+      "sentence": "She ___ forgotten the deadline; her report arrived ten minutes ago.",
+      "ruleId": "en-modals-deduction"
     },
     {
       "id": "en-q122",
@@ -2549,7 +2570,8 @@
       "correctAnswer": "needn't have",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "needn't have + V3 — действие совершили, но оно оказалось ненужным.",
-      "sentence": "We ___ booked a taxi; the metro was running every three minutes."
+      "sentence": "We ___ booked a taxi; the metro was running every three minutes.",
+      "ruleId": "en-modals-deduction"
     },
     {
       "id": "en-q123",
@@ -2572,7 +2594,8 @@
       "correctAnswer": "had built",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Сожаление о прошлом после I wish: Past Perfect (had built).",
-      "sentence": "I wish the city council ___ more cycle lanes last year."
+      "sentence": "I wish the city council ___ more cycle lanes last year.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q124",
@@ -2595,7 +2618,8 @@
       "correctAnswer": "updated",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "После It's high time всегда используется Past Simple (updated).",
-      "sentence": "It's high time the company ___ its outdated onboarding process."
+      "sentence": "It's high time the company ___ its outdated onboarding process.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q125",
@@ -2618,7 +2642,8 @@
       "correctAnswer": "didn't share",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "I'd rather + другое лицо требует Past Simple (didn't share).",
-      "sentence": "I'd rather you ___ the budget figures before Friday's meeting."
+      "sentence": "I'd rather you ___ the budget figures before Friday's meeting.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q126",
@@ -2664,7 +2689,8 @@
       "correctAnswer": "nowhere near",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Усиление сравнения перед as...as: nowhere near as noisy as.",
-      "sentence": "Electric ferries are ___ as noisy as diesel vessels."
+      "sentence": "Electric ferries are ___ as noisy as diesel vessels.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q128",
@@ -2687,7 +2713,8 @@
       "correctAnswer": "leaking",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "После deny всегда используется герундий (V-ing).",
-      "sentence": "He denied ___ any confidential client records to third parties."
+      "sentence": "He denied ___ any confidential client records to third parties.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q129",
@@ -2710,7 +2737,8 @@
       "correctAnswer": "to recruit",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "После reluctant ставится to-infinitive.",
-      "sentence": "The firm was reluctant ___ additional staff until demand stabilized."
+      "sentence": "The firm was reluctant ___ additional staff until demand stabilized.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q130",
@@ -2733,7 +2761,8 @@
       "correctAnswer": "turning",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "В opposed to «to» — предлог, поэтому далее нужен герундий (turning).",
-      "sentence": "Residents are strongly opposed to ___ the park into a parking lot."
+      "sentence": "Residents are strongly opposed to ___ the park into a parking lot.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q131",
@@ -2756,7 +2785,8 @@
       "correctAnswer": "presenting",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "look forward to + V-ing.",
-      "sentence": "She looked forward to ___ her thesis findings in Vienna."
+      "sentence": "She looked forward to ___ her thesis findings in Vienna.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q132",
@@ -2779,7 +2809,8 @@
       "correctAnswer": "whom",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "После предлога of для людей обязательно используется whom.",
-      "sentence": "The committee interviewed five candidates, none of ___ had prior export experience."
+      "sentence": "The committee interviewed five candidates, none of ___ had prior export experience.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q133",
@@ -2802,7 +2833,8 @@
       "correctAnswer": "whose",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Притяжательная связь (patents belonging to the hub) требует whose.",
-      "sentence": "We visited a research hub ___ patents power three renewable grids."
+      "sentence": "We visited a research hub ___ patents power three renewable grids.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q134",
@@ -2825,7 +2857,8 @@
       "correctAnswer": "will have been conducting",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Future Perfect Continuous: длительность к моменту в будущем.",
-      "sentence": "By December, the engineers ___ the bridge inspection for six months."
+      "sentence": "By December, the engineers ___ the bridge inspection for six months.",
+      "ruleId": "en-present-perfect-continuous"
     },
     {
       "id": "en-q135",
@@ -2871,7 +2904,8 @@
       "correctAnswer": "Should",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Официальный Type 1 с инверсией: Should you need = If you should need.",
-      "sentence": "___ you need clarification, please contact the admissions office."
+      "sentence": "___ you need clarification, please contact the admissions office.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q137",
@@ -2917,7 +2951,8 @@
       "correctAnswer": "was",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Not until в начале предложения вызывает инверсию (was the error uncovered).",
-      "sentence": "Not until the votes were recounted ___ the error uncovered."
+      "sentence": "Not until the votes were recounted ___ the error uncovered.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q139",
@@ -2963,7 +2998,8 @@
       "correctAnswer": "Had",
       "hint": "Обратите внимание на структуру предложения и формальный регистр.",
       "explanation": "Инверсия Type 3 без if: Had I known...",
-      "sentence": "___ I known the flight would divert, I'd have booked the train."
+      "sentence": "___ I known the flight would divert, I'd have booked the train.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q141",
@@ -4243,7 +4279,8 @@
         "not only did he pass"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "После Not only нужна инверсия (did he pass)."
+      "explanation": "После Not only нужна инверсия (did he pass).",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q199",
@@ -4263,7 +4300,8 @@
         "to hearing"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "look forward to + герундий (hearing)."
+      "explanation": "look forward to + герундий (hearing).",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q200",
@@ -4324,7 +4362,8 @@
         "had we"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "После Scarcely обязательна инверсия (had we landed)."
+      "explanation": "После Scarcely обязательна инверсия (had we landed).",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q203",
@@ -4344,7 +4383,8 @@
         "if i had known"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "В if-части Type 3 нельзя ставить would."
+      "explanation": "В if-части Type 3 нельзя ставить would.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q204",
@@ -4404,7 +4444,8 @@
         "have shown"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "С since 2018 требуется Present Perfect (has shown / have shown)."
+      "explanation": "С since 2018 требуется Present Perfect (has shown / have shown).",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q207",
@@ -4424,7 +4465,8 @@
         "waking up"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "be used to + герундий (waking up)."
+      "explanation": "be used to + герундий (waking up).",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q208",
@@ -4525,7 +4567,8 @@
         "had i seen"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "После Had + Subject нужна 3-я форма глагола (seen)."
+      "explanation": "После Had + Subject нужна 3-я форма глагола (seen).",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q213",
@@ -4565,7 +4608,8 @@
         "hardly had she arrived when"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "Пара для Hardly / Scarcely — when, а не than."
+      "explanation": "Пара для Hardly / Scarcely — when, а не than.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q215",
@@ -4585,7 +4629,8 @@
         "avoid repeating"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "После avoid ставится только герундий (V-ing)."
+      "explanation": "После avoid ставится только герундий (V-ing).",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q216",
@@ -4626,7 +4671,8 @@
         "exact information"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "information — неисчисляемое (без an и без -s)."
+      "explanation": "information — неисчисляемое (без an и без -s).",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q218",
@@ -4666,7 +4712,8 @@
         "capable of managing"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "capable требует предлога of + герундий."
+      "explanation": "capable требует предлога of + герундий.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q220",
@@ -4746,7 +4793,8 @@
         "to inform"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "Для сообщения плохой новости используется regret + to-infinitive (to tell)."
+      "explanation": "Для сообщения плохой новости используется regret + to-infinitive (to tell).",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q224",
@@ -4766,7 +4814,8 @@
         "insisted on paying"
       ],
       "hint": "Проверьте управление, инверсию, согласование или форму глагола.",
-      "explanation": "insist on + герундий."
+      "explanation": "insist on + герундий.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q225",
@@ -4812,7 +4861,8 @@
       ],
       "correctAnswer": "Never before had the city seen such growth.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после Never before."
+      "explanation": "Инверсия после Never before.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q227",
@@ -4838,7 +4888,8 @@
       ],
       "correctAnswer": "Not only was it accurate, but also fast.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после Not only."
+      "explanation": "Инверсия после Not only.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q228",
@@ -4863,7 +4914,8 @@
       ],
       "correctAnswer": "Rarely do investors ignore rising interest rates.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия с do после Rarely."
+      "explanation": "Инверсия с do после Rarely.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q229",
@@ -4888,7 +4940,8 @@
       ],
       "correctAnswer": "Under no circumstances should passwords be shared.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после Under no circumstances."
+      "explanation": "Инверсия после Under no circumstances.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q230",
@@ -4914,7 +4967,8 @@
       ],
       "correctAnswer": "Had we acted sooner, losses would be smaller.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инвертированный mixed conditional."
+      "explanation": "Инвертированный mixed conditional.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q231",
@@ -4939,7 +4993,8 @@
       ],
       "correctAnswer": "What matters most is consistent daily practice.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Wh-cleft sentence."
+      "explanation": "Wh-cleft sentence.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q232",
@@ -4965,7 +5020,8 @@
       ],
       "correctAnswer": "It was his analysis that convinced the board.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Cleft sentence с It was... that..."
+      "explanation": "Cleft sentence с It was... that...",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q233",
@@ -4991,7 +5047,8 @@
       ],
       "correctAnswer": "Little did she know how vital it was.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после Little."
+      "explanation": "Инверсия после Little.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q234",
@@ -5043,7 +5100,8 @@
       ],
       "correctAnswer": "Only by working together can we solve this.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после Only by..."
+      "explanation": "Инверсия после Only by...",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q236",
@@ -5095,7 +5153,8 @@
       ],
       "correctAnswer": "The proposal is widely expected to pass soon.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Passive reporting structure."
+      "explanation": "Passive reporting structure.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q238",
@@ -5147,7 +5206,8 @@
       ],
       "correctAnswer": "Seldom have I read such a clear report.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после Seldom."
+      "explanation": "Инверсия после Seldom.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q240",
@@ -5226,7 +5286,8 @@
       ],
       "correctAnswer": "So urgent was the memo that everyone paused.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после So + прилагательное."
+      "explanation": "Инверсия после So + прилагательное.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q243",
@@ -5253,7 +5314,8 @@
       ],
       "correctAnswer": "At no time did the witness change her story.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после At no time."
+      "explanation": "Инверсия после At no time.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q244",
@@ -5278,7 +5340,8 @@
       ],
       "correctAnswer": "Only later did researchers discover the flaw.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после Only later."
+      "explanation": "Инверсия после Only later.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q245",
@@ -5330,7 +5393,8 @@
       ],
       "correctAnswer": "The policy is believed to have reduced waste.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Passive reporting о прошлом."
+      "explanation": "Passive reporting о прошлом.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q247",
@@ -5356,7 +5420,8 @@
       ],
       "correctAnswer": "Not until midnight was the outage fully resolved.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Инверсия после Not until."
+      "explanation": "Инверсия после Not until.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q248",
@@ -5382,7 +5447,8 @@
       ],
       "correctAnswer": "She would rather we postponed the vote today.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "would rather + Subject + Past Simple."
+      "explanation": "would rather + Subject + Past Simple.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q249",
@@ -5434,7 +5500,8 @@
       ],
       "correctAnswer": "Despite facing opposition, the team met its deadline.",
       "hint": "Обратите внимание на инверсию или вводную конструкцию.",
-      "explanation": "Despite + герундий."
+      "explanation": "Despite + герундий.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q251",
@@ -5455,7 +5522,8 @@
       "correctAnswer": "boils",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Общий научный факт → Present Simple.",
-      "sentence": "Water ___ at 100 degrees Celsius at sea level."
+      "sentence": "Water ___ at 100 degrees Celsius at sea level.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q252",
@@ -5476,7 +5544,8 @@
       "correctAnswer": "are taking",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Действие прямо сейчас → Present Continuous.",
-      "sentence": "Please be quiet; the candidates ___ their final test right now."
+      "sentence": "Please be quiet; the candidates ___ their final test right now.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q253",
@@ -5497,7 +5566,8 @@
       "correctAnswer": "am staying",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Временная ситуация → Present Continuous.",
-      "sentence": "This semester, I ___ with a host family in Bristol."
+      "sentence": "This semester, I ___ with a host family in Bristol.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q254",
@@ -5518,7 +5588,8 @@
       "correctAnswer": "leaves",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Расписание транспорта → Present Simple.",
-      "sentence": "Our train to Oxford ___ at 08:15 tomorrow morning."
+      "sentence": "Our train to Oxford ___ at 08:15 tomorrow morning.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q255",
@@ -5539,7 +5610,8 @@
       "correctAnswer": "is going to rain",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Очевидный прогноз по признакам → be going to.",
-      "sentence": "Look at those dark clouds; it ___ in a few minutes."
+      "sentence": "Look at those dark clouds; it ___ in a few minutes.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q256",
@@ -5560,7 +5632,8 @@
       "correctAnswer": "will answer",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Спонтанное решение → will.",
-      "sentence": "The phone is ringing. — I ___ it!"
+      "sentence": "The phone is ringing. — I ___ it!",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q257",
@@ -5581,7 +5654,8 @@
       "correctAnswer": "are meeting",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Личная договоренность с датой → Present Continuous.",
-      "sentence": "We ___ our accountant on Thursday at 3 pm; it's in the calendar."
+      "sentence": "We ___ our accountant on Thursday at 3 pm; it's in the calendar.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q258",
@@ -5602,7 +5676,8 @@
       "correctAnswer": "get",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "После as soon as о будущем → Present Simple.",
-      "sentence": "I'll call you as soon as I ___ through passport control."
+      "sentence": "I'll call you as soon as I ___ through passport control.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q259",
@@ -5625,7 +5700,8 @@
       "correctAnswer": "will have replaced",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "К моменту в будущем (By 2030) → Future Perfect.",
-      "sentence": "By 2030, electric buses ___ most diesel routes in the city."
+      "sentence": "By 2030, electric buses ___ most diesel routes in the city.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q260",
@@ -5648,7 +5724,8 @@
       "correctAnswer": "will be flying",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Процесс в конкретный момент будущего → Future Continuous.",
-      "sentence": "This time next week, we ___ over the Atlantic."
+      "sentence": "This time next week, we ___ over the Atlantic.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q261",
@@ -5671,7 +5748,8 @@
       "correctAnswer": "had worked",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Предпрошедшее действие → Past Perfect.",
-      "sentence": "She ___ for three startups before she founded her own firm."
+      "sentence": "She ___ for three startups before she founded her own firm.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q262",
@@ -5692,7 +5770,8 @@
       "correctAnswer": "was cooking",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Фоновый процесс, прерванный событием → Past Continuous.",
-      "sentence": "I ___ dinner when the smoke alarm suddenly went off."
+      "sentence": "I ___ dinner when the smoke alarm suddenly went off.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q263",
@@ -5715,7 +5794,8 @@
       "correctAnswer": "had been living",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Длительность до точки в прошлом → Past Perfect Continuous.",
-      "sentence": "They ___ in Prague for five years before moving to Vienna."
+      "sentence": "They ___ in Prague for five years before moving to Vienna.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q264",
@@ -5738,7 +5818,8 @@
       "correctAnswer": "has been auditing",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Видимый результат длительного процесса → Present Perfect Continuous.",
-      "sentence": "He looks exhausted because he ___ spreadsheets all morning."
+      "sentence": "He looks exhausted because he ___ spreadsheets all morning.",
+      "ruleId": "en-present-perfect-continuous"
     },
     {
       "id": "en-q265",
@@ -5759,7 +5840,8 @@
       "correctAnswer": "have read",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Количественный результат (three chapters) → Present Perfect.",
-      "sentence": "I ___ three chapters of the textbook so far today."
+      "sentence": "I ___ three chapters of the textbook so far today.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q266",
@@ -5780,7 +5862,8 @@
       "correctAnswer": "used",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Прошлая привычка → used to + V1.",
-      "sentence": "We ___ to live near the coast when I was a child."
+      "sentence": "We ___ to live near the coast when I was a child.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q267",
@@ -5803,7 +5886,8 @@
       "correctAnswer": "got used",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Процесс привыкания → get used to + V-ing.",
-      "sentence": "It took months, but I finally ___ to driving on the left."
+      "sentence": "It took months, but I finally ___ to driving on the left.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q268",
@@ -5826,7 +5910,8 @@
       "correctAnswer": "is used to",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Уже сформированная привычка → be used to + V-ing.",
-      "sentence": "She ___ working late shifts now, so she doesn't mind."
+      "sentence": "She ___ working late shifts now, so she doesn't mind.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q269",
@@ -5849,7 +5934,8 @@
       "correctAnswer": "had been using",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Длительность до другого события в прошлом.",
-      "sentence": "I ___ that software for years before they retired it."
+      "sentence": "I ___ that software for years before they retired it.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q270",
@@ -5872,7 +5958,8 @@
       "correctAnswer": "complaining",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "После предлога without → V-ing.",
-      "sentence": "Hardly a week goes by without someone ___ about transit delays."
+      "sentence": "Hardly a week goes by without someone ___ about transit delays.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q271",
@@ -5893,7 +5980,8 @@
       "correctAnswer": "are developing",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "At the moment → Present Continuous.",
-      "sentence": "At the moment, researchers ___ a cheaper solar battery."
+      "sentence": "At the moment, researchers ___ a cheaper solar battery.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q272",
@@ -5914,7 +6002,8 @@
       "correctAnswer": "drinks",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Регулярная привычка → Present Simple.",
-      "sentence": "He rarely ___ coffee after four in the afternoon."
+      "sentence": "He rarely ___ coffee after four in the afternoon.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q273",
@@ -5935,7 +6024,8 @@
       "correctAnswer": "had begun",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Лекция началась раньше приезда → Past Perfect.",
-      "sentence": "When we arrived, the lecture ___ already."
+      "sentence": "When we arrived, the lecture ___ already.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q274",
@@ -5958,7 +6048,8 @@
       "correctAnswer": "had been studying",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Длительное действие до прошлого момента.",
-      "sentence": "Before she moved abroad, she ___ French twice a week."
+      "sentence": "Before she moved abroad, she ___ French twice a week.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q275",
@@ -5981,7 +6072,8 @@
       "correctAnswer": "will have worked",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Future Perfect с Next June + for.",
-      "sentence": "Next June, I ___ at this company for exactly a decade."
+      "sentence": "Next June, I ___ at this company for exactly a decade.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q276",
@@ -6004,7 +6096,8 @@
       "correctAnswer": "will pass",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Мнение/прогноз с I don't think → will.",
-      "sentence": "I don't think the bill ___ before Parliament recesses."
+      "sentence": "I don't think the bill ___ before Parliament recesses.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q277",
@@ -6025,7 +6118,8 @@
       "correctAnswer": "is",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Постоянное правило расписания → Present Simple.",
-      "sentence": "The museum ___ closed on Mondays throughout the winter."
+      "sentence": "The museum ___ closed on Mondays throughout the winter.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q278",
@@ -6046,7 +6140,8 @@
       "correctAnswer": "has lost",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Результат в настоящем → Present Perfect.",
-      "sentence": "He ___ his glasses again; he can't read the menu."
+      "sentence": "He ___ his glasses again; he can't read the menu.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q279",
@@ -6069,7 +6164,8 @@
       "correctAnswer": "was drafting",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Два параллельных процесса в прошлом.",
-      "sentence": "She ___ a report while her colleague prepared the slides."
+      "sentence": "She ___ a report while her colleague prepared the slides.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q280",
@@ -6092,7 +6188,8 @@
       "correctAnswer": "will have reached",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "By the time + Present → Future Perfect.",
-      "sentence": "By the time you wake up, I ___ the airport."
+      "sentence": "By the time you wake up, I ___ the airport.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q281",
@@ -6113,7 +6210,8 @@
       "correctAnswer": "sent",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Вопрос к подлежащему в Past Simple (без did).",
-      "sentence": "Who ___ you that email yesterday afternoon?"
+      "sentence": "Who ___ you that email yesterday afternoon?",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q282",
@@ -6136,7 +6234,8 @@
       "correctAnswer": "will incorporate",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Обещание → will.",
-      "sentence": "I promise I ___ your feedback before sending the draft."
+      "sentence": "I promise I ___ your feedback before sending the draft.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q283",
@@ -6159,7 +6258,8 @@
       "correctAnswer": "had",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "until last summer → Past Perfect.",
-      "sentence": "She ___ never flown internationally until last summer."
+      "sentence": "She ___ never flown internationally until last summer.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q284",
@@ -6182,7 +6282,8 @@
       "correctAnswer": "have been working",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "since + длительный процесс → Present Perfect Continuous.",
-      "sentence": "We ___ on this proposal since early February."
+      "sentence": "We ___ on this proposal since early February.",
+      "ruleId": "en-present-perfect-continuous"
     },
     {
       "id": "en-q285",
@@ -6205,7 +6306,8 @@
       "correctAnswer": "have risen",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "over the past decade → Present Perfect.",
-      "sentence": "The prices of laptops ___ steadily over the past decade."
+      "sentence": "The prices of laptops ___ steadily over the past decade.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q286",
@@ -6228,7 +6330,8 @@
       "correctAnswer": "became",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Завершенный период прошлого → Past Simple.",
-      "sentence": "During the 1990s, personal computers ___ rapidly affordable."
+      "sentence": "During the 1990s, personal computers ___ rapidly affordable.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q287",
@@ -6249,7 +6352,8 @@
       "correctAnswer": "am planning",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Текущий план → am planning.",
-      "sentence": "I ___ to finish this course by the end of March."
+      "sentence": "I ___ to finish this course by the end of March.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q288",
@@ -6270,7 +6374,8 @@
       "correctAnswer": "loses",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Повторяющийся факт → Present Simple.",
-      "sentence": "He always ___ his keys right before important meetings."
+      "sentence": "He always ___ his keys right before important meetings.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q289",
@@ -6293,7 +6398,8 @@
       "correctAnswer": "has been acting up",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "all day (пока продолжается) → Pres. Perf. Cont.",
-      "sentence": "The printer ___ all day; maybe the network queue is stuck."
+      "sentence": "The printer ___ all day; maybe the network queue is stuck.",
+      "ruleId": "en-present-perfect-continuous"
     },
     {
       "id": "en-q290",
@@ -6316,7 +6422,8 @@
       "correctAnswer": "sign",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "После once в значении будущего → Present Simple.",
-      "sentence": "Once you ___ the contract, access unlocks automatically."
+      "sentence": "Once you ___ the contract, access unlocks automatically.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q291",
@@ -6337,7 +6444,8 @@
       "correctAnswer": "hasn't reached",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Маркер yet → Present Perfect.",
-      "sentence": "The committee ___ a decision yet, so talks continue."
+      "sentence": "The committee ___ a decision yet, so talks continue.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q292",
@@ -6360,7 +6468,8 @@
       "correctAnswer": "had warned us",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Сожаление о прошлом после If only → Past Perfect.",
-      "sentence": "If only he ___ earlier about the server migration!"
+      "sentence": "If only he ___ earlier about the server migration!",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q293",
@@ -6383,7 +6492,8 @@
       "correctAnswer": "have been repairing",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "since April → Present Perfect Continuous.",
-      "sentence": "They ___ the bridge since April, and traffic is slow."
+      "sentence": "They ___ the bridge since April, and traffic is slow.",
+      "ruleId": "en-present-perfect-continuous"
     },
     {
       "id": "en-q294",
@@ -6406,7 +6516,8 @@
       "correctAnswer": "had taken",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Действие произошло до turn around.",
-      "sentence": "When I turned around, someone ___ my notebook."
+      "sentence": "When I turned around, someone ___ my notebook.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q295",
@@ -6427,7 +6538,8 @@
       "correctAnswer": "is riding",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Look! → действие происходит прямо сейчас.",
-      "sentence": "Look! That cyclist ___ straight into the puddle."
+      "sentence": "Look! That cyclist ___ straight into the puddle.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q296",
@@ -6450,7 +6562,8 @@
       "correctAnswer": "have had",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Период не завершен (only 11 am) → Present Perfect.",
-      "sentence": "We ___ three meetings already, and it's only 11 am."
+      "sentence": "We ___ three meetings already, and it's only 11 am.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q297",
@@ -6473,7 +6586,8 @@
       "correctAnswer": "had just landed",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Предпрошедшее действие → Past Perfect.",
-      "sentence": "The flight ___ in Lisbon when we heard the announcement."
+      "sentence": "The flight ___ in Lisbon when we heard the announcement.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q298",
@@ -6496,7 +6610,8 @@
       "correctAnswer": "will be reviewing",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Конкретный момент в будущем → Future Continuous.",
-      "sentence": "Tomorrow at 10, the board ___ our quarterly figures."
+      "sentence": "Tomorrow at 10, the board ___ our quarterly figures.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q299",
@@ -6519,7 +6634,8 @@
       "correctAnswer": "has dropped",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Since the merger → Present Perfect.",
-      "sentence": "Since the merger, staff turnover ___ noticeably."
+      "sentence": "Since the merger, staff turnover ___ noticeably.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q300",
@@ -6540,7 +6656,8 @@
       "correctAnswer": "don't",
       "hint": "Check time markers and aspect (Simple / Continuous / Perfect).",
       "explanation": "Present Simple отрицание с know.",
-      "sentence": "I ___ know her email, let me check my notes."
+      "sentence": "I ___ know her email, let me check my notes.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q301",
@@ -6557,7 +6674,8 @@
       "sentence": "By Friday, I ___ (finish) all three practice essays.",
       "correctAnswer": "will have finished",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Future Perfect."
+      "explanation": "Future Perfect.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q302",
@@ -6574,7 +6692,8 @@
       "sentence": "She has ___ (teach) academic writing for ten years.",
       "correctAnswer": "taught",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Present Perfect: teach → taught."
+      "explanation": "Present Perfect: teach → taught.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q303",
@@ -6589,7 +6708,8 @@
       "sentence": "They ___ (be) in Dublin since last September.",
       "correctAnswer": "have been",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Present Perfect с since."
+      "explanation": "Present Perfect с since.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q304",
@@ -6604,7 +6724,8 @@
       "sentence": "When he called, I ___ (drive) home through heavy fog.",
       "correctAnswer": "was driving",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Past Continuous."
+      "explanation": "Past Continuous.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q305",
@@ -6621,7 +6742,8 @@
       "sentence": "We had never ___ (see) such intense demand before.",
       "correctAnswer": "seen",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Past Perfect: see → seen."
+      "explanation": "Past Perfect: see → seen.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q306",
@@ -6636,7 +6758,8 @@
       "sentence": "Right now, the engineers ___ (test) the backup generator.",
       "correctAnswer": "are testing",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Right now → Pres. Cont."
+      "explanation": "Right now → Pres. Cont.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q307",
@@ -6651,7 +6774,8 @@
       "sentence": "He usually ___ (take) the 7:40 express train.",
       "correctAnswer": "takes",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "3rd person singular Present Simple."
+      "explanation": "3rd person singular Present Simple.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q308",
@@ -6666,7 +6790,8 @@
       "sentence": "Yesterday, the board ___ (approve) the expansion plan.",
       "correctAnswer": "approved",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Past Simple с yesterday."
+      "explanation": "Past Simple с yesterday.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q309",
@@ -6681,7 +6806,8 @@
       "sentence": "How long have you been ___ (learn) German?",
       "correctAnswer": "learning",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Pres. Perf. Cont.: V-ing."
+      "explanation": "Pres. Perf. Cont.: V-ing.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q310",
@@ -6698,7 +6824,8 @@
       "sentence": "If I had studied harder, I ___ (pass) easily.",
       "correctAnswer": "would have passed",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Type 3 conditional."
+      "explanation": "Type 3 conditional.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q311",
@@ -6715,7 +6842,8 @@
       "sentence": "If she spoke Spanish, she ___ (apply) for that role.",
       "correctAnswer": "would apply",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Type 2 conditional."
+      "explanation": "Type 2 conditional.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q312",
@@ -6730,7 +6858,8 @@
       "sentence": "The stadium ___ (build) in 2016 for the championship.",
       "correctAnswer": "was built",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Past Simple Passive."
+      "explanation": "Past Simple Passive.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q313",
@@ -6747,7 +6876,8 @@
       "sentence": "Hundreds of trees have been ___ (plant) along the canal.",
       "correctAnswer": "planted",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Present Perfect Passive."
+      "explanation": "Present Perfect Passive.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q314",
@@ -6764,7 +6894,8 @@
       "sentence": "This bridge is currently being ___ (renovate).",
       "correctAnswer": "renovated",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Present Continuous Passive."
+      "explanation": "Present Continuous Passive.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q315",
@@ -6781,7 +6912,8 @@
       "sentence": "She told me she ___ (never visit) Rome before.",
       "correctAnswer": "had never visited",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Reported speech backshift."
+      "explanation": "Reported speech backshift.",
+      "ruleId": "en-reported-speech"
     },
     {
       "id": "en-q316",
@@ -6798,7 +6930,8 @@
       "sentence": "I wish I ___ (have) more time to revise today.",
       "correctAnswer": "had",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Wish about present → Past Simple."
+      "explanation": "Wish about present → Past Simple.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q317",
@@ -6815,7 +6948,8 @@
       "sentence": "It's time we ___ (leave) for the station.",
       "correctAnswer": "left",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "It's time + Past Simple."
+      "explanation": "It's time + Past Simple.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q318",
@@ -6835,7 +6969,8 @@
       "explanation": "once + Present Simple.",
       "acceptedAnswers": [
         "has left"
-      ]
+      ],
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q319",
@@ -6850,7 +6985,8 @@
       "sentence": "While we ___ (wait), the flight was rescheduled.",
       "correctAnswer": "were waiting",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Past Continuous."
+      "explanation": "Past Continuous.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q320",
@@ -6865,7 +7001,8 @@
       "sentence": "Has the parcel ___ (arrive) yet?",
       "correctAnswer": "arrived",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Present Perfect with yet."
+      "explanation": "Present Perfect with yet.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q321",
@@ -6880,7 +7017,8 @@
       "sentence": "He had already ___ (leave) when I reached the lobby.",
       "correctAnswer": "left",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Past Perfect: leave → left."
+      "explanation": "Past Perfect: leave → left.",
+      "ruleId": "en-past-perfect"
     },
     {
       "id": "en-q322",
@@ -6895,7 +7033,8 @@
       "sentence": "The lecture ___ (start) at 9 am sharp every Tuesday.",
       "correctAnswer": "starts",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Schedule → Present Simple."
+      "explanation": "Schedule → Present Simple.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q323",
@@ -6912,7 +7051,8 @@
       "sentence": "At midnight, the team ___ (still work) on the launch.",
       "correctAnswer": "was still working",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Past Continuous."
+      "explanation": "Past Continuous.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q324",
@@ -6929,7 +7069,8 @@
       "sentence": "I'm not used to ___ (speak) in front of huge crowds.",
       "correctAnswer": "speaking",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "be used to + V-ing."
+      "explanation": "be used to + V-ing.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q325",
@@ -6944,7 +7085,8 @@
       "sentence": "She used to ___ (play) chess every Friday evening.",
       "correctAnswer": "play",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "used to + bare infinitive."
+      "explanation": "used to + bare infinitive.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q326",
@@ -6959,7 +7101,8 @@
       "sentence": "Before 2020, remote hiring ___ (be) far less common.",
       "correctAnswer": "was",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Past Simple."
+      "explanation": "Past Simple.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q327",
@@ -6976,7 +7119,8 @@
       "sentence": "The report must be ___ (submit) by noon.",
       "correctAnswer": "submitted",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Modal passive: be + V3."
+      "explanation": "Modal passive: be + V3.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q328",
@@ -6993,7 +7137,8 @@
       "sentence": "Have you ever ___ (consider) switching careers?",
       "correctAnswer": "considered",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Present Perfect experience."
+      "explanation": "Present Perfect experience.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q329",
@@ -7013,7 +7158,8 @@
       "explanation": "Future Perfect Continuous.",
       "acceptedAnswers": [
         "will have lived"
-      ]
+      ],
+      "ruleId": "en-present-perfect-continuous"
     },
     {
       "id": "en-q330",
@@ -7030,7 +7176,8 @@
       "sentence": "He denies ___ (break) the lab protocol.",
       "correctAnswer": "breaking",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "deny + V-ing."
+      "explanation": "deny + V-ing.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q331",
@@ -7045,7 +7192,8 @@
       "sentence": "She promised ___ (send) the transcript tonight.",
       "correctAnswer": "to send",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "promise + to V1."
+      "explanation": "promise + to V1.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q332",
@@ -7062,7 +7210,8 @@
       "sentence": "They avoided ___ (mention) the budget overrun.",
       "correctAnswer": "mentioning",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "avoid + V-ing."
+      "explanation": "avoid + V-ing.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q333",
@@ -7077,7 +7226,8 @@
       "sentence": "He can't afford ___ (rent) a flat in Zone 1.",
       "correctAnswer": "to rent",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "afford + to V1."
+      "explanation": "afford + to V1.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q334",
@@ -7094,7 +7244,8 @@
       "sentence": "I'm looking forward to ___ (meet) the new cohort.",
       "correctAnswer": "meeting",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "look forward to + V-ing."
+      "explanation": "look forward to + V-ing.",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q335",
@@ -7111,7 +7262,8 @@
       "sentence": "We stopped ___ (buy) water halfway up the trail.",
       "correctAnswer": "to buy",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "stop + to V1 (цель остановки)."
+      "explanation": "stop + to V1 (цель остановки).",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q336",
@@ -7126,7 +7278,8 @@
       "sentence": "He stopped ___ (smoke) three years ago.",
       "correctAnswer": "smoking",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "stop + V-ing (бросил привычку)."
+      "explanation": "stop + V-ing (бросил привычку).",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q337",
@@ -7141,7 +7294,8 @@
       "sentence": "Please remember ___ (attach) the PDF.",
       "correctAnswer": "to attach",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "remember + to V1 (не забудь)."
+      "explanation": "remember + to V1 (не забудь).",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q338",
@@ -7158,7 +7312,8 @@
       "sentence": "I clearly remember ___ (lock) the front door.",
       "correctAnswer": "locking",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "remember + V-ing (помню факт)."
+      "explanation": "remember + V-ing (помню факт).",
+      "ruleId": "en-present-simple-continuous"
     },
     {
       "id": "en-q339",
@@ -7175,7 +7330,8 @@
       "sentence": "No sooner had I sat down ___ the buzzer rang.",
       "correctAnswer": "than",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "No sooner ... than."
+      "explanation": "No sooner ... than.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q340",
@@ -7192,7 +7348,8 @@
       "sentence": "Hardly had the snow stopped ___ commuters flooded the roads.",
       "correctAnswer": "when",
       "hint": "Pay attention to tense, voice, and gerund/infinitive rules.",
-      "explanation": "Hardly ... when."
+      "explanation": "Hardly ... when.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q341",
@@ -7213,7 +7370,8 @@
       "correctAnswer": "an",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "hour starts with a vowel sound → an.",
-      "sentence": "It takes ___ hour to reach the terminal during rush hour."
+      "sentence": "It takes ___ hour to reach the terminal during rush hour.",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q342",
@@ -7234,7 +7392,8 @@
       "correctAnswer": "a",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "university starts with /j/ consonant sound → a.",
-      "sentence": "She holds a degree from ___ university in Edinburgh."
+      "sentence": "She holds a degree from ___ university in Edinburgh.",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q343",
@@ -7257,7 +7416,8 @@
       "correctAnswer": "Ø",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Abstract uncountable noun in general sense → Ø.",
-      "sentence": "___ honesty is essential when leading distributed teams."
+      "sentence": "___ honesty is essential when leading distributed teams.",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q344",
@@ -7278,7 +7438,8 @@
       "correctAnswer": "The",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Rivers and unique natural regions take the.",
-      "sentence": "___ Amazon rainforest plays a vital role in climate regulation."
+      "sentence": "___ Amazon rainforest plays a vital role in climate regulation.",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q345",
@@ -7301,7 +7462,8 @@
       "correctAnswer": "Ø",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Unique title/role after appoint → often Ø.",
-      "sentence": "He was appointed ___ head of analytics last autumn."
+      "sentence": "He was appointed ___ head of analytics last autumn.",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q346",
@@ -7322,7 +7484,8 @@
       "correctAnswer": "a",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "First mention, non-specific → a.",
-      "sentence": "Is there ___ pharmacy open around here after midnight?"
+      "sentence": "Is there ___ pharmacy open around here after midnight?",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q347",
@@ -7345,7 +7508,8 @@
       "correctAnswer": "The",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Double comparative: The + comp., the + comp.",
-      "sentence": "___ harder you practice, the more confident you sound."
+      "sentence": "___ harder you practice, the more confident you sound.",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q348",
@@ -7366,7 +7530,8 @@
       "correctAnswer": "Ø",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "advice is uncountable → no indefinite article.",
-      "sentence": "She gave me ___ very practical advice before the interview."
+      "sentence": "She gave me ___ very practical advice before the interview.",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q349",
@@ -7389,7 +7554,8 @@
       "correctAnswer": "had signed",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Backshift: signed → had signed.",
-      "sentence": "He told me he ___ the contract the previous day."
+      "sentence": "He told me he ___ the contract the previous day.",
+      "ruleId": "en-reported-speech"
     },
     {
       "id": "en-q350",
@@ -7456,7 +7622,8 @@
       "correctAnswer": "for",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "apologize for + V-ing.",
-      "sentence": "He apologized ___ interrupting the keynote speaker."
+      "sentence": "He apologized ___ interrupting the keynote speaker.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q353",
@@ -7479,7 +7646,8 @@
       "correctAnswer": "of",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "accuse someone of + V-ing.",
-      "sentence": "They accused the vendor ___ inflating the invoice."
+      "sentence": "They accused the vendor ___ inflating the invoice.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q354",
@@ -7502,7 +7670,8 @@
       "correctAnswer": "against",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "warn against + V-ing.",
-      "sentence": "She warned me ___ leaving my laptop unattended."
+      "sentence": "She warned me ___ leaving my laptop unattended.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q355",
@@ -7523,7 +7692,8 @@
       "correctAnswer": "who",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Non-defining clause for a person → who (not that).",
-      "sentence": "My brother, ___ lives in Tokyo, speaks fluent Japanese."
+      "sentence": "My brother, ___ lives in Tokyo, speaks fluent Japanese.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q356",
@@ -7546,7 +7716,8 @@
       "correctAnswer": "where",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Place inside non-defining clause → where.",
-      "sentence": "Zurich, ___ we attended the summit, is remarkably efficient."
+      "sentence": "Zurich, ___ we attended the summit, is remarkably efficient.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q357",
@@ -7569,7 +7740,8 @@
       "correctAnswer": "whose",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Possession → whose.",
-      "sentence": "That's the startup ___ software automates payroll."
+      "sentence": "That's the startup ___ software automates payroll.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q358",
@@ -7592,7 +7764,8 @@
       "correctAnswer": "whom",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "After preposition for a person → whom.",
-      "sentence": "The economist with ___ I collaborated published a book."
+      "sentence": "The economist with ___ I collaborated published a book.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q359",
@@ -7659,7 +7832,8 @@
       "correctAnswer": "open",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "make someone + bare infinitive.",
-      "sentence": "They made every passenger ___ their luggage."
+      "sentence": "They made every passenger ___ their luggage.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q362",
@@ -7680,7 +7854,8 @@
       "correctAnswer": "to carry",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "be allowed to + V1.",
-      "sentence": "Passengers aren't allowed ___ liquids over 100 ml."
+      "sentence": "Passengers aren't allowed ___ liquids over 100 ml.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q363",
@@ -7726,7 +7901,8 @@
       "correctAnswer": "might",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Possibility in the past → might have V3.",
-      "sentence": "He ___ have missed the bus; his desk is still empty."
+      "sentence": "He ___ have missed the bus; his desk is still empty.",
+      "ruleId": "en-modals-deduction"
     },
     {
       "id": "en-q365",
@@ -7749,7 +7925,8 @@
       "correctAnswer": "must",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Strong deduction about past → must have V3.",
-      "sentence": "She ___ have been thrilled to receive the scholarship!"
+      "sentence": "She ___ have been thrilled to receive the scholarship!",
+      "ruleId": "en-modals-deduction"
     },
     {
       "id": "en-q366",
@@ -7772,7 +7949,8 @@
       "correctAnswer": "needn't have",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Unnecessary past action → needn't have V3.",
-      "sentence": "You ___ brought an umbrella; the forecast is dry."
+      "sentence": "You ___ brought an umbrella; the forecast is dry.",
+      "ruleId": "en-modals-deduction"
     },
     {
       "id": "en-q367",
@@ -7864,7 +8042,8 @@
       "correctAnswer": "but also",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Not only ... but also.",
-      "sentence": "Not only the script ___ the lighting impressed critics."
+      "sentence": "Not only the script ___ the lighting impressed critics.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q371",
@@ -7887,7 +8066,8 @@
       "correctAnswer": "did",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Negative inversion in Past Simple → did.",
-      "sentence": "Little ___ she suspect that the email was a scam."
+      "sentence": "Little ___ she suspect that the email was a scam.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q372",
@@ -7933,7 +8113,8 @@
       "correctAnswer": "has",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Rarely + Present Perfect Passive inversion.",
-      "sentence": "Rarely ___ such low turnout been recorded."
+      "sentence": "Rarely ___ such low turnout been recorded.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q374",
@@ -8069,7 +8250,8 @@
       "correctAnswer": "Despite",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Despite + V-ing.",
-      "sentence": "___ being exhausted, he finished grading every paper."
+      "sentence": "___ being exhausted, he finished grading every paper.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q380",
@@ -8092,7 +8274,8 @@
       "correctAnswer": "Whereas",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Formal contrast between two clauses: Although/Whereas; here Whereas fits best vs prepositions.",
-      "sentence": "___ the deadline was tight, quality remained high."
+      "sentence": "___ the deadline was tight, quality remained high.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q381",
@@ -8184,7 +8367,8 @@
       "correctAnswer": "owing to",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "owing to + noun phrase.",
-      "sentence": "The train was delayed ___ severe track flooding."
+      "sentence": "The train was delayed ___ severe track flooding.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q385",
@@ -8274,7 +8458,8 @@
       "correctAnswer": "owned",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "as though + Past Simple (unreal present).",
-      "sentence": "He acts as though he ___ the entire department."
+      "sentence": "He acts as though he ___ the entire department.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q389",
@@ -8297,7 +8482,8 @@
       "correctAnswer": "Viewed",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Passive participle clause → Viewed.",
-      "sentence": "___ from the surface, the island appears uninhabited."
+      "sentence": "___ from the surface, the island appears uninhabited.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q390",
@@ -8320,7 +8506,8 @@
       "correctAnswer": "Having",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Active perfect participle → Having noticed.",
-      "sentence": "___ noticed the typo, she corrected it immediately."
+      "sentence": "___ noticed the typo, she corrected it immediately.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q391",
@@ -8343,7 +8530,8 @@
       "correctAnswer": "checking",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "insist on + V-ing.",
-      "sentence": "She insisted on ___ every receipt personally."
+      "sentence": "She insisted on ___ every receipt personally.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q392",
@@ -8366,7 +8554,8 @@
       "correctAnswer": "cutting",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "succeed in + V-ing.",
-      "sentence": "They succeeded in ___ emissions by 18 percent."
+      "sentence": "They succeeded in ___ emissions by 18 percent.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q393",
@@ -8387,7 +8576,8 @@
       "correctAnswer": "listening",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "tired of + V-ing.",
-      "sentence": "I'm tired of ___ to the same complaint daily."
+      "sentence": "I'm tired of ___ to the same complaint daily.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q394",
@@ -8410,7 +8600,8 @@
       "correctAnswer": "delivering",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "capable of + V-ing.",
-      "sentence": "He's capable of ___ under extreme deadlines."
+      "sentence": "He's capable of ___ under extreme deadlines.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q395",
@@ -8433,7 +8624,8 @@
       "correctAnswer": "arguing",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "It's no use + V-ing.",
-      "sentence": "It's no use ___ over decisions already made."
+      "sentence": "It's no use ___ over decisions already made.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q396",
@@ -8456,7 +8648,8 @@
       "correctAnswer": "postponing",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "no point in + V-ing.",
-      "sentence": "There's no point in ___ the meeting further."
+      "sentence": "There's no point in ___ the meeting further.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q397",
@@ -8479,7 +8672,8 @@
       "correctAnswer": "your",
       "hint": "Check articles, clause structure, or verb pattern.",
       "explanation": "Formal gerund possessive: appreciate your V-ing.",
-      "sentence": "I'd appreciate ___ confirming your attendance."
+      "sentence": "I'd appreciate ___ confirming your attendance.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q398",
@@ -8561,7 +8755,8 @@
       "sentence": "He said he ___ (will) join the call later.",
       "correctAnswer": "would",
       "hint": "Check prepositions, agreement, or clause pattern.",
-      "explanation": "will → would in reported speech."
+      "explanation": "will → would in reported speech.",
+      "ruleId": "en-reported-speech"
     },
     {
       "id": "en-q402",
@@ -8594,7 +8789,8 @@
       "sentence": "The book ___ (чей) cover is torn belongs to Sam.",
       "correctAnswer": "whose",
       "hint": "Check prepositions, agreement, or clause pattern.",
-      "explanation": "Possessive relative pronoun."
+      "explanation": "Possessive relative pronoun.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q404",
@@ -8742,7 +8938,8 @@
       "sentence": "They canceled the hike ___ to heavy lightning.",
       "correctAnswer": "due",
       "hint": "Check prepositions, agreement, or clause pattern.",
-      "explanation": "due to + noun phrase."
+      "explanation": "due to + noun phrase.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q413",
@@ -8774,7 +8971,8 @@
       "sentence": "It's high time you ___ (start) revising.",
       "correctAnswer": "started",
       "hint": "Check prepositions, agreement, or clause pattern.",
-      "explanation": "It's high time + Past Simple."
+      "explanation": "It's high time + Past Simple.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q415",
@@ -8861,7 +9059,8 @@
       "sentence": "He denied ___ (take) the confidential file.",
       "correctAnswer": "taking",
       "hint": "Check prepositions, agreement, or clause pattern.",
-      "explanation": "deny + V-ing."
+      "explanation": "deny + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q420",
@@ -8953,7 +9152,8 @@
       "sentence": "We are interested ___ partnering long term.",
       "correctAnswer": "in",
       "hint": "Check prepositions, agreement, or clause pattern.",
-      "explanation": "interested in + V-ing."
+      "explanation": "interested in + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q426",
@@ -8983,7 +9183,8 @@
       "sentence": "That result is completely different ___ last year's.",
       "correctAnswer": "from",
       "hint": "Check prepositions, agreement, or clause pattern.",
-      "explanation": "different from."
+      "explanation": "different from.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q428",
@@ -12778,7 +12979,8 @@
         "an"
       ],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "honest starts with a vowel sound → an honest."
+      "explanation": "honest starts with a vowel sound → an honest.",
+      "ruleId": "en-articles"
     },
     {
       "id": "en-q602",
@@ -12834,7 +13036,8 @@
       "correctAnswer": "which",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "Non-defining relative clause cannot use that."
+      "explanation": "Non-defining relative clause cannot use that.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q605",
@@ -12870,7 +13073,8 @@
       "correctAnswer": "eating",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "Quit a habit → stop + V-ing."
+      "explanation": "Quit a habit → stop + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q607",
@@ -12886,7 +13090,8 @@
       "correctAnswer": "to lock",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "Future obligation → forget + to V1."
+      "explanation": "Future obligation → forget + to V1.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q608",
@@ -12904,7 +13109,8 @@
         "to seeing"
       ],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "look forward to + V-ing."
+      "explanation": "look forward to + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q609",
@@ -12940,7 +13146,8 @@
       "correctAnswer": "rewrite",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "make someone + bare infinitive."
+      "explanation": "make someone + bare infinitive.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q611",
@@ -12958,7 +13165,8 @@
       "correctAnswer": "leave",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "had better + bare infinitive."
+      "explanation": "had better + bare infinitive.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q612",
@@ -13012,7 +13220,8 @@
       "correctAnswer": "preparing",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "spend time + V-ing."
+      "explanation": "spend time + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q615",
@@ -13086,7 +13295,8 @@
       "correctAnswer": "visited",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "With ago, use Past Simple."
+      "explanation": "With ago, use Past Simple.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q619",
@@ -13104,7 +13314,8 @@
         "have worked"
       ],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "With since, use Present Perfect."
+      "explanation": "With since, use Present Perfect.",
+      "ruleId": "en-present-perfect-continuous"
     },
     {
       "id": "en-q620",
@@ -13120,7 +13331,8 @@
       "correctAnswer": "calls",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "Zero/First conditional if-clause takes Present Simple."
+      "explanation": "Zero/First conditional if-clause takes Present Simple.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q621",
@@ -13160,7 +13372,8 @@
         "didn't mention"
       ],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "would rather + different subject → Past Simple."
+      "explanation": "would rather + different subject → Past Simple.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q623",
@@ -13178,7 +13391,8 @@
       "correctAnswer": "went",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "It's time + Past Simple."
+      "explanation": "It's time + Past Simple.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q624",
@@ -13196,7 +13410,8 @@
       "correctAnswer": "could",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "Wish about present ability → could."
+      "explanation": "Wish about present ability → could.",
+      "ruleId": "en-modals-deduction"
     },
     {
       "id": "en-q625",
@@ -13338,7 +13553,8 @@
       "correctAnswer": "didn't they",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "Tag question matches Past Simple verb brought."
+      "explanation": "Tag question matches Past Simple verb brought.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q633",
@@ -13392,7 +13608,8 @@
       "correctAnswer": "for managing",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "responsible for + V-ing."
+      "explanation": "responsible for + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q636",
@@ -13496,7 +13713,8 @@
       "correctAnswer": "from raising",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "prevent from + V-ing."
+      "explanation": "prevent from + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q642",
@@ -13514,7 +13732,8 @@
       "correctAnswer": "in negotiating",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "succeed in + V-ing."
+      "explanation": "succeed in + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q643",
@@ -13590,7 +13809,8 @@
         "seeing"
       ],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "deny + V-ing."
+      "explanation": "deny + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q647",
@@ -13608,7 +13828,8 @@
       "correctAnswer": "living",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "be used to + V-ing."
+      "explanation": "be used to + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q648",
@@ -13626,7 +13847,8 @@
       "correctAnswer": "than",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "No sooner ... than."
+      "explanation": "No sooner ... than.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q649",
@@ -13660,7 +13882,8 @@
       "correctAnswer": "fewer",
       "acceptedAnswers": [],
       "hint": "Look for tense, preposition, uncountable noun, or verb pattern traps.",
-      "explanation": "colleagues is countable → fewer."
+      "explanation": "colleagues is countable → fewer.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q651",
@@ -13684,7 +13907,8 @@
       ],
       "correctAnswer": "She has been living in Dublin since 2020.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Present Perfect Continuous."
+      "explanation": "Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
     },
     {
       "id": "en-q652",
@@ -13707,7 +13931,8 @@
       ],
       "correctAnswer": "We are meeting the architect next Tuesday.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Future arrangement."
+      "explanation": "Future arrangement.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q653",
@@ -13733,7 +13958,8 @@
       ],
       "correctAnswer": "Could you tell me where the exit is?",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Indirect question word order."
+      "explanation": "Indirect question word order.",
+      "ruleId": "en-relative-clauses"
     },
     {
       "id": "en-q654",
@@ -13783,7 +14009,8 @@
       ],
       "correctAnswer": "I am not used to working nights.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "be used to + V-ing."
+      "explanation": "be used to + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q656",
@@ -13907,7 +14134,8 @@
       ],
       "correctAnswer": "By 2029, the line will have opened.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Future Perfect."
+      "explanation": "Future Perfect.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q661",
@@ -13932,7 +14160,8 @@
       ],
       "correctAnswer": "This time tomorrow, we will be landing.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Future Continuous."
+      "explanation": "Future Continuous.",
+      "ruleId": "en-future-forms"
     },
     {
       "id": "en-q662",
@@ -14034,7 +14263,8 @@
       ],
       "correctAnswer": "Hardly ever does she miss a deadline.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Negative inversion."
+      "explanation": "Negative inversion.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q666",
@@ -14059,7 +14289,8 @@
       ],
       "correctAnswer": "Only when tested did the flaw appear.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Inversion after Only when."
+      "explanation": "Inversion after Only when.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q667",
@@ -14084,7 +14315,8 @@
       ],
       "correctAnswer": "On no account must files be deleted.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Strong negative inversion."
+      "explanation": "Strong negative inversion.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q668",
@@ -14109,7 +14341,8 @@
       ],
       "correctAnswer": "In no way was the outcome guaranteed.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Negative inversion."
+      "explanation": "Negative inversion.",
+      "ruleId": "en-negative-inversion"
     },
     {
       "id": "en-q669",
@@ -14134,7 +14367,8 @@
       ],
       "correctAnswer": "Not a single complaint was filed yesterday.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Formal passive."
+      "explanation": "Formal passive.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q670",
@@ -14159,7 +14393,8 @@
       ],
       "correctAnswer": "What surprised everyone was his calm tone.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Wh-cleft sentence."
+      "explanation": "Wh-cleft sentence.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q671",
@@ -14184,7 +14419,8 @@
       ],
       "correctAnswer": "It was after midnight that they agreed.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "It-cleft sentence."
+      "explanation": "It-cleft sentence.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q672",
@@ -14209,7 +14445,8 @@
       ],
       "correctAnswer": "Never have rents risen quite so fast.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Never inversion."
+      "explanation": "Never inversion.",
+      "ruleId": "en-present-perfect"
     },
     {
       "id": "en-q673",
@@ -14286,7 +14523,8 @@
       ],
       "correctAnswer": "Not only did sales grow, costs also fell.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Not only inversion."
+      "explanation": "Not only inversion.",
+      "ruleId": "en-past-simple"
     },
     {
       "id": "en-q676",
@@ -14311,7 +14549,8 @@
       ],
       "correctAnswer": "Viewed objectively, the trial was a success.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Participle clause."
+      "explanation": "Participle clause.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q677",
@@ -14337,7 +14576,8 @@
       ],
       "correctAnswer": "Having read the brief, he posed two questions.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Perfect participle clause."
+      "explanation": "Perfect participle clause.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q678",
@@ -14362,7 +14602,8 @@
       ],
       "correctAnswer": "Being new here, she asked for directions.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Present participle clause."
+      "explanation": "Present participle clause.",
+      "ruleId": "en-cleft-participle-clauses"
     },
     {
       "id": "en-q679",
@@ -14412,7 +14653,8 @@
       ],
       "correctAnswer": "Despite having doubts, they backed the plan.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Despite + gerund."
+      "explanation": "Despite + gerund.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q681",
@@ -14437,7 +14679,8 @@
       ],
       "correctAnswer": "She put off answering until Monday morning.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Phrasal verb + gerund."
+      "explanation": "Phrasal verb + gerund.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q682",
@@ -14537,7 +14780,8 @@
       ],
       "correctAnswer": "I can't help wondering what happens next.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "can't help + V-ing."
+      "explanation": "can't help + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q686",
@@ -14562,7 +14806,8 @@
       ],
       "correctAnswer": "It is worth checking every single source.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "be worth + V-ing."
+      "explanation": "be worth + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q687",
@@ -14587,7 +14832,8 @@
       ],
       "correctAnswer": "There is no point in rushing this.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "no point in + V-ing."
+      "explanation": "no point in + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q688",
@@ -14612,7 +14858,8 @@
       ],
       "correctAnswer": "She insisted on reviewing the final proof.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "insist on + V-ing."
+      "explanation": "insist on + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q689",
@@ -14637,7 +14884,8 @@
       ],
       "correctAnswer": "He apologized for causing any inconvenience today.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "apologize for + V-ing."
+      "explanation": "apologize for + V-ing.",
+      "ruleId": "en-gerund-infinitive"
     },
     {
       "id": "en-q690",
@@ -14662,7 +14910,8 @@
       ],
       "correctAnswer": "They are accused of delaying public data.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Passive + of + V-ing."
+      "explanation": "Passive + of + V-ing.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q691",
@@ -14710,7 +14959,8 @@
       ],
       "correctAnswer": "The report is rumored to be incomplete.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Passive reporting."
+      "explanation": "Passive reporting.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q693",
@@ -14735,7 +14985,8 @@
       ],
       "correctAnswer": "He is thought to have moved abroad.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Passive reporting past."
+      "explanation": "Passive reporting past.",
+      "ruleId": "en-passive-voice"
     },
     {
       "id": "en-q694",
@@ -14858,7 +15109,8 @@
       ],
       "correctAnswer": "Had we known, we would have prepared.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
-      "explanation": "Inverted Type 3."
+      "explanation": "Inverted Type 3.",
+      "ruleId": "en-conditionals-2-3"
     },
     {
       "id": "en-q699",
@@ -14910,6 +15162,1266 @@
       "correctAnswer": "Such was the demand that stock vanished.",
       "hint": "Watch inversion, participle clauses, and verb patterns.",
       "explanation": "Such inversion."
+    },
+    {
+      "id": "en-topic-001",
+      "language": "EN",
+      "trackIds": [
+        "ielts"
+      ],
+      "level": "A2",
+      "category": "Tenses · Present",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "She usually ___ to work by bike, but today she is taking the tram.",
+      "options": [
+        "goes",
+        "is going",
+        "went",
+        "has gone"
+      ],
+      "correctAnswer": "goes",
+      "explanation": "Регулярная привычка с usually требует Present Simple.",
+      "ruleId": "en-present-simple-continuous"
+    },
+    {
+      "id": "en-topic-002",
+      "language": "EN",
+      "trackIds": [
+        "ielts"
+      ],
+      "level": "A2",
+      "category": "Tenses · Present",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "Look! It ___ heavily outside right now.",
+      "options": [
+        "is snowing",
+        "snows",
+        "snowed",
+        "has snowed"
+      ],
+      "correctAnswer": "is snowing",
+      "explanation": "Действие происходит прямо сейчас (Look! / right now) → Present Continuous.",
+      "ruleId": "en-present-simple-continuous"
+    },
+    {
+      "id": "en-topic-003",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Tenses · Present",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "I ___ what you mean, even though I disagree.",
+      "options": [
+        "understand",
+        "am understanding",
+        "understood",
+        "have been understanding"
+      ],
+      "correctAnswer": "understand",
+      "explanation": "Статический глагол understand не используется в Continuous.",
+      "ruleId": "en-present-simple-continuous"
+    },
+    {
+      "id": "en-topic-004",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Tenses · Present",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "Our team ___ on a new mobile layout this week.",
+      "options": [
+        "is working",
+        "works",
+        "worked",
+        "has worked"
+      ],
+      "correctAnswer": "is working",
+      "explanation": "Временный проект (this week) → Present Continuous.",
+      "ruleId": "en-present-simple-continuous"
+    },
+    {
+      "id": "en-topic-005",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Present Perfect Continuous",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "They ___ the archive software since early January.",
+      "options": [
+        "have been updating",
+        "updated",
+        "are updating",
+        "update"
+      ],
+      "correctAnswer": "have been updating",
+      "explanation": "Действие началось в прошлом и длится до сих пор (since) → Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
+    },
+    {
+      "id": "en-topic-006",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Present Perfect Continuous",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "Your eyes look tired. How long ___ at the screen?",
+      "options": [
+        "have you been staring",
+        "did you stare",
+        "are you staring",
+        "do you stare"
+      ],
+      "correctAnswer": "have you been staring",
+      "explanation": "Видимый результат длительного действия → Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
+    },
+    {
+      "id": "en-topic-007",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Present Perfect Continuous",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "She ___ German for three years before moving to Vienna.",
+      "options": [
+        "has been studying",
+        "is studying",
+        "studies",
+        "studied"
+      ],
+      "correctAnswer": "has been studying",
+      "explanation": "Акцент на длительности процесса с for → Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
+    },
+    {
+      "id": "en-topic-008",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Present Perfect Continuous",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "It ___ all morning, so the paths are muddy.",
+      "options": [
+        "has been raining",
+        "rains",
+        "rained",
+        "is going to rain"
+      ],
+      "correctAnswer": "has been raining",
+      "explanation": "Недавняя длительная причина видимого результата → Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
+    },
+    {
+      "id": "en-topic-009",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Present Perfect Continuous",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "We ___ to fix this sync issue for over two hours.",
+      "options": [
+        "have been trying",
+        "tried",
+        "try",
+        "will try"
+      ],
+      "correctAnswer": "have been trying",
+      "explanation": "Незавершённый процесс в течение двух часов → Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
+    },
+    {
+      "id": "en-topic-010",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Present Perfect Continuous",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "He ___ extra shifts lately to pay for his trip.",
+      "options": [
+        "has been working",
+        "works",
+        "worked",
+        "had worked"
+      ],
+      "correctAnswer": "has been working",
+      "explanation": "Маркер lately с акцентом на повторяющийся процесс → Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
+    },
+    {
+      "id": "en-topic-011",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Present Perfect Continuous",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "Scientists ___ Arctic ice thickness for decades.",
+      "options": [
+        "have been tracking",
+        "track",
+        "tracked",
+        "will track"
+      ],
+      "correctAnswer": "have been tracking",
+      "explanation": "Процесс, продолжающийся десятилетиями → Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
+    },
+    {
+      "id": "en-topic-012",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Present Perfect Continuous",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "I ___ for your call since noon.",
+      "options": [
+        "have been waiting",
+        "am waiting",
+        "waited",
+        "wait"
+      ],
+      "correctAnswer": "have been waiting",
+      "explanation": "С since noon нужен Present Perfect Continuous.",
+      "ruleId": "en-present-perfect-continuous"
+    },
+    {
+      "id": "en-topic-013",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Tenses · Past Perfect",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "By the time we reached the platform, the train ___.",
+      "options": [
+        "had left",
+        "left",
+        "has left",
+        "leaves"
+      ],
+      "correctAnswer": "had left",
+      "explanation": "Действие завершилось раньше другого действия в прошлом → Past Perfect.",
+      "ruleId": "en-past-perfect"
+    },
+    {
+      "id": "en-topic-014",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Tenses · Past Perfect",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "She realized she ___ her passport at home.",
+      "options": [
+        "had left",
+        "left",
+        "has left",
+        "was leaving"
+      ],
+      "correctAnswer": "had left",
+      "explanation": "Предшествующее событие до осознания в прошлом → Past Perfect.",
+      "ruleId": "en-past-perfect"
+    },
+    {
+      "id": "en-topic-015",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Tenses · Past Perfect",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "We couldn't enter because we ___ the tickets.",
+      "options": [
+        "had forgotten",
+        "forgot",
+        "have forgotten",
+        "forget"
+      ],
+      "correctAnswer": "had forgotten",
+      "explanation": "Причина в прошлом произошла раньше самого события → Past Perfect.",
+      "ruleId": "en-past-perfect"
+    },
+    {
+      "id": "en-topic-016",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Tenses · Past Perfect",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "He had never spoken French before he ___ to Lyon.",
+      "options": [
+        "moved",
+        "had moved",
+        "has moved",
+        "moves"
+      ],
+      "correctAnswer": "moved",
+      "explanation": "После before для более позднего действия в прошлом используется Past Simple.",
+      "ruleId": "en-past-perfect"
+    },
+    {
+      "id": "en-topic-017",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Past Perfect",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "After the team ___ the report, they presented the summary.",
+      "options": [
+        "had finalized",
+        "finalizes",
+        "has finalized",
+        "will finalize"
+      ],
+      "correctAnswer": "had finalized",
+      "explanation": "Предшествующее завершённое действие в прошлом → Past Perfect.",
+      "ruleId": "en-past-perfect"
+    },
+    {
+      "id": "en-topic-018",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Tenses · Past Perfect",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "When I opened the email, someone ___ already replied.",
+      "options": [
+        "had",
+        "has",
+        "was",
+        "did"
+      ],
+      "correctAnswer": "had",
+      "explanation": "Связка had already + V3 описывает более раннее прошлое.",
+      "ruleId": "en-past-perfect"
+    },
+    {
+      "id": "en-topic-019",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Tenses · Past Perfect",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "The garden was flooded because it ___ heavily overnight.",
+      "options": [
+        "had rained",
+        "rained",
+        "has rained",
+        "rains"
+      ],
+      "correctAnswer": "had rained",
+      "explanation": "Причина состояния в прошлом → Past Perfect.",
+      "ruleId": "en-past-perfect"
+    },
+    {
+      "id": "en-topic-020",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Tenses · Past Perfect",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "She ___ the book twice before watching the film.",
+      "options": [
+        "had read",
+        "has read",
+        "reads",
+        "will read"
+      ],
+      "correctAnswer": "had read",
+      "explanation": "Опыт до момента в прошлом → Past Perfect.",
+      "ruleId": "en-past-perfect"
+    },
+    {
+      "id": "en-topic-021",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Reported Speech",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант косвенной речи:",
+      "sentence": "He said that he ___ the draft the day before.",
+      "options": [
+        "had finished",
+        "finished",
+        "has finished",
+        "finishes"
+      ],
+      "correctAnswer": "had finished",
+      "explanation": "При согласовании времён Past Simple / Present Perfect переходит в Past Perfect.",
+      "ruleId": "en-reported-speech"
+    },
+    {
+      "id": "en-topic-022",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Reported Speech",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант косвенной речи:",
+      "sentence": "Anna told me she ___ to Berlin the following week.",
+      "options": [
+        "would travel",
+        "will travel",
+        "travels",
+        "is traveling"
+      ],
+      "correctAnswer": "would travel",
+      "explanation": "В косвенной речи will меняется на would.",
+      "ruleId": "en-reported-speech"
+    },
+    {
+      "id": "en-topic-023",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Reported Speech",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант косвенной речи:",
+      "sentence": "The guide asked us where we ___ from.",
+      "options": [
+        "came",
+        "do come",
+        "did come",
+        "are coming"
+      ],
+      "correctAnswer": "came",
+      "explanation": "В косвенном вопросе прямой порядок слов и сдвиг времени назад.",
+      "ruleId": "en-reported-speech"
+    },
+    {
+      "id": "en-topic-024",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Reported Speech",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант косвенной речи:",
+      "sentence": "She ___ me not to share the password.",
+      "options": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "correctAnswer": "told",
+      "explanation": "После tell сразу идёт дополнение (tell someone to do).",
+      "ruleId": "en-reported-speech"
+    },
+    {
+      "id": "en-topic-025",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Reported Speech",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант косвенной речи:",
+      "sentence": "Tom claimed he ___ never seen that file before.",
+      "options": [
+        "had",
+        "has",
+        "did",
+        "was"
+      ],
+      "correctAnswer": "had",
+      "explanation": "Present Perfect в прямой речи → Past Perfect в косвенной.",
+      "ruleId": "en-reported-speech"
+    },
+    {
+      "id": "en-topic-026",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Reported Speech",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант косвенной речи:",
+      "sentence": "They wondered whether the bus ___ on time.",
+      "options": [
+        "would arrive",
+        "will arrive",
+        "arrives",
+        "arrive"
+      ],
+      "correctAnswer": "would arrive",
+      "explanation": "Косвенный общий вопрос вводится whether/if сдвигом will → would.",
+      "ruleId": "en-reported-speech"
+    },
+    {
+      "id": "en-topic-027",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Reported Speech",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант косвенной речи:",
+      "sentence": "My teacher explained that she ___ busy right then.",
+      "options": [
+        "was",
+        "is",
+        "has been",
+        "will be"
+      ],
+      "correctAnswer": "was",
+      "explanation": "После explained в прошлом am/is переходит в was.",
+      "ruleId": "en-reported-speech"
+    },
+    {
+      "id": "en-topic-028",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Reported Speech",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант косвенной речи:",
+      "sentence": "He promised that he ___ the documents by noon.",
+      "options": [
+        "would send",
+        "will send",
+        "sends",
+        "sent"
+      ],
+      "correctAnswer": "would send",
+      "explanation": "Обещание в прошлом: will send → would send.",
+      "ruleId": "en-reported-speech"
+    },
+    {
+      "id": "en-topic-029",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Grammar · Passive Voice",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму пассивного залога:",
+      "sentence": "The new metro line ___ last September.",
+      "options": [
+        "was opened",
+        "opened",
+        "has opened",
+        "is opening"
+      ],
+      "correctAnswer": "was opened",
+      "explanation": "Конкретный прошлый период + объект действия → Past Simple Passive.",
+      "ruleId": "en-passive-voice"
+    },
+    {
+      "id": "en-topic-030",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Grammar · Passive Voice",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму пассивного залога:",
+      "sentence": "All rules ___ offline on your device.",
+      "options": [
+        "are stored",
+        "stored",
+        "are storing",
+        "have stored"
+      ],
+      "correctAnswer": "are stored",
+      "explanation": "Постоянный факт в пассиве → Present Simple Passive (are + V3).",
+      "ruleId": "en-passive-voice"
+    },
+    {
+      "id": "en-topic-031",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Passive Voice",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму пассивного залога:",
+      "sentence": "The bridge ___ for safety right now.",
+      "options": [
+        "is being inspected",
+        "is inspected",
+        "inspected",
+        "has inspected"
+      ],
+      "correctAnswer": "is being inspected",
+      "explanation": "Действие в процессе прямо сейчас → Present Continuous Passive.",
+      "ruleId": "en-passive-voice"
+    },
+    {
+      "id": "en-topic-032",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Passive Voice",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму пассивного залога:",
+      "sentence": "Three historic buildings ___ by the end of the year.",
+      "options": [
+        "will have been restored",
+        "will restore",
+        "are restoring",
+        "restored"
+      ],
+      "correctAnswer": "will have been restored",
+      "explanation": "Future Perfect Passive: will have been + V3.",
+      "ruleId": "en-passive-voice"
+    },
+    {
+      "id": "en-topic-033",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Passive Voice",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму пассивного залога:",
+      "sentence": "The report must ___ before Friday.",
+      "options": [
+        "be submitted",
+        "submit",
+        "submitting",
+        "to submit"
+      ],
+      "correctAnswer": "be submitted",
+      "explanation": "Модальный глагол + пассив: modal + be + V3.",
+      "ruleId": "en-passive-voice"
+    },
+    {
+      "id": "en-topic-034",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Passive Voice",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму пассивного залога:",
+      "sentence": "Several errors ___ during the final audit.",
+      "options": [
+        "were discovered",
+        "discovered",
+        "are discovering",
+        "have discover"
+      ],
+      "correctAnswer": "were discovered",
+      "explanation": "Множественное число в прошлом пассиве → were + V3.",
+      "ruleId": "en-passive-voice"
+    },
+    {
+      "id": "en-topic-035",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Cleft & Participle",
+      "type": "multiple-choice",
+      "prompt": "Выберите корректную конструкцию:",
+      "sentence": "___ impressed the jury most was her concise conclusion.",
+      "options": [
+        "What",
+        "That",
+        "Which",
+        "It"
+      ],
+      "correctAnswer": "What",
+      "explanation": "What-cleft подчёркивает мысль: What + clause + was + focus.",
+      "ruleId": "en-cleft-participle-clauses"
+    },
+    {
+      "id": "en-topic-036",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Cleft & Participle",
+      "type": "multiple-choice",
+      "prompt": "Выберите корректную конструкцию:",
+      "sentence": "___ in 1924, the library still welcomes thousands of readers.",
+      "options": [
+        "Built",
+        "Building",
+        "Having build",
+        "To build"
+      ],
+      "correctAnswer": "Built",
+      "explanation": "Пассивный причастный оборот (V3) вместо Which was built.",
+      "ruleId": "en-cleft-participle-clauses"
+    },
+    {
+      "id": "en-topic-037",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Cleft & Participle",
+      "type": "multiple-choice",
+      "prompt": "Выберите корректную конструкцию:",
+      "sentence": "It was my mentor ___ encouraged me to apply.",
+      "options": [
+        "who",
+        "what",
+        "which",
+        "whom"
+      ],
+      "correctAnswer": "who",
+      "explanation": "It-cleft для человека: It was [person] who...",
+      "ruleId": "en-cleft-participle-clauses"
+    },
+    {
+      "id": "en-topic-038",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "C1",
+      "category": "Syntax · Cleft & Participle",
+      "type": "multiple-choice",
+      "prompt": "Выберите корректную конструкцию:",
+      "sentence": "___ the instructions carefully, she solved the task quickly.",
+      "options": [
+        "Having read",
+        "Read",
+        "To reading",
+        "Being read"
+      ],
+      "correctAnswer": "Having read",
+      "explanation": "Перфектный причастный оборот показывает более раннее действие.",
+      "ruleId": "en-cleft-participle-clauses"
+    },
+    {
+      "id": "en-topic-039",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Syntax · Relative Clauses",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное относительное местоимение:",
+      "sentence": "The architect ___ designed this museum won an award.",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "correctAnswer": "who",
+      "explanation": "Для человека-подлежащего используется who.",
+      "ruleId": "en-relative-clauses"
+    },
+    {
+      "id": "en-topic-040",
+      "language": "EN",
+      "trackIds": [
+        "general"
+      ],
+      "level": "B1",
+      "category": "Syntax · Relative Clauses",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное относительное местоимение:",
+      "sentence": "That is the colleague ___ laptop stopped working.",
+      "options": [
+        "whose",
+        "who",
+        "whom",
+        "which"
+      ],
+      "correctAnswer": "whose",
+      "explanation": "Принадлежность выражается через whose.",
+      "ruleId": "en-relative-clauses"
+    },
+    {
+      "id": "en-topic-041",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Relative Clauses",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное относительное местоимение:",
+      "sentence": "Vienna, ___ I studied last year, has great trams.",
+      "options": [
+        "where",
+        "which",
+        "that",
+        "who"
+      ],
+      "correctAnswer": "where",
+      "explanation": "В non-defining clause для места используется where (без that).",
+      "ruleId": "en-relative-clauses"
+    },
+    {
+      "id": "en-topic-042",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Relative Clauses",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное относительное местоимение:",
+      "sentence": "My bike, ___ I bought second-hand, runs smoothly.",
+      "options": [
+        "which",
+        "that",
+        "who",
+        "what"
+      ],
+      "correctAnswer": "which",
+      "explanation": "После запятой в non-defining clause нельзя ставить that — только which.",
+      "ruleId": "en-relative-clauses"
+    },
+    {
+      "id": "en-topic-043",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Relative Clauses",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное относительное местоимение:",
+      "sentence": "The essay ___ you recommended was eye-opening.",
+      "options": [
+        "that",
+        "whose",
+        "where",
+        "whom"
+      ],
+      "correctAnswer": "that",
+      "explanation": "Для неодушевлённого предмета в defining clause подходит that/which.",
+      "ruleId": "en-relative-clauses"
+    },
+    {
+      "id": "en-topic-044",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Syntax · Relative Clauses",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильное относительное местоимение:",
+      "sentence": "She passed the test, ___ surprised nobody.",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "who"
+      ],
+      "correctAnswer": "which",
+      "explanation": "Для ссылки на всё предыдущее предложение ставится , which.",
+      "ruleId": "en-relative-clauses"
+    },
+    {
+      "id": "en-topic-045",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gerund/Infinitive",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "I remember ___ the door before leaving the house.",
+      "options": [
+        "locking",
+        "to lock",
+        "lock",
+        "locked"
+      ],
+      "correctAnswer": "locking",
+      "explanation": "remember + -ing означает воспоминание о уже сделанном действии.",
+      "ruleId": "en-gerund-infinitive"
+    },
+    {
+      "id": "en-topic-046",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gerund/Infinitive",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "Please remember ___ the lights off tonight.",
+      "options": [
+        "to turn",
+        "turning",
+        "turn",
+        "turned"
+      ],
+      "correctAnswer": "to turn",
+      "explanation": "remember + to-infinitive = не забыть сделать.",
+      "ruleId": "en-gerund-infinitive"
+    },
+    {
+      "id": "en-topic-047",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gerund/Infinitive",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "We stopped ___ a quick coffee halfway through the drive.",
+      "options": [
+        "to grab",
+        "grabbing",
+        "grab",
+        "grabbed"
+      ],
+      "correctAnswer": "to grab",
+      "explanation": "stop + to-infinitive = остановиться, чтобы сделать другое действие.",
+      "ruleId": "en-gerund-infinitive"
+    },
+    {
+      "id": "en-topic-048",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Gerund/Infinitive",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму глагола:",
+      "sentence": "He stopped ___ late at night after his sleep improved.",
+      "options": [
+        "working",
+        "to work",
+        "work",
+        "worked"
+      ],
+      "correctAnswer": "working",
+      "explanation": "stop + -ing = прекратить само действие.",
+      "ruleId": "en-gerund-infinitive"
+    },
+    {
+      "id": "en-topic-049",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Modals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный модальный глагол:",
+      "sentence": "All the lights are off; they ___ already left.",
+      "options": [
+        "must have",
+        "can't have",
+        "shouldn't have",
+        "needn't have"
+      ],
+      "correctAnswer": "must have",
+      "explanation": "Уверенный логический вывод о прошлом → must have + V3.",
+      "ruleId": "en-modals-deduction"
+    },
+    {
+      "id": "en-topic-050",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Modals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный модальный глагол:",
+      "sentence": "That ___ be Anna at the door — she is in Paris today.",
+      "options": [
+        "can't",
+        "must",
+        "might",
+        "should"
+      ],
+      "correctAnswer": "can't",
+      "explanation": "Уверенное отрицательное предположение в настоящем → can't.",
+      "ruleId": "en-modals-deduction"
+    },
+    {
+      "id": "en-topic-051",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Modals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный модальный глагол:",
+      "sentence": "I'm not sure where my key is; I ___ left it in the car.",
+      "options": [
+        "might have",
+        "must have",
+        "can't have",
+        "would have"
+      ],
+      "correctAnswer": "might have",
+      "explanation": "Неуверенное предположение о прошлом → might/could have + V3.",
+      "ruleId": "en-modals-deduction"
+    },
+    {
+      "id": "en-topic-052",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Modals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный модальный глагол:",
+      "sentence": "You look exhausted. You ___ get some rest.",
+      "options": [
+        "should",
+        "can't",
+        "mustn't",
+        "mightn't"
+      ],
+      "correctAnswer": "should",
+      "explanation": "Дружеский совет → should + V1.",
+      "ruleId": "en-modals-deduction"
+    },
+    {
+      "id": "en-topic-053",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Modals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный модальный глагол:",
+      "sentence": "He ___ studied hard; he scored 98% on the test.",
+      "options": [
+        "must have",
+        "couldn't have",
+        "wouldn't have",
+        "mightn't"
+      ],
+      "correctAnswer": "must have",
+      "explanation": "Логическая уверенность о прошлом по результату → must have + V3.",
+      "ruleId": "en-modals-deduction"
+    },
+    {
+      "id": "en-topic-054",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Conditionals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму:",
+      "sentence": "If I ___ more free time, I would learn Italian.",
+      "options": [
+        "had",
+        "have",
+        "will have",
+        "would have"
+      ],
+      "correctAnswer": "had",
+      "explanation": "Type 2 Conditional: If + Past Simple, would + V1.",
+      "ruleId": "en-conditionals-2-3"
+    },
+    {
+      "id": "en-topic-055",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Conditionals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму:",
+      "sentence": "If they ___ earlier, they wouldn't have missed the ferry.",
+      "options": [
+        "had left",
+        "left",
+        "would leave",
+        "have left"
+      ],
+      "correctAnswer": "had left",
+      "explanation": "Type 3 Conditional: If + Past Perfect, would have + V3.",
+      "ruleId": "en-conditionals-2-3"
+    },
+    {
+      "id": "en-topic-056",
+      "language": "EN",
+      "trackIds": [
+        "ielts",
+        "cambridge",
+        "general"
+      ],
+      "level": "B2",
+      "category": "Grammar · Conditionals",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму:",
+      "sentence": "She would have joined us if she ___ sick.",
+      "options": [
+        "hadn't been",
+        "wasn't",
+        "isn't",
+        "wouldn't be"
+      ],
+      "correctAnswer": "hadn't been",
+      "explanation": "Type 3 Conditional в отрицании: hadn't + V3.",
+      "ruleId": "en-conditionals-2-3"
     }
   ]
 }

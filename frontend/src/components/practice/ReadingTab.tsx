@@ -92,11 +92,10 @@ export function ReadingTab({ onOpenVocabTab }: ReadingTabProps) {
                   setAnswers({});
                   setShowTranslation(false);
                 }}
-                className={`shrink-0 rounded-full px-3 py-1.5 text-xs transition-colors ${
-                  active
+                className={`shrink-0 rounded-full px-3 py-1.5 text-xs transition-colors ${active
                     ? 'bg-[#E4E4E7] font-semibold text-[#0A0A0A]'
                     : 'border border-[#262626] bg-[#141414] font-medium text-[#A1A1AA] hover:text-white'
-                }`}
+                  }`}
               >
                 {passage.level} · {passage.sourceTag.split(' ')[0]}
               </button>
@@ -197,13 +196,12 @@ export function ReadingTab({ onOpenVocabTab }: ReadingTabProps) {
                     key={`${pIdx}-${wIdx}`}
                     type="button"
                     onClick={() => key && setSelectedWord({ raw: token, key })}
-                    className={`rounded px-0.5 text-left transition-colors ${
-                      isSelected
+                    className={`rounded px-0.5 text-left transition-colors ${isSelected
                         ? 'bg-[#E4E4E7] text-[#0A0A0A] font-medium'
                         : hasGlossary
                           ? 'underline decoration-[#52525B] decoration-dotted underline-offset-4 hover:bg-[#1C1C1E]'
                           : 'hover:bg-[#1C1C1E]'
-                    }`}
+                      }`}
                   >
                     {token}
                   </button>
@@ -238,11 +236,10 @@ export function ReadingTab({ onOpenVocabTab }: ReadingTabProps) {
                 type="button"
                 disabled={isSaved}
                 onClick={handleSaveWord}
-                className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors ${
-                  isSaved
+                className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors ${isSaved
                     ? 'border border-[#22C55E]/30 bg-[#22C55E]/10 text-[#86EFAC]'
                     : 'bg-[#E4E4E7] text-[#0A0A0A] hover:bg-white'
-                }`}
+                  }`}
               >
                 {isSaved ? (
                   <>
@@ -321,9 +318,8 @@ export function ReadingTab({ onOpenVocabTab }: ReadingTabProps) {
                       key={option}
                       type="button"
                       onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: option }))}
-                      className={`rounded-lg border px-2.5 py-2 text-xs font-medium transition-colors ${
-                        q.type === 'tfng' ? 'text-center' : 'w-full text-left'
-                      } ${style}`}
+                      className={`rounded-lg border px-2.5 py-2 text-xs font-medium transition-colors ${q.type === 'tfng' ? 'text-center' : 'w-full text-left'
+                        } ${style}`}
                     >
                       {option}
                     </button>
@@ -333,11 +329,10 @@ export function ReadingTab({ onOpenVocabTab }: ReadingTabProps) {
 
               {picked && (
                 <div
-                  className={`rounded-lg border px-3 py-2 text-[11px] leading-snug ${
-                    isCorrect
+                  className={`rounded-lg border px-3 py-2 text-[11px] leading-snug ${isCorrect
                       ? 'border-[#22C55E]/25 bg-[#22C55E]/10 text-[#86EFAC]'
                       : 'border-[#EF4444]/25 bg-[#EF4444]/10 text-[#FCA5A5]'
-                  }`}
+                    }`}
                 >
                   {isCorrect ? '✓ Верно. ' : `✗ Верный ответ: ${q.correctAnswer}. `}
                   <span className="text-[#E4E4E7]/90">{q.explanation}</span>

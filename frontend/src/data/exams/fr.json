@@ -47,7 +47,8 @@
       "correctAnswer": "est allée",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "aller спрягается с être и согласуется в ж.р.: est allée.",
-      "sentence": "Hier soir, Sophie ___ au théâtre avec sa sœur."
+      "sentence": "Hier soir, Sophie ___ au théâtre avec sa sœur.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q002",
@@ -68,7 +69,8 @@
       "correctAnswer": "étions",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Фон и привычка в прошлом → Imparfait.",
-      "sentence": "Quand nous ___ petits, nous passions l'été en Bretagne."
+      "sentence": "Quand nous ___ petits, nous passions l'été en Bretagne.",
+      "ruleId": "fr-imparfait"
     },
     {
       "id": "fr-q003",
@@ -89,7 +91,8 @@
       "correctAnswer": "s'est éteinte",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Внезапное однократное событие → Passé Composé (возвратный глагол с être).",
-      "sentence": "Tout à coup, la lumière ___ pendant le dîner."
+      "sentence": "Tout à coup, la lumière ___ pendant le dîner.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q004",
@@ -110,7 +113,8 @@
       "correctAnswer": "suis sorti",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Прерывающее фон действие → Passé Composé.",
-      "sentence": "Il pleuvait fort quand je ___ de la gare."
+      "sentence": "Il pleuvait fort quand je ___ de la gare.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q005",
@@ -131,7 +135,8 @@
       "correctAnswer": "sont",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Возвратные глаголы спрягаются с être.",
-      "sentence": "Elles se ___ rencontrées lors d'un séminaire à Lyon."
+      "sentence": "Elles se ___ rencontrées lors d'un séminaire à Lyon.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q006",
@@ -174,7 +179,8 @@
       "correctAnswer": "arrivera",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "После dès que о будущем → Futur Simple.",
-      "sentence": "Dès qu'il ___, nous commencerons la réunion."
+      "sentence": "Dès qu'il ___, nous commencerons la réunion.",
+      "ruleId": "fr-futur-simple"
     },
     {
       "id": "fr-q008",
@@ -196,7 +202,8 @@
       "correctAnswer": "avait",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Согласование времен в прошлом → Plus-que-parfait.",
-      "sentence": "Il a affirmé qu'il ___ déjà lu ce dossier."
+      "sentence": "Il a affirmé qu'il ___ déjà lu ce dossier.",
+      "ruleId": "fr-plus-que-parfait"
     },
     {
       "id": "fr-q009",
@@ -217,7 +224,8 @@
       "correctAnswer": "continuerai",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Запланированное будущее → Futur Simple.",
-      "sentence": "L'an prochain, je ___ mes études en Belgique."
+      "sentence": "L'an prochain, je ___ mes études en Belgique.",
+      "ruleId": "fr-futur-simple"
     },
     {
       "id": "fr-q010",
@@ -238,7 +246,8 @@
       "correctAnswer": "étions",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "être en train de в прошлом → Imparfait.",
-      "sentence": "Nous ___ en train de dîner lorsque tu as appelé."
+      "sentence": "Nous ___ en train de dîner lorsque tu as appelé.",
+      "ruleId": "fr-imparfait"
     },
     {
       "id": "fr-q011",
@@ -259,7 +268,8 @@
       "correctAnswer": "sois",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "После il faut que → Subjonctif от être (sois).",
-      "sentence": "Il faut que tu ___ plus attentif aux délais."
+      "sentence": "Il faut que tu ___ plus attentif aux délais.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q012",
@@ -281,7 +291,8 @@
       "correctAnswer": "soit",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "bien que всегда требует Subjonctif.",
-      "sentence": "Bien qu'il ___ fatigué, il a terminé la présentation."
+      "sentence": "Bien qu'il ___ fatigué, il a terminé la présentation.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q013",
@@ -303,7 +314,8 @@
       "correctAnswer": "puisse",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "После douter que → Subjonctif от pouvoir (puisse).",
-      "sentence": "Je doute qu'elle ___ venir ce soir."
+      "sentence": "Je doute qu'elle ___ venir ce soir.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q014",
@@ -325,7 +337,8 @@
       "correctAnswer": "sachiez",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Subjonctif от savoir (vous) → sachiez.",
-      "sentence": "Il est essentiel que vous ___ vos arguments."
+      "sentence": "Il est essentiel que vous ___ vos arguments.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q015",
@@ -347,7 +360,8 @@
       "correctAnswer": "parte",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "avant que управляет Subjonctif (parte).",
-      "sentence": "Avant que le train ___, appelle-moi."
+      "sentence": "Avant que le train ___, appelle-moi.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q016",
@@ -369,7 +383,8 @@
       "correctAnswer": "partions",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Subjonctif от partir (nous) → partions.",
-      "sentence": "J'aimerais que nous ___ plus tôt demain."
+      "sentence": "J'aimerais que nous ___ plus tôt demain.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q017",
@@ -391,7 +406,8 @@
       "correctAnswer": "fasse",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "à condition que + Subjonctif (faire → fasse).",
-      "sentence": "À condition qu'il ___ beau, nous pique-niquerons."
+      "sentence": "À condition qu'il ___ beau, nous pique-niquerons.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q018",
@@ -413,7 +429,8 @@
       "correctAnswer": "soit",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Поиск желаемого (неопределенного) → Subjonctif.",
-      "sentence": "Je cherche un stage qui ___ bien rémunéré."
+      "sentence": "Je cherche un stage qui ___ bien rémunéré.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q019",
@@ -434,7 +451,8 @@
       "correctAnswer": "apprendrais",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Si + Imparfait → Conditionnel Présent.",
-      "sentence": "Si j'avais plus de temps, j'___ le violon."
+      "sentence": "Si j'avais plus de temps, j'___ le violon.",
+      "ruleId": "fr-imparfait"
     },
     {
       "id": "fr-q020",
@@ -456,7 +474,8 @@
       "correctAnswer": "aurais pris",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Si + Plus-que-parfait → Conditionnel Passé.",
-      "sentence": "Si tu étais parti plus tôt, tu ___ le train."
+      "sentence": "Si tu étais parti plus tôt, tu ___ le train.",
+      "ruleId": "fr-plus-que-parfait"
     },
     {
       "id": "fr-q021",
@@ -477,7 +496,8 @@
       "correctAnswer": "accepterais",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Совет с À ta place → Conditionnel Présent.",
-      "sentence": "À ta place, je ___ ce poste sans hésiter."
+      "sentence": "À ta place, je ___ ce poste sans hésiter.",
+      "ruleId": "fr-conditionnel-present"
     },
     {
       "id": "fr-q022",
@@ -498,7 +518,8 @@
       "correctAnswer": "devrais",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Мягкий совет → devrais.",
-      "sentence": "Tu ___ moins travailler tard le soir."
+      "sentence": "Tu ___ moins travailler tard le soir.",
+      "ruleId": "fr-conditionnel-present"
     },
     {
       "id": "fr-q023",
@@ -520,7 +541,8 @@
       "correctAnswer": "serait",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Conditionnel журналистский (неподтвержденный факт).",
-      "sentence": "Selon la presse, l'accord ___ signé demain."
+      "sentence": "Selon la presse, l'accord ___ signé demain.",
+      "ruleId": "fr-conditionnel-present"
     },
     {
       "id": "fr-q024",
@@ -541,7 +563,8 @@
       "correctAnswer": "en",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "en заменяет существительное с частичным артиклем / de.",
-      "sentence": "Je n'ai plus de café, je vais ___ acheter."
+      "sentence": "Je n'ai plus de café, je vais ___ acheter.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q025",
@@ -562,7 +585,8 @@
       "correctAnswer": "y",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "y заменяет место (à Marseille).",
-      "sentence": "Tu vas souvent à Marseille ? — Oui, j'___ vais tous les étés."
+      "sentence": "Tu vas souvent à Marseille ? — Oui, j'___ vais tous les étés.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q026",
@@ -583,7 +607,8 @@
       "correctAnswer": "leur",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "téléphoner à quelqu'un (COI мн.ч.) → leur.",
-      "sentence": "Il a téléphoné à ses parents ? — Oui, il ___ a téléphoné."
+      "sentence": "Il a téléphoné à ses parents ? — Oui, il ___ a téléphoné.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q027",
@@ -604,7 +629,8 @@
       "correctAnswer": "l'",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "COD (la) перед гласной → l'; причастие согласовано (regardée).",
-      "sentence": "Cette série ? Je ___ ai regardée en deux jours."
+      "sentence": "Cette série ? Je ___ ai regardée en deux jours.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q028",
@@ -626,7 +652,8 @@
       "correctAnswer": "dont",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "être fier DE → относительное местоимение dont.",
-      "sentence": "C'est un projet ___ je suis particulièrement fier."
+      "sentence": "C'est un projet ___ je suis particulièrement fier.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q029",
@@ -733,7 +760,8 @@
       "correctAnswer": "ni ... ni",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Двойное отрицание: ni ... ni.",
-      "sentence": "Il ne boit ___ vin ___ bière."
+      "sentence": "Il ne boit ___ vin ___ bière.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q034",
@@ -754,7 +782,8 @@
       "correctAnswer": "plus",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "ne ... plus personne (уже никого).",
-      "sentence": "Il n'y a ___ personne dans la salle."
+      "sentence": "Il n'y a ___ personne dans la salle.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q035",
@@ -776,7 +805,8 @@
       "correctAnswer": "rien d'",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "rien + de + прилагательное м.р. ед.ч.",
-      "sentence": "Je n'ai rencontré ___ intéressant à la soirée."
+      "sentence": "Je n'ai rencontré ___ intéressant à la soirée.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q036",
@@ -948,7 +978,8 @@
       "correctAnswer": "si",
       "hint": "Проверьте время, наклонение, согласование или местоимение.",
       "explanation": "Общий вопрос в косвенной речи → si.",
-      "sentence": "Il m'a demandé ___ j'étais disponible vendredi."
+      "sentence": "Il m'a demandé ___ j'étais disponible vendredi.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q044",
@@ -1008,7 +1039,8 @@
       "sentence": "Il faut que nous ___ (aller) à la banque avant midi.",
       "correctAnswer": "allions",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "Subjonctif от aller (nous) → allions."
+      "explanation": "Subjonctif от aller (nous) → allions.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q047",
@@ -1024,7 +1056,8 @@
       "sentence": "Je voudrais que tu ___ (venir) avec moi.",
       "correctAnswer": "viennes",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "Subjonctif от venir (tu) → viennes."
+      "explanation": "Subjonctif от venir (tu) → viennes.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q048",
@@ -1039,7 +1072,8 @@
       "sentence": "Elle est ___ (partir) tôt ce matin.",
       "correctAnswer": "partie",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "С être причастие согласуется в ж.р.: partie."
+      "explanation": "С être причастие согласуется в ж.р.: partie.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q049",
@@ -1054,7 +1088,8 @@
       "sentence": "Ils sont ___ (rester) à Nice une semaine.",
       "correctAnswer": "restés",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "С être причастие согласуется во мн.ч.: restés."
+      "explanation": "С être причастие согласуется во мн.ч.: restés.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q050",
@@ -1069,7 +1104,8 @@
       "sentence": "Je n'ai pas ___ (des/de) monnaie pour le parking.",
       "correctAnswer": "de",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "После отрицания des/de la переходит в de."
+      "explanation": "После отрицания des/de la переходит в de.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q051",
@@ -1084,7 +1120,8 @@
       "sentence": "Il ne mange jamais ___ (du/de) sucre.",
       "correctAnswer": "de",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "После ne... jamais частичный артикль → de."
+      "explanation": "После ne... jamais частичный артикль → de.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q052",
@@ -1099,7 +1136,8 @@
       "sentence": "Si j'___ (être) toi, j'accepterais.",
       "correctAnswer": "étais",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "Si + Imparfait (étais)."
+      "explanation": "Si + Imparfait (étais).",
+      "ruleId": "fr-imparfait"
     },
     {
       "id": "fr-q053",
@@ -1114,7 +1152,8 @@
       "sentence": "Demain, nous ___ (être) à Paris dès huit heures.",
       "correctAnswer": "serons",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "Основа être в Futur Simple: ser- → serons."
+      "explanation": "Основа être в Futur Simple: ser- → serons.",
+      "ruleId": "fr-futur-simple"
     },
     {
       "id": "fr-q054",
@@ -1129,7 +1168,8 @@
       "sentence": "Ils ___ (avoir) beaucoup de succès avec ce projet.",
       "correctAnswer": "auront",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "Основа avoir в Futur Simple: aur- → auront."
+      "explanation": "Основа avoir в Futur Simple: aur- → auront.",
+      "ruleId": "fr-futur-simple"
     },
     {
       "id": "fr-q055",
@@ -1144,7 +1184,8 @@
       "sentence": "L'an prochain, tu ___ (faire) un stage à Bruxelles.",
       "correctAnswer": "feras",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "Основа faire в Futur Simple: fer- → feras."
+      "explanation": "Основа faire в Futur Simple: fer- → feras.",
+      "ruleId": "fr-futur-simple"
     },
     {
       "id": "fr-q056",
@@ -1159,7 +1200,8 @@
       "sentence": "J'___ (aller) en Espagne l'été prochain.",
       "correctAnswer": "irai",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "Основа aller в Futur Simple: ir- → irai."
+      "explanation": "Основа aller в Futur Simple: ir- → irai.",
+      "ruleId": "fr-futur-simple"
     },
     {
       "id": "fr-q057",
@@ -1190,7 +1232,8 @@
       "sentence": "Tu penses à ton examen ? — Oui, j'___ pense.",
       "correctAnswer": "y",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "penser à + неодуш. → y."
+      "explanation": "penser à + неодуш. → y.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q059",
@@ -1205,7 +1248,8 @@
       "sentence": "Vous parlez de ce projet ? — Oui, nous ___ parlons.",
       "correctAnswer": "en",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "parler DE + неодуш. → en."
+      "explanation": "parler DE + неодуш. → en.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q060",
@@ -1221,7 +1265,8 @@
       "sentence": "Bien qu'il ___ (avoir) raison, personne ne l'écoute.",
       "correctAnswer": "ait",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "Subjonctif от avoir (il) → ait."
+      "explanation": "Subjonctif от avoir (il) → ait.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q061",
@@ -1237,7 +1282,8 @@
       "sentence": "Pourvu qu'il ___ (faire) beau samedi !",
       "correctAnswer": "fasse",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "pourvu que + Subjonctif (fasse)."
+      "explanation": "pourvu que + Subjonctif (fasse).",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q062",
@@ -1253,7 +1299,8 @@
       "sentence": "Sans que tu le ___ (savoir), il a réglé la facture.",
       "correctAnswer": "saches",
       "hint": "Внимание на основу, согласование и предлог.",
-      "explanation": "sans que + Subjonctif от savoir (saches)."
+      "explanation": "sans que + Subjonctif от savoir (saches).",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q063",
@@ -3713,7 +3760,8 @@
         "si j'avais le temps, je viendrais"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "В si-clause нельзя Conditionnel → Imparfait."
+      "explanation": "В si-clause нельзя Conditionnel → Imparfait.",
+      "ruleId": "fr-imparfait"
     },
     {
       "id": "fr-q182",
@@ -3732,7 +3780,8 @@
         "que tu fasses"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "il faut que + Subjonctif (fasses)."
+      "explanation": "il faut que + Subjonctif (fasses).",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q183",
@@ -3750,7 +3799,8 @@
         "allée"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "aller спрягается с être + согласование."
+      "explanation": "aller спрягается с être + согласование.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q184",
@@ -3770,7 +3820,8 @@
         "pas d'amis"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "После отрицания des → d' перед гласной."
+      "explanation": "После отрицания des → d' перед гласной.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q185",
@@ -3790,7 +3841,8 @@
         "bien qu'il pleuve"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "Конструкция malgré que стилистически ошибочна; используй bien que + Subjonctif."
+      "explanation": "Конструкция malgré que стилистически ошибочна; используй bien que + Subjonctif.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q186",
@@ -3810,7 +3862,8 @@
         "je le vois"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "voir — прямой переходный глагол (COD le/la)."
+      "explanation": "voir — прямой переходный глагол (COD le/la).",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q187",
@@ -3829,7 +3882,8 @@
         "je lui téléphone"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "téléphoner à quelqu'un → COI lui."
+      "explanation": "téléphoner à quelqu'un → COI lui.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q188",
@@ -3847,7 +3901,8 @@
         "arriverai"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "После quand о будущем → Futur Simple."
+      "explanation": "После quand о будущем → Futur Simple.",
+      "ruleId": "fr-futur-simple"
     },
     {
       "id": "fr-q189",
@@ -3866,7 +3921,8 @@
         "dont j'ai besoin"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "avoir besoin DE → dont."
+      "explanation": "avoir besoin DE → dont.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q190",
@@ -3919,7 +3975,8 @@
         "je finisse"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "avant que + Subjonctif (finisse)."
+      "explanation": "avant que + Subjonctif (finisse).",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q193",
@@ -3938,7 +3995,8 @@
         "qu'il ait"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "bien que + Subjonctif от avoir (ait)."
+      "explanation": "bien que + Subjonctif от avoir (ait).",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q194",
@@ -3956,7 +4014,8 @@
         "de te voir"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "Безударное местоимение перед глаголом → te."
+      "explanation": "Безударное местоимение перед глаголом → te.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q195",
@@ -4012,7 +4071,8 @@
         "qui ait"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "Потенциальное/желаемое описание → Subjonctif."
+      "explanation": "Потенциальное/желаемое описание → Subjonctif.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q198",
@@ -4030,7 +4090,8 @@
         "ne mange rien"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "Нельзя совмещать pas и rien."
+      "explanation": "Нельзя совмещать pas и rien.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q199",
@@ -4048,7 +4109,8 @@
         "sans"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "После sans артикль опускается (sans retard)."
+      "explanation": "После sans артикль опускается (sans retard).",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q200",
@@ -4066,7 +4128,8 @@
         "beaucoup de questions"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "После beaucoup всегда de (без des)."
+      "explanation": "После beaucoup всегда de (без des).",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q201",
@@ -4085,7 +4148,8 @@
         "nous sachions"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "Subjonctif от savoir → sachions."
+      "explanation": "Subjonctif от savoir → sachions.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q202",
@@ -4104,7 +4168,8 @@
         "avais"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "3-й тип: Si + Plus-que-parfait (avais étudié)."
+      "explanation": "3-й тип: Si + Plus-que-parfait (avais étudié).",
+      "ruleId": "fr-plus-que-parfait"
     },
     {
       "id": "fr-q203",
@@ -4142,7 +4207,8 @@
         "en"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "Обязательное местоимение en при количестве."
+      "explanation": "Обязательное местоимение en при количестве.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q205",
@@ -4179,7 +4245,8 @@
         "j'ai écrites"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "COD (les lettres) перед avoir → согласование écrites."
+      "explanation": "COD (les lettres) перед avoir → согласование écrites.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q207",
@@ -4217,7 +4284,8 @@
         "après avoir fini"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "après + infinitif passé (avoir fini)."
+      "explanation": "après + infinitif passé (avoir fini).",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q209",
@@ -4236,7 +4304,8 @@
         "qu'il soit"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "douter que + Subjonctif (soit)."
+      "explanation": "douter que + Subjonctif (soit).",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q210",
@@ -4328,7 +4397,8 @@
         "des chiens"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "Слияние de + les = des."
+      "explanation": "Слияние de + les = des.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q215",
@@ -4347,7 +4417,8 @@
         "de conseil"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "После avoir besoin de неопред. des опускается → de conseils."
+      "explanation": "После avoir besoin de неопред. des опускается → de conseils.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q216",
@@ -4365,7 +4436,8 @@
         "y vais"
       ],
       "hint": "Проверьте согласование, Subjonctif, местоимение или предлог.",
-      "explanation": "Местоимение y ставится строго перед глаголом."
+      "explanation": "Местоимение y ставится строго перед глаголом.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q217",
@@ -4460,7 +4532,8 @@
       ],
       "correctAnswer": "Je ne sais pas où il habite.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Порядок в косвенном вопросе прямой."
+      "explanation": "Порядок в косвенном вопросе прямой.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q222",
@@ -4482,7 +4555,8 @@
       ],
       "correctAnswer": "Elle n'a jamais visité ce musée.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "n' ... jamais вокруг avoir."
+      "explanation": "n' ... jamais вокруг avoir.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q223",
@@ -4505,7 +4579,8 @@
       ],
       "correctAnswer": "Je le lui donnerai demain matin.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "COD (le) → COI (lui)."
+      "explanation": "COD (le) → COI (lui).",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q224",
@@ -4529,7 +4604,8 @@
       ],
       "correctAnswer": "Nous ne les avons pas encore vus.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "COD перед avoir + согласование vus."
+      "explanation": "COD перед avoir + согласование vus.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q225",
@@ -4552,7 +4628,8 @@
       ],
       "correctAnswer": "Il ne faut pas oublier de signer.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "ne ... pas вокруг faut."
+      "explanation": "ne ... pas вокруг faut.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q226",
@@ -4597,7 +4674,8 @@
       ],
       "correctAnswer": "Tu y es déjà allé l'an dernier ?",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "y перед être."
+      "explanation": "y перед être.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q228",
@@ -4620,7 +4698,8 @@
       ],
       "correctAnswer": "Bien qu'il pleuve, nous sortons marcher.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "bien que + Subjonctif."
+      "explanation": "bien que + Subjonctif.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q229",
@@ -4667,7 +4746,8 @@
       ],
       "correctAnswer": "Elle a tout compris dès le début.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "tout между avoir и participe passé."
+      "explanation": "tout между avoir и participe passé.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q231",
@@ -4692,7 +4772,8 @@
       ],
       "correctAnswer": "Il n'y a plus rien dans le frigo.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "n'y a plus rien."
+      "explanation": "n'y a plus rien.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q232",
@@ -4716,7 +4797,8 @@
       ],
       "correctAnswer": "Je ne lui en ai pas parlé.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "COI (lui) перед en."
+      "explanation": "COI (lui) перед en.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q233",
@@ -4764,7 +4846,8 @@
       ],
       "correctAnswer": "Ne te dépêche pas, on a le temps.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Отрицательный императив: te перед глаголом."
+      "explanation": "Отрицательный императив: te перед глаголом.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q235",
@@ -4788,7 +4871,8 @@
       ],
       "correctAnswer": "En travaillant ensemble, nous irons plus vite.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Gérondif в начале фразы."
+      "explanation": "Gérondif в начале фразы.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q236",
@@ -4812,7 +4896,8 @@
       ],
       "correctAnswer": "Il est essentiel que vous soyez ponctuel.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Subjonctif после il est essentiel que."
+      "explanation": "Subjonctif после il est essentiel que.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q237",
@@ -4834,7 +4919,8 @@
       ],
       "correctAnswer": "Nous y pensons depuis plusieurs mois.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "y перед глаголом."
+      "explanation": "y перед глаголом.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q238",
@@ -4858,7 +4944,8 @@
       ],
       "correctAnswer": "Je voudrais vous en dire un mot.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Местоимения перед инфинитивом."
+      "explanation": "Местоимения перед инфинитивом.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q239",
@@ -4904,7 +4991,8 @@
       ],
       "correctAnswer": "Par conséquent, la réunion est reportée.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Вводная связка следствия."
+      "explanation": "Вводная связка следствия.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q241",
@@ -4929,7 +5017,8 @@
       ],
       "correctAnswer": "À peine est-il entré que le téléphone sonna.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Инверсия после à peine."
+      "explanation": "Инверсия после à peine.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q242",
@@ -5001,7 +5090,8 @@
       ],
       "correctAnswer": "Ils ne s'y attendaient pas du tout.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "s'attendre à → ne s'y attendaient pas."
+      "explanation": "s'attendre à → ne s'y attendaient pas.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q245",
@@ -5024,7 +5114,8 @@
       ],
       "correctAnswer": "Ce film est bien meilleur que l'autre.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Усиление сравнения: bien meilleur."
+      "explanation": "Усиление сравнения: bien meilleur.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q246",
@@ -5046,7 +5137,8 @@
       ],
       "correctAnswer": "Il m'a expliqué pourquoi il partait.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Косвенный вопрос с pourquoi."
+      "explanation": "Косвенный вопрос с pourquoi.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q247",
@@ -5069,7 +5161,8 @@
       ],
       "correctAnswer": "Donne-le-lui dès que tu le vois.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Императив с двойным местоимением."
+      "explanation": "Императив с двойным местоимением.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q248",
@@ -5093,7 +5186,8 @@
       ],
       "correctAnswer": "Quoi qu'il arrive, nous resterons calmement unis.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "Quoi que + Subjonctif."
+      "explanation": "Quoi que + Subjonctif.",
+      "ruleId": "fr-subjonctif-present"
     },
     {
       "id": "fr-q249",
@@ -5118,7 +5212,8 @@
       ],
       "correctAnswer": "Nous avons décidé de ne pas y aller.",
       "hint": "Проверьте порядок местоимений и отрицания.",
-      "explanation": "ne pas перед y + infinitif."
+      "explanation": "ne pas перед y + infinitif.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q250",
@@ -5163,7 +5258,8 @@
       "correctAnswer": "le",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«café» — мужского рода → le.",
-      "sentence": "J'aime beaucoup ___ café le matin."
+      "sentence": "J'aime beaucoup ___ café le matin.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q252",
@@ -5184,7 +5280,8 @@
       "correctAnswer": "la",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«musique» — женского рода → la.",
-      "sentence": "Sophie écoute ___ musique classique."
+      "sentence": "Sophie écoute ___ musique classique.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q253",
@@ -5205,7 +5302,8 @@
       "correctAnswer": "l'",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Перед гласной или немым h → l'.",
-      "sentence": "Les enfants arrivent à ___ école à huit heures."
+      "sentence": "Les enfants arrivent à ___ école à huit heures.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q254",
@@ -5226,7 +5324,8 @@
       "correctAnswer": "les",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Множественное число → les.",
-      "sentence": "Paul range ___ livres sur la table."
+      "sentence": "Paul range ___ livres sur la table.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q255",
@@ -5247,7 +5346,8 @@
       "correctAnswer": "le",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«chocolat» — мужского рода → le.",
-      "sentence": "Ma sœur adore ___ chocolat noir."
+      "sentence": "Ma sœur adore ___ chocolat noir.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q256",
@@ -5268,7 +5368,8 @@
       "correctAnswer": "la",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«mer» — женского рода → la.",
-      "sentence": "Nous regardons ___ mer depuis le balcon."
+      "sentence": "Nous regardons ___ mer depuis le balcon.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q257",
@@ -5289,7 +5390,8 @@
       "correctAnswer": "l'",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Перед гласной или немым h → l'.",
-      "sentence": "Le taxi s'arrête devant ___ hôtel central."
+      "sentence": "Le taxi s'arrête devant ___ hôtel central.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q258",
@@ -5310,7 +5412,8 @@
       "correctAnswer": "les",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Множественное число → les.",
-      "sentence": "Ils préparent ___ vacances d'été."
+      "sentence": "Ils préparent ___ vacances d'été.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q259",
@@ -5331,7 +5434,8 @@
       "correctAnswer": "le",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«train» — мужского рода → le.",
-      "sentence": "Je prends souvent ___ train pour Lyon."
+      "sentence": "Je prends souvent ___ train pour Lyon.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q260",
@@ -5352,7 +5456,8 @@
       "correctAnswer": "la",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«banque» — женского рода → la.",
-      "sentence": "Où est ___ banque la plus proche ?"
+      "sentence": "Où est ___ banque la plus proche ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q261",
@@ -5373,7 +5478,8 @@
       "correctAnswer": "l'",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Перед гласной или немым h → l'.",
-      "sentence": "Marc allume ___ ordinateur avant la réunion."
+      "sentence": "Marc allume ___ ordinateur avant la réunion.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q262",
@@ -5394,7 +5500,8 @@
       "correctAnswer": "les",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Множественное число → les.",
-      "sentence": "Nous lavons ___ fruits avant le repas."
+      "sentence": "Nous lavons ___ fruits avant le repas.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q263",
@@ -5415,7 +5522,8 @@
       "correctAnswer": "le",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«soleil» — мужского рода → le.",
-      "sentence": "Aujourd'hui, ___ soleil brille dans le ciel."
+      "sentence": "Aujourd'hui, ___ soleil brille dans le ciel.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q264",
@@ -5436,7 +5544,8 @@
       "correctAnswer": "la",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«plage» — женского рода → la.",
-      "sentence": "En juillet, ___ plage est très animée."
+      "sentence": "En juillet, ___ plage est très animée.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q265",
@@ -5457,7 +5566,8 @@
       "correctAnswer": "l'",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Перед гласной или немым h → l'.",
-      "sentence": "Cette classe étudie ___ histoire de France."
+      "sentence": "Cette classe étudie ___ histoire de France.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q266",
@@ -5478,7 +5588,8 @@
       "correctAnswer": "les",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Множественное число → les.",
-      "sentence": "___ étudiants travaillent à la bibliothèque."
+      "sentence": "___ étudiants travaillent à la bibliothèque.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q267",
@@ -5499,7 +5610,8 @@
       "correctAnswer": "le",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«fromage» — мужского рода → le.",
-      "sentence": "En France, on mange souvent ___ fromage."
+      "sentence": "En France, on mange souvent ___ fromage.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q268",
@@ -5520,7 +5632,8 @@
       "correctAnswer": "la",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "«télévision» — женского рода → la.",
-      "sentence": "Mes parents regardent ___ télévision le soir."
+      "sentence": "Mes parents regardent ___ télévision le soir.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q269",
@@ -5541,7 +5654,8 @@
       "correctAnswer": "l'",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Перед гласной или немым h → l'.",
-      "sentence": "___ appartement de Julie est très lumineux."
+      "sentence": "___ appartement de Julie est très lumineux.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q270",
@@ -5562,7 +5676,8 @@
       "correctAnswer": "les",
       "hint": "Определите род, число и первую букву слова.",
       "explanation": "Множественное число → les.",
-      "sentence": "Tu préfères ___ chaussures noires ou bleues ?"
+      "sentence": "Tu préfères ___ chaussures noires ou bleues ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q271",
@@ -5583,7 +5698,8 @@
       "correctAnswer": "un",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«croissant» — мужского рода → un.",
-      "sentence": "Je voudrais ___ croissant chaud, s'il vous plaît."
+      "sentence": "Je voudrais ___ croissant chaud, s'il vous plaît.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q272",
@@ -5604,7 +5720,8 @@
       "correctAnswer": "une",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«table» — женского рода → une.",
-      "sentence": "Il y a ___ table libre près de la fenêtre."
+      "sentence": "Il y a ___ table libre près de la fenêtre.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q273",
@@ -5625,7 +5742,8 @@
       "correctAnswer": "des",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "Множественное число → des.",
-      "sentence": "Claire invite ___ amis pour son anniversaire."
+      "sentence": "Claire invite ___ amis pour son anniversaire.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q274",
@@ -5646,7 +5764,8 @@
       "correctAnswer": "un",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«stylo» — мужского рода → un.",
-      "sentence": "Est-ce que tu as ___ stylo bleu ?"
+      "sentence": "Est-ce que tu as ___ stylo bleu ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q275",
@@ -5667,7 +5786,8 @@
       "correctAnswer": "une",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«voiture» — женского рода → une.",
-      "sentence": "Mon oncle achète ___ voiture électrique."
+      "sentence": "Mon oncle achète ___ voiture électrique.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q276",
@@ -5688,7 +5808,8 @@
       "correctAnswer": "des",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "Множественное число → des.",
-      "sentence": "Il offre ___ fleurs à sa mère."
+      "sentence": "Il offre ___ fleurs à sa mère.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q277",
@@ -5709,7 +5830,8 @@
       "correctAnswer": "un",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«sac» — мужского рода → un.",
-      "sentence": "Elle porte ___ sac en cuir noir."
+      "sentence": "Elle porte ___ sac en cuir noir.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q278",
@@ -5730,7 +5852,8 @@
       "correctAnswer": "une",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«maison» — женского рода → une.",
-      "sentence": "Nous cherchons ___ maison avec un jardin."
+      "sentence": "Nous cherchons ___ maison avec un jardin.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q279",
@@ -5751,7 +5874,8 @@
       "correctAnswer": "des",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "Множественное число → des.",
-      "sentence": "J'achète ___ tomates mûres au marché."
+      "sentence": "J'achète ___ tomates mûres au marché.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q280",
@@ -5772,7 +5896,8 @@
       "correctAnswer": "un",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«billet» — мужского рода → un.",
-      "sentence": "Paul réserve ___ billet de train pour Nice."
+      "sentence": "Paul réserve ___ billet de train pour Nice.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q281",
@@ -5793,7 +5918,8 @@
       "correctAnswer": "une",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«adresse» — женского рода → une.",
-      "sentence": "Vous pouvez écrire ___ adresse e-mail ici."
+      "sentence": "Vous pouvez écrire ___ adresse e-mail ici.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q282",
@@ -5814,7 +5940,8 @@
       "correctAnswer": "des",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "Множественное число → des.",
-      "sentence": "La pâtisserie vend ___ gâteaux délicieux."
+      "sentence": "La pâtisserie vend ___ gâteaux délicieux.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q283",
@@ -5835,7 +5962,8 @@
       "correctAnswer": "un",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«verre» — мужского рода → un.",
-      "sentence": "Apporte-moi ___ verre propre, s'il te plaît."
+      "sentence": "Apporte-moi ___ verre propre, s'il te plaît.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q284",
@@ -5856,7 +5984,8 @@
       "correctAnswer": "une",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«idée» — женского рода → une.",
-      "sentence": "C'est ___ idée très pratique pour l'équipe."
+      "sentence": "C'est ___ idée très pratique pour l'équipe.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q285",
@@ -5877,7 +6006,8 @@
       "correctAnswer": "des",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "Множественное число → des.",
-      "sentence": "David porte ___ lunettes pour lire."
+      "sentence": "David porte ___ lunettes pour lire.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q286",
@@ -5898,7 +6028,8 @@
       "correctAnswer": "un",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«journal» — мужского рода → un.",
-      "sentence": "Le matin, mon père lit ___ journal local."
+      "sentence": "Le matin, mon père lit ___ journal local.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q287",
@@ -5919,7 +6050,8 @@
       "correctAnswer": "une",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«question» — женского рода → une.",
-      "sentence": "Est-ce que je peux poser ___ question ?"
+      "sentence": "Est-ce que je peux poser ___ question ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q288",
@@ -5940,7 +6072,8 @@
       "correctAnswer": "des",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "Множественное число → des.",
-      "sentence": "Nous prenons ___ photos devant le Louvre."
+      "sentence": "Nous prenons ___ photos devant le Louvre.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q289",
@@ -5961,7 +6094,8 @@
       "correctAnswer": "un",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«appartement» — мужского рода → un.",
-      "sentence": "Ils louent ___ appartement près du parc."
+      "sentence": "Ils louent ___ appartement près du parc.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q290",
@@ -5982,7 +6116,8 @@
       "correctAnswer": "une",
       "hint": "Учитывайте род и число существительного.",
       "explanation": "«veste» — женского рода → une.",
-      "sentence": "Mets ___ veste, il fait un peu frais dehors."
+      "sentence": "Mets ___ veste, il fait un peu frais dehors.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q291",
@@ -6003,7 +6138,8 @@
       "correctAnswer": "au",
       "hint": "Учитывайте род/число слова «cinéma».",
       "explanation": "Верно: à + le = au.",
-      "sentence": "Je vais ___ cinéma avec Léa samedi."
+      "sentence": "Je vais ___ cinéma avec Léa samedi.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q292",
@@ -6024,7 +6160,8 @@
       "correctAnswer": "à la",
       "hint": "Учитывайте род/число слова «plage».",
       "explanation": "Верно: à + la = à la.",
-      "sentence": "Les enfants courent ___ plage."
+      "sentence": "Les enfants courent ___ plage.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q293",
@@ -6045,7 +6182,8 @@
       "correctAnswer": "à l'",
       "hint": "Учитывайте род/число слова «école».",
       "explanation": "Верно: à + l' = à l' (гласная).",
-      "sentence": "Lucas marche ___ école tous les matins."
+      "sentence": "Lucas marche ___ école tous les matins.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q294",
@@ -6066,7 +6204,8 @@
       "correctAnswer": "aux",
       "hint": "Учитывайте род/число слова «États-Unis».",
       "explanation": "Верно: à + les = aux.",
-      "sentence": "Mon frère travaille ___ États-Unis."
+      "sentence": "Mon frère travaille ___ États-Unis.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q295",
@@ -6087,7 +6226,8 @@
       "correctAnswer": "au",
       "hint": "Учитывайте род/число слова «parc».",
       "explanation": "Верно: à + le = au.",
-      "sentence": "Nous pique-niquons ___ parc dimanche."
+      "sentence": "Nous pique-niquons ___ parc dimanche.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q296",
@@ -6108,7 +6248,8 @@
       "correctAnswer": "à la",
       "hint": "Учитывайте род/число слова «gare».",
       "explanation": "Верно: à + la = à la.",
-      "sentence": "Le bus arrive ___ gare à midi."
+      "sentence": "Le bus arrive ___ gare à midi.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q297",
@@ -6129,7 +6270,8 @@
       "correctAnswer": "à l'",
       "hint": "Учитывайте род/число слова «aéroport».",
       "explanation": "Верно: à + l' = à l' (гласная).",
-      "sentence": "Elle accompagne sa sœur ___ aéroport."
+      "sentence": "Elle accompagne sa sœur ___ aéroport.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q298",
@@ -6150,7 +6292,8 @@
       "correctAnswer": "aux",
       "hint": "Учитывайте род/число слова «Pays-Bas».",
       "explanation": "Верно: à + les = aux.",
-      "sentence": "Nous voyageons ___ Pays-Bas en avril."
+      "sentence": "Nous voyageons ___ Pays-Bas en avril.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q299",
@@ -6171,7 +6314,8 @@
       "correctAnswer": "au",
       "hint": "Учитывайте род/число слова «musée».",
       "explanation": "Верно: à + le = au.",
-      "sentence": "Tu veux aller ___ musée cet après-midi ?"
+      "sentence": "Tu veux aller ___ musée cet après-midi ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q300",
@@ -6192,7 +6336,8 @@
       "correctAnswer": "à la",
       "hint": "Учитывайте род/число слова «piscine».",
       "explanation": "Верно: à + la = à la.",
-      "sentence": "Ils nagent ___ piscine municipale."
+      "sentence": "Ils nagent ___ piscine municipale.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q301",
@@ -6213,7 +6358,8 @@
       "correctAnswer": "à l'",
       "hint": "Учитывайте род/число слова «université».",
       "explanation": "Верно: à + l' = à l' (гласная).",
-      "sentence": "Nina étudie le droit ___ université."
+      "sentence": "Nina étudie le droit ___ université.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q302",
@@ -6234,7 +6380,8 @@
       "correctAnswer": "aux",
       "hint": "Учитывайте род/число слова «toilettes».",
       "explanation": "Верно: à + les = aux.",
-      "sentence": "Excusez-moi, pour aller ___ toilettes ?"
+      "sentence": "Excusez-moi, pour aller ___ toilettes ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q303",
@@ -6255,7 +6402,8 @@
       "correctAnswer": "au",
       "hint": "Учитывайте род/число слова «supermarché».",
       "explanation": "Верно: à + le = au.",
-      "sentence": "Papa achète du lait ___ supermarché."
+      "sentence": "Papa achète du lait ___ supermarché.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q304",
@@ -6276,7 +6424,8 @@
       "correctAnswer": "à la",
       "hint": "Учитывайте род/число слова «boulangerie».",
       "explanation": "Верно: à + la = à la.",
-      "sentence": "Je passe ___ boulangerie pour le pain."
+      "sentence": "Je passe ___ boulangerie pour le pain.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q305",
@@ -6297,7 +6446,8 @@
       "correctAnswer": "à l'",
       "hint": "Учитывайте род/число слова «hôtel».",
       "explanation": "Верно: à + l' = à l' (немое h).",
-      "sentence": "Nous restons ___ hôtel près du lac."
+      "sentence": "Nous restons ___ hôtel près du lac.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q306",
@@ -6312,7 +6462,8 @@
       "sentence": "Julien arrive tôt ___ bureau lundi.",
       "correctAnswer": "au",
       "hint": "Определите род и число слова «bureau».",
-      "explanation": "Верно: à + le = au."
+      "explanation": "Верно: à + le = au.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q307",
@@ -6327,7 +6478,8 @@
       "sentence": "Emma révise ___ bibliothèque.",
       "correctAnswer": "à la",
       "hint": "Определите род и число слова «bibliothèque».",
-      "explanation": "Верно: à + la = à la."
+      "explanation": "Верно: à + la = à la.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q308",
@@ -6342,7 +6494,8 @@
       "sentence": "Le médecin travaille ___ hôpital central.",
       "correctAnswer": "à l'",
       "hint": "Определите род и число слова «hôpital».",
-      "explanation": "Верно: à + l' = à l' (немое h)."
+      "explanation": "Верно: à + l' = à l' (немое h).",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q309",
@@ -6357,7 +6510,8 @@
       "sentence": "En hiver, ils vont ___ montagnes.",
       "correctAnswer": "aux",
       "hint": "Определите род и число слова «montagnes».",
-      "explanation": "Верно: à + les = aux."
+      "explanation": "Верно: à + les = aux.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q310",
@@ -6372,7 +6526,8 @@
       "sentence": "On dîne ___ restaurant italien ce soir ?",
       "correctAnswer": "au",
       "hint": "Определите род и число слова «restaurant».",
-      "explanation": "Верно: à + le = au."
+      "explanation": "Верно: à + le = au.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q311",
@@ -6387,7 +6542,8 @@
       "sentence": "Va ___ pharmacie chercher les vitamines.",
       "correctAnswer": "à la",
       "hint": "Определите род и число слова «pharmacie».",
-      "explanation": "Верно: à + la = à la."
+      "explanation": "Верно: à + la = à la.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q312",
@@ -6402,7 +6558,8 @@
       "sentence": "Attends-moi ___ arrêt de tramway.",
       "correctAnswer": "à l'",
       "hint": "Определите род и число слова «arrêt».",
-      "explanation": "Верно: à + l' = à l' (гласная)."
+      "explanation": "Верно: à + l' = à l' (гласная).",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q313",
@@ -6417,7 +6574,8 @@
       "sentence": "Maman va ___ marché chaque samedi.",
       "correctAnswer": "au",
       "hint": "Определите род и число слова «marché».",
-      "explanation": "Верно: à + le = au."
+      "explanation": "Верно: à + le = au.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q314",
@@ -6432,7 +6590,8 @@
       "sentence": "Je dois passer ___ banque avant seize heures.",
       "correctAnswer": "à la",
       "hint": "Определите род и число слова «banque».",
-      "explanation": "Верно: à + la = à la."
+      "explanation": "Верно: à + la = à la.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q315",
@@ -6447,7 +6606,8 @@
       "sentence": "Nous allons ___ opéra vendredi soir.",
       "correctAnswer": "à l'",
       "hint": "Определите род и число слова «opéra».",
-      "explanation": "Верно: à + l' = à l' (гласная)."
+      "explanation": "Верно: à + l' = à l' (гласная).",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q316",
@@ -6462,7 +6622,8 @@
       "sentence": "Tu prends un thé ___ café du coin ?",
       "correctAnswer": "au",
       "hint": "Определите род и число слова «café».",
-      "explanation": "Верно: à + le = au."
+      "explanation": "Верно: à + le = au.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q317",
@@ -6477,7 +6638,8 @@
       "sentence": "Il envoie un colis ___ poste.",
       "correctAnswer": "à la",
       "hint": "Определите род и число слова «poste».",
-      "explanation": "Верно: à + la = à la."
+      "explanation": "Верно: à + la = à la.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q318",
@@ -6492,7 +6654,8 @@
       "sentence": "Ils assistent ___ exposition photo.",
       "correctAnswer": "à l'",
       "hint": "Определите род и число слова «exposition».",
-      "explanation": "Верно: à + l' = à l' (гласная)."
+      "explanation": "Верно: à + l' = à l' (гласная).",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q319",
@@ -6507,7 +6670,8 @@
       "sentence": "Ce soir, nous allons ___ théâtre.",
       "correctAnswer": "au",
       "hint": "Определите род и число слова «théâtre».",
-      "explanation": "Верно: à + le = au."
+      "explanation": "Верно: à + le = au.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q320",
@@ -6522,7 +6686,8 @@
       "sentence": "J'achète un roman ___ librairie.",
       "correctAnswer": "à la",
       "hint": "Определите род и число слова «librairie».",
-      "explanation": "Верно: à + la = à la."
+      "explanation": "Верно: à + la = à la.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q321",
@@ -6543,7 +6708,8 @@
       "correctAnswer": "du",
       "hint": "Проверьте отрицание и род слова «pain».",
       "explanation": "Верно: м.р. → du.",
-      "sentence": "Je prends ___ pain avec mon dîner."
+      "sentence": "Je prends ___ pain avec mon dîner.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q322",
@@ -6564,7 +6730,8 @@
       "correctAnswer": "de la",
       "hint": "Проверьте отрицание и род слова «salade».",
       "explanation": "Верно: ж.р. → de la.",
-      "sentence": "Elle prépare ___ salade verte."
+      "sentence": "Elle prépare ___ salade verte.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q323",
@@ -6585,7 +6752,8 @@
       "correctAnswer": "de l'",
       "hint": "Проверьте отрицание и род слова «eau».",
       "explanation": "Верно: гласная → de l'.",
-      "sentence": "Vous voulez ___ eau minérale ?"
+      "sentence": "Vous voulez ___ eau minérale ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q324",
@@ -6606,7 +6774,8 @@
       "correctAnswer": "des",
       "hint": "Проверьте отрицание и род слова «pâtes».",
       "explanation": "Верно: мн.ч. → des.",
-      "sentence": "Les enfants mangent ___ pâtes."
+      "sentence": "Les enfants mangent ___ pâtes.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q325",
@@ -6627,7 +6796,8 @@
       "correctAnswer": "du",
       "hint": "Проверьте отрицание и род слова «beurre».",
       "explanation": "Верно: м.р. → du.",
-      "sentence": "Il met ___ beurre sur sa tartine."
+      "sentence": "Il met ___ beurre sur sa tartine.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q326",
@@ -6648,7 +6818,8 @@
       "correctAnswer": "de la",
       "hint": "Проверьте отрицание и род слова «confiture».",
       "explanation": "Верно: ж.р. → de la.",
-      "sentence": "Tu veux ___ confiture de fraises ?"
+      "sentence": "Tu veux ___ confiture de fraises ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q327",
@@ -6669,7 +6840,8 @@
       "correctAnswer": "de l'",
       "hint": "Проверьте отрицание и род слова «huile».",
       "explanation": "Верно: немое h → de l'.",
-      "sentence": "Ajoute ___ huile d'olive dans la poêle."
+      "sentence": "Ajoute ___ huile d'olive dans la poêle.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q328",
@@ -6690,7 +6862,8 @@
       "correctAnswer": "des",
       "hint": "Проверьте отрицание и род слова «légumes».",
       "explanation": "Верно: мн.ч. → des.",
-      "sentence": "Le chef coupe ___ légumes frais."
+      "sentence": "Le chef coupe ___ légumes frais.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q329",
@@ -6711,7 +6884,8 @@
       "correctAnswer": "du",
       "hint": "Проверьте отрицание и род слова «lait».",
       "explanation": "Верно: м.р. → du.",
-      "sentence": "Je bois ___ lait chaud le soir."
+      "sentence": "Je bois ___ lait chaud le soir.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q330",
@@ -6732,7 +6906,8 @@
       "correctAnswer": "de la",
       "hint": "Проверьте отрицание и род слова «soupe».",
       "explanation": "Верно: ж.р. → de la.",
-      "sentence": "En hiver, nous mangeons ___ soupe."
+      "sentence": "En hiver, nous mangeons ___ soupe.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q331",
@@ -6753,7 +6928,8 @@
       "correctAnswer": "de l'",
       "hint": "Проверьте отрицание и род слова «orangeade».",
       "explanation": "Верно: гласная → de l'.",
-      "sentence": "Paul commande ___ orangeade bien fraîche."
+      "sentence": "Paul commande ___ orangeade bien fraîche.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q332",
@@ -6774,7 +6950,8 @@
       "correctAnswer": "des",
       "hint": "Проверьте отрицание и род слова «céréales».",
       "explanation": "Верно: мн.ч. → des.",
-      "sentence": "Le matin, Alice prend ___ céréales."
+      "sentence": "Le matin, Alice prend ___ céréales.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q333",
@@ -6795,7 +6972,8 @@
       "correctAnswer": "du",
       "hint": "Проверьте отрицание и род слова «riz».",
       "explanation": "Верно: м.р. → du.",
-      "sentence": "On achète ___ riz basmati ?"
+      "sentence": "On achète ___ riz basmati ?",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q334",
@@ -6816,7 +6994,8 @@
       "correctAnswer": "de la",
       "hint": "Проверьте отрицание и род слова «viande».",
       "explanation": "Верно: после отрицания → de.",
-      "sentence": "Mon voisin ne mange presque pas ___ viande."
+      "sentence": "Mon voisin ne mange presque pas ___ viande.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q335",
@@ -6837,7 +7016,8 @@
       "correctAnswer": "de",
       "hint": "Проверьте отрицание и род слова «sucre».",
       "explanation": "Верно: после ne... jamais → de.",
-      "sentence": "Je ne mets jamais ___ sucre dans le thé."
+      "sentence": "Je ne mets jamais ___ sucre dans le thé.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q336",
@@ -6852,7 +7032,8 @@
       "sentence": "Elle ajoute ___ miel dans son yaourt.",
       "correctAnswer": "du",
       "hint": "Учитывайте отрицание и род слова «miel».",
-      "explanation": "Верно: м.р. → du."
+      "explanation": "Верно: м.р. → du.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q337",
@@ -6867,7 +7048,8 @@
       "sentence": "Il faut acheter ___ farine pour le gâteau.",
       "correctAnswer": "de la",
       "hint": "Учитывайте отрицание и род слова «farine».",
-      "explanation": "Верно: ж.р. → de la."
+      "explanation": "Верно: ж.р. → de la.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q338",
@@ -6882,7 +7064,8 @@
       "sentence": "Ce plat contient ___ ail et du persil.",
       "correctAnswer": "de l'",
       "hint": "Учитывайте отрицание и род слова «ail».",
-      "explanation": "Верно: гласная → de l'."
+      "explanation": "Верно: гласная → de l'.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q339",
@@ -6897,7 +7080,8 @@
       "sentence": "Je cueille ___ poires dans le jardin.",
       "correctAnswer": "des",
       "hint": "Учитывайте отрицание и род слова «poires».",
-      "explanation": "Верно: мн.ч. → des."
+      "explanation": "Верно: мн.ч. → des.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q340",
@@ -6912,7 +7096,8 @@
       "sentence": "Vendredi, nous cuisinons ___ poisson.",
       "correctAnswer": "du",
       "hint": "Учитывайте отрицание и род слова «poisson».",
-      "explanation": "Верно: м.р. → du."
+      "explanation": "Верно: м.р. → du.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q341",
@@ -6927,7 +7112,8 @@
       "sentence": "Ajoutez ___ crème fraîche sur la tarte.",
       "correctAnswer": "de la",
       "hint": "Учитывайте отрицание и род слова «crème».",
-      "explanation": "Верно: ж.р. → de la."
+      "explanation": "Верно: ж.р. → de la.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q342",
@@ -6942,7 +7128,8 @@
       "sentence": "Servez-nous ___ limonade maison.",
       "correctAnswer": "de la",
       "hint": "Учитывайте отрицание и род слова «limonade».",
-      "explanation": "Верно: ж.р. → de la."
+      "explanation": "Верно: ж.р. → de la.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q343",
@@ -6957,7 +7144,8 @@
       "sentence": "Ce marché vend ___ épices rares.",
       "correctAnswer": "des",
       "hint": "Учитывайте отрицание и род слова «épices».",
-      "explanation": "Верно: мн.ч. → des."
+      "explanation": "Верно: мн.ч. → des.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q344",
@@ -6972,7 +7160,8 @@
       "sentence": "Je ne veux pas ___ chocolat ce soir.",
       "correctAnswer": "de",
       "hint": "Учитывайте отрицание и род слова «chocolat».",
-      "explanation": "Верно: после ne... pas → de."
+      "explanation": "Верно: после ne... pas → de.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q345",
@@ -6987,7 +7176,8 @@
       "sentence": "Passe-moi ___ sel, s'il te plaît.",
       "correctAnswer": "du",
       "hint": "Учитывайте отрицание и род слова «sel».",
-      "explanation": "Верно: м.р. → du."
+      "explanation": "Верно: м.р. → du.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q346",
@@ -7008,7 +7198,8 @@
       "correctAnswer": "suis",
       "hint": "Подлежащее — Je.",
       "explanation": "Je + être → suis.",
-      "sentence": "Je ___ (être) content aujourd'hui."
+      "sentence": "Je ___ (être) content aujourd'hui.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q347",
@@ -7023,7 +7214,8 @@
       "sentence": "Tu ___ (être) en retard ce matin.",
       "correctAnswer": "es",
       "hint": "Вспомните спряжение être для Tu.",
-      "explanation": "Tu + être → es."
+      "explanation": "Tu + être → es.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q348",
@@ -7044,7 +7236,8 @@
       "correctAnswer": "est",
       "hint": "Подлежащее — Il.",
       "explanation": "Il + être → est.",
-      "sentence": "Il ___ (être) professeur de français."
+      "sentence": "Il ___ (être) professeur de français.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q349",
@@ -7059,7 +7252,8 @@
       "sentence": "Nous ___ (être) prêts pour le départ.",
       "correctAnswer": "sommes",
       "hint": "Вспомните спряжение être для Nous.",
-      "explanation": "Nous + être → sommes."
+      "explanation": "Nous + être → sommes.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q350",
@@ -7080,7 +7274,8 @@
       "correctAnswer": "êtes",
       "hint": "Подлежащее — Vous.",
       "explanation": "Vous + être → êtes.",
-      "sentence": "Vous ___ (être) très fatigué après le voyage."
+      "sentence": "Vous ___ (être) très fatigué après le voyage.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q351",
@@ -7095,7 +7290,8 @@
       "sentence": "Ils ___ (être) dans le train pour Lille.",
       "correctAnswer": "sont",
       "hint": "Вспомните спряжение être для Ils.",
-      "explanation": "Ils + être → sont."
+      "explanation": "Ils + être → sont.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q352",
@@ -7116,7 +7312,8 @@
       "correctAnswer": "ai",
       "hint": "Подлежащее — Je.",
       "explanation": "Je + avoir → ai.",
-      "sentence": "J'___ (avoir) vingt-quatre ans."
+      "sentence": "J'___ (avoir) vingt-quatre ans.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q353",
@@ -7131,7 +7328,8 @@
       "sentence": "Tu ___ (avoir) un rendez-vous à midi.",
       "correctAnswer": "as",
       "hint": "Вспомните спряжение avoir для Tu.",
-      "explanation": "Tu + avoir → as."
+      "explanation": "Tu + avoir → as.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q354",
@@ -7152,7 +7350,8 @@
       "correctAnswer": "a",
       "hint": "Подлежащее — Elle.",
       "explanation": "Elle + avoir → a.",
-      "sentence": "Elle ___ (avoir) une nouvelle voiture."
+      "sentence": "Elle ___ (avoir) une nouvelle voiture.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q355",
@@ -7167,7 +7366,8 @@
       "sentence": "Nous ___ (avoir) deux chats à la maison.",
       "correctAnswer": "avons",
       "hint": "Вспомните спряжение avoir для Nous.",
-      "explanation": "Nous + avoir → avons."
+      "explanation": "Nous + avoir → avons.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q356",
@@ -7188,7 +7388,8 @@
       "correctAnswer": "avez",
       "hint": "Подлежащее — Vous.",
       "explanation": "Vous + avoir → avez.",
-      "sentence": "Vous ___ (avoir) besoin d'un stylo."
+      "sentence": "Vous ___ (avoir) besoin d'un stylo.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q357",
@@ -7203,7 +7404,8 @@
       "sentence": "Elles ___ (avoir) des cours le mardi.",
       "correctAnswer": "ont",
       "hint": "Вспомните спряжение avoir для Elles.",
-      "explanation": "Elles + avoir → ont."
+      "explanation": "Elles + avoir → ont.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q358",
@@ -7224,7 +7426,8 @@
       "correctAnswer": "vais",
       "hint": "Подлежащее — Je.",
       "explanation": "Je + aller → vais.",
-      "sentence": "Je ___ (aller) au bureau en métro."
+      "sentence": "Je ___ (aller) au bureau en métro.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q359",
@@ -7239,7 +7442,8 @@
       "sentence": "Tu ___ (aller) chez le dentiste demain.",
       "correctAnswer": "vas",
       "hint": "Вспомните спряжение aller для Tu.",
-      "explanation": "Tu + aller → vas."
+      "explanation": "Tu + aller → vas.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q360",
@@ -7260,7 +7464,8 @@
       "correctAnswer": "va",
       "hint": "Подлежащее — On.",
       "explanation": "On + aller → va.",
-      "sentence": "On ___ (aller) à la mer en été."
+      "sentence": "On ___ (aller) à la mer en été.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q361",
@@ -7275,7 +7480,8 @@
       "sentence": "Nous ___ (aller) au marché samedi matin.",
       "correctAnswer": "allons",
       "hint": "Вспомните спряжение aller для Nous.",
-      "explanation": "Nous + aller → allons."
+      "explanation": "Nous + aller → allons.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q362",
@@ -7296,7 +7502,8 @@
       "correctAnswer": "allez",
       "hint": "Подлежащее — Vous.",
       "explanation": "Vous + aller → allez.",
-      "sentence": "Vous ___ (aller) à pied jusqu'au parc."
+      "sentence": "Vous ___ (aller) à pied jusqu'au parc.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q363",
@@ -7311,7 +7518,8 @@
       "sentence": "Ils ___ (aller) en Italie pour Noël.",
       "correctAnswer": "vont",
       "hint": "Вспомните спряжение aller для Ils.",
-      "explanation": "Ils + aller → vont."
+      "explanation": "Ils + aller → vont.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q364",
@@ -7332,7 +7540,8 @@
       "correctAnswer": "fais",
       "hint": "Подлежащее — Je.",
       "explanation": "Je + faire → fais.",
-      "sentence": "Je ___ (faire) du sport trois fois par semaine."
+      "sentence": "Je ___ (faire) du sport trois fois par semaine.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q365",
@@ -7347,7 +7556,8 @@
       "sentence": "Tu ___ (faire) les courses après le travail.",
       "correctAnswer": "fais",
       "hint": "Вспомните спряжение faire для Tu.",
-      "explanation": "Tu + faire → fais."
+      "explanation": "Tu + faire → fais.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q366",
@@ -7368,7 +7578,8 @@
       "correctAnswer": "fait",
       "hint": "Подлежащее — Il.",
       "explanation": "Il + faire → fait.",
-      "sentence": "Il ___ (faire) un gâteau aux pommes."
+      "sentence": "Il ___ (faire) un gâteau aux pommes.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q367",
@@ -7383,7 +7594,8 @@
       "sentence": "Nous ___ (faire) une promenade en forêt.",
       "correctAnswer": "faisons",
       "hint": "Вспомните спряжение faire для Nous.",
-      "explanation": "Nous + faire → faisons."
+      "explanation": "Nous + faire → faisons.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q368",
@@ -7404,7 +7616,8 @@
       "correctAnswer": "faites",
       "hint": "Подлежащее — Vous.",
       "explanation": "Vous + faire → faites.",
-      "sentence": "Vous ___ (faire) de la natation le jeudi."
+      "sentence": "Vous ___ (faire) de la natation le jeudi.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q369",
@@ -7419,7 +7632,8 @@
       "sentence": "Elles ___ (faire) les devoirs dans le salon.",
       "correctAnswer": "font",
       "hint": "Вспомните спряжение faire для Elles.",
-      "explanation": "Elles + faire → font."
+      "explanation": "Elles + faire → font.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q370",
@@ -7440,7 +7654,8 @@
       "correctAnswer": "veux",
       "hint": "Подлежащее — Je.",
       "explanation": "Je + vouloir → veux.",
-      "sentence": "Je ___ (vouloir) un café sans sucre."
+      "sentence": "Je ___ (vouloir) un café sans sucre.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q371",
@@ -7455,7 +7670,8 @@
       "sentence": "Tu ___ (vouloir) apprendre le français vite.",
       "correctAnswer": "veux",
       "hint": "Вспомните спряжение vouloir для Tu.",
-      "explanation": "Tu + vouloir → veux."
+      "explanation": "Tu + vouloir → veux.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q372",
@@ -7476,7 +7692,8 @@
       "correctAnswer": "veut",
       "hint": "Подлежащее — Elle.",
       "explanation": "Elle + vouloir → veut.",
-      "sentence": "Elle ___ (vouloir) réserver une chambre calme."
+      "sentence": "Elle ___ (vouloir) réserver une chambre calme.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q373",
@@ -7491,7 +7708,8 @@
       "sentence": "Nous ___ (vouloir) visiter le musée d'Orsay.",
       "correctAnswer": "voulons",
       "hint": "Вспомните спряжение vouloir для Nous.",
-      "explanation": "Nous + vouloir → voulons."
+      "explanation": "Nous + vouloir → voulons.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q374",
@@ -7512,7 +7730,8 @@
       "correctAnswer": "voulez",
       "hint": "Подлежащее — Vous.",
       "explanation": "Vous + vouloir → voulez.",
-      "sentence": "Vous ___ (vouloir) payer par carte bancaire."
+      "sentence": "Vous ___ (vouloir) payer par carte bancaire.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q375",
@@ -7527,7 +7746,8 @@
       "sentence": "Ils ___ (vouloir) partir tôt demain matin.",
       "correctAnswer": "veulent",
       "hint": "Вспомните спряжение vouloir для Ils.",
-      "explanation": "Ils + vouloir → veulent."
+      "explanation": "Ils + vouloir → veulent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q376",
@@ -7548,7 +7768,8 @@
       "correctAnswer": "peux",
       "hint": "Подлежащее — Je.",
       "explanation": "Je + pouvoir → peux.",
-      "sentence": "Je ___ (pouvoir) t'aider avec tes valises."
+      "sentence": "Je ___ (pouvoir) t'aider avec tes valises.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q377",
@@ -7563,7 +7784,8 @@
       "sentence": "Tu ___ (pouvoir) répéter plus lentement ?",
       "correctAnswer": "peux",
       "hint": "Вспомните спряжение pouvoir для Tu.",
-      "explanation": "Tu + pouvoir → peux."
+      "explanation": "Tu + pouvoir → peux.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q378",
@@ -7584,7 +7806,8 @@
       "correctAnswer": "peut",
       "hint": "Подлежащее — On.",
       "explanation": "On + pouvoir → peut.",
-      "sentence": "On ___ (pouvoir) entrer dans la salle maintenant."
+      "sentence": "On ___ (pouvoir) entrer dans la salle maintenant.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q379",
@@ -7599,7 +7822,8 @@
       "sentence": "Nous ___ (pouvoir) commencer la réunion à dix heures.",
       "correctAnswer": "pouvons",
       "hint": "Вспомните спряжение pouvoir для Nous.",
-      "explanation": "Nous + pouvoir → pouvons."
+      "explanation": "Nous + pouvoir → pouvons.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q380",
@@ -7620,7 +7844,8 @@
       "correctAnswer": "pouvez",
       "hint": "Подлежащее — Vous.",
       "explanation": "Vous + pouvoir → pouvez.",
-      "sentence": "Vous ___ (pouvoir) ouvrir la fenêtre, s'il vous plaît ?"
+      "sentence": "Vous ___ (pouvoir) ouvrir la fenêtre, s'il vous plaît ?",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q381",
@@ -7635,7 +7860,8 @@
       "sentence": "Elles ___ (pouvoir) venir au dîner samedi.",
       "correctAnswer": "peuvent",
       "hint": "Вспомните спряжение pouvoir для Elles.",
-      "explanation": "Elles + pouvoir → peuvent."
+      "explanation": "Elles + pouvoir → peuvent.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q382",
@@ -7656,7 +7882,8 @@
       "correctAnswer": "parle",
       "hint": "Обратите внимание на лицо (Je) и окончание.",
       "explanation": "1-я группа (-er): для Je окончание -e → parle.",
-      "sentence": "Je ___ (parler) français au bureau."
+      "sentence": "Je ___ (parler) français au bureau.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q383",
@@ -7671,7 +7898,8 @@
       "sentence": "Tu ___ (parler) avec la voisine.",
       "correctAnswer": "parles",
       "hint": "Спряжение глагола 1-й группы (-er) для Tu.",
-      "explanation": "1-я группа (-er): для Tu окончание -es → parles."
+      "explanation": "1-я группа (-er): для Tu окончание -es → parles.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q384",
@@ -7692,7 +7920,8 @@
       "correctAnswer": "parlons",
       "hint": "Обратите внимание на лицо (Nous) и окончание.",
       "explanation": "1-я группа (-er): для Nous окончание -ons → parlons.",
-      "sentence": "Nous ___ (parler) très vite au téléphone."
+      "sentence": "Nous ___ (parler) très vite au téléphone.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q385",
@@ -7707,7 +7936,8 @@
       "sentence": "Ils ___ (parler) de leur voyage.",
       "correctAnswer": "parlent",
       "hint": "Спряжение глагола 1-й группы (-er) для Ils.",
-      "explanation": "1-я группа (-er): для Ils окончание -ent → parlent."
+      "explanation": "1-я группа (-er): для Ils окончание -ent → parlent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q386",
@@ -7728,7 +7958,8 @@
       "correctAnswer": "habites",
       "hint": "Обратите внимание на лицо (Tu) и окончание.",
       "explanation": "1-я группа (-er): для Tu окончание -es → habites.",
-      "sentence": "Tu ___ (habiter) à Toulouse."
+      "sentence": "Tu ___ (habiter) à Toulouse.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q387",
@@ -7743,7 +7974,8 @@
       "sentence": "Elle ___ (habiter) dans une petite rue.",
       "correctAnswer": "habite",
       "hint": "Спряжение глагола 1-й группы (-er) для Elle.",
-      "explanation": "1-я группа (-er): для Elle окончание -e → habite."
+      "explanation": "1-я группа (-er): для Elle окончание -e → habite.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q388",
@@ -7764,7 +7996,8 @@
       "correctAnswer": "habitez",
       "hint": "Обратите внимание на лицо (Vous) и окончание.",
       "explanation": "1-я группа (-er): для Vous окончание -ez → habitez.",
-      "sentence": "Vous ___ (habiter) près de la rivière."
+      "sentence": "Vous ___ (habiter) près de la rivière.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q389",
@@ -7779,7 +8012,8 @@
       "sentence": "Elles ___ (habiter) en centre-ville.",
       "correctAnswer": "habitent",
       "hint": "Спряжение глагола 1-й группы (-er) для Elles.",
-      "explanation": "1-я группа (-er): для Elles окончание -ent → habitent."
+      "explanation": "1-я группа (-er): для Elles окончание -ent → habitent.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q390",
@@ -7800,7 +8034,8 @@
       "correctAnswer": "travaille",
       "hint": "Обратите внимание на лицо (Il) и окончание.",
       "explanation": "1-я группа (-er): для Il окончание -e → travaille.",
-      "sentence": "Il ___ (travailler) dans une librairie."
+      "sentence": "Il ___ (travailler) dans une librairie.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q391",
@@ -7815,7 +8050,8 @@
       "sentence": "Nous ___ (travailler) le samedi matin.",
       "correctAnswer": "travaillons",
       "hint": "Спряжение глагола 1-й группы (-er) для Nous.",
-      "explanation": "1-я группа (-er): для Nous окончание -ons → travaillons."
+      "explanation": "1-я группа (-er): для Nous окончание -ons → travaillons.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q392",
@@ -7836,7 +8072,8 @@
       "correctAnswer": "travaillez",
       "hint": "Обратите внимание на лицо (Vous) и окончание.",
       "explanation": "1-я группа (-er): для Vous окончание -ez → travaillez.",
-      "sentence": "Vous ___ (travailler) à distance le lundi."
+      "sentence": "Vous ___ (travailler) à distance le lundi.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q393",
@@ -7851,7 +8088,8 @@
       "sentence": "Ils ___ (travailler) toute la journée.",
       "correctAnswer": "travaillent",
       "hint": "Спряжение глагола 1-й группы (-er) для Ils.",
-      "explanation": "1-я группа (-er): для Ils окончание -ent → travaillent."
+      "explanation": "1-я группа (-er): для Ils окончание -ent → travaillent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q394",
@@ -7872,7 +8110,8 @@
       "correctAnswer": "aime",
       "hint": "Обратите внимание на лицо (Je) и окончание.",
       "explanation": "1-я группа (-er): для Je окончание -e → aime.",
-      "sentence": "J'___ (aimer) les films français."
+      "sentence": "J'___ (aimer) les films français.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q395",
@@ -7887,7 +8126,8 @@
       "sentence": "Elle ___ (aimer) courir le matin.",
       "correctAnswer": "aime",
       "hint": "Спряжение глагола 1-й группы (-er) для Elle.",
-      "explanation": "1-я группа (-er): для Elle окончание -e → aime."
+      "explanation": "1-я группа (-er): для Elle окончание -e → aime.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q396",
@@ -7908,7 +8148,8 @@
       "correctAnswer": "aimons",
       "hint": "Обратите внимание на лицо (Nous) и окончание.",
       "explanation": "1-я группа (-er): для Nous окончание -ons → aimons.",
-      "sentence": "Nous ___ (aimer) le jazz et le blues."
+      "sentence": "Nous ___ (aimer) le jazz et le blues.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q397",
@@ -7923,7 +8164,8 @@
       "sentence": "Elles ___ (aimer) voyager en train.",
       "correctAnswer": "aiment",
       "hint": "Спряжение глагола 1-й группы (-er) для Elles.",
-      "explanation": "1-я группа (-er): для Elles окончание -ent → aiment."
+      "explanation": "1-я группа (-er): для Elles окончание -ent → aiment.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q398",
@@ -7944,7 +8186,8 @@
       "correctAnswer": "écoute",
       "hint": "Обратите внимание на лицо (Je) и окончание.",
       "explanation": "1-я группа (-er): для Je окончание -e → écoute.",
-      "sentence": "J'___ (écouter) un podcast chaque jour."
+      "sentence": "J'___ (écouter) un podcast chaque jour.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q399",
@@ -7959,7 +8202,8 @@
       "sentence": "Tu ___ (écouter) la radio en cuisinant.",
       "correctAnswer": "écoutes",
       "hint": "Спряжение глагола 1-й группы (-er) для Tu.",
-      "explanation": "1-я группа (-er): для Tu окончание -es → écoutes."
+      "explanation": "1-я группа (-er): для Tu окончание -es → écoutes.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q400",
@@ -7980,7 +8224,8 @@
       "correctAnswer": "écoutons",
       "hint": "Обратите внимание на лицо (Nous) и окончание.",
       "explanation": "1-я группа (-er): для Nous окончание -ons → écoutons.",
-      "sentence": "Nous ___ (écouter) de la musique douce."
+      "sentence": "Nous ___ (écouter) de la musique douce.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q401",
@@ -7995,7 +8240,8 @@
       "sentence": "Ils ___ (écouter) les explications du guide.",
       "correctAnswer": "écoutent",
       "hint": "Спряжение глагола 1-й группы (-er) для Ils.",
-      "explanation": "1-я группа (-er): для Ils окончание -ent → écoutent."
+      "explanation": "1-я группа (-er): для Ils окончание -ent → écoutent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q402",
@@ -8016,7 +8262,8 @@
       "correctAnswer": "regardes",
       "hint": "Обратите внимание на лицо (Tu) и окончание.",
       "explanation": "1-я группа (-er): для Tu окончание -es → regardes.",
-      "sentence": "Tu ___ (regarder) un documentaire."
+      "sentence": "Tu ___ (regarder) un documentaire.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q403",
@@ -8031,7 +8278,8 @@
       "sentence": "Elle ___ (regarder) les photos de vacances.",
       "correctAnswer": "regarde",
       "hint": "Спряжение глагола 1-й группы (-er) для Elle.",
-      "explanation": "1-я группа (-er): для Elle окончание -e → regarde."
+      "explanation": "1-я группа (-er): для Elle окончание -e → regarde.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q404",
@@ -8052,7 +8300,8 @@
       "correctAnswer": "regardez",
       "hint": "Обратите внимание на лицо (Vous) и окончание.",
       "explanation": "1-я группа (-er): для Vous окончание -ez → regardez.",
-      "sentence": "Vous ___ (regarder) la carte du métro."
+      "sentence": "Vous ___ (regarder) la carte du métro.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q405",
@@ -8067,7 +8316,8 @@
       "sentence": "Elles ___ (regarder) le match ensemble.",
       "correctAnswer": "regardent",
       "hint": "Спряжение глагола 1-й группы (-er) для Elles.",
-      "explanation": "1-я группа (-er): для Elles окончание -ent → regardent."
+      "explanation": "1-я группа (-er): для Elles окончание -ent → regardent.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q406",
@@ -8088,7 +8338,8 @@
       "correctAnswer": "mange",
       "hint": "Обратите внимание на лицо (Il) и окончание.",
       "explanation": "1-я группа (-er): для Il окончание -e → mange.",
-      "sentence": "Il ___ (manger) une pomme à midi."
+      "sentence": "Il ___ (manger) une pomme à midi.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q407",
@@ -8103,7 +8354,8 @@
       "sentence": "Nous ___ (manger) au café du quartier.",
       "correctAnswer": "mangeons",
       "hint": "Спряжение глагола 1-й группы (-er) для Nous.",
-      "explanation": "Глагол на -ger: для nous сохраняется e → mangeons."
+      "explanation": "Глагол на -ger: для nous сохраняется e → mangeons.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q408",
@@ -8124,7 +8376,8 @@
       "correctAnswer": "mangez",
       "hint": "Обратите внимание на лицо (Vous) и окончание.",
       "explanation": "1-я группа (-er): для Vous окончание -ez → mangez.",
-      "sentence": "Vous ___ (manger) du poisson frais."
+      "sentence": "Vous ___ (manger) du poisson frais.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q409",
@@ -8139,7 +8392,8 @@
       "sentence": "Ils ___ (manger) rarement tard le soir.",
       "correctAnswer": "mangent",
       "hint": "Спряжение глагола 1-й группы (-er) для Ils.",
-      "explanation": "1-я группа (-er): для Ils окончание -ent → mangent."
+      "explanation": "1-я группа (-er): для Ils окончание -ent → mangent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q410",
@@ -8160,7 +8414,8 @@
       "correctAnswer": "commence",
       "hint": "Обратите внимание на лицо (Je) и окончание.",
       "explanation": "1-я группа (-er): для Je окончание -e → commence.",
-      "sentence": "Je ___ (commencer) le cours à neuf heures."
+      "sentence": "Je ___ (commencer) le cours à neuf heures.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q411",
@@ -8175,7 +8430,8 @@
       "sentence": "Elle ___ (commencer) un nouveau cahier.",
       "correctAnswer": "commence",
       "hint": "Спряжение глагола 1-й группы (-er) для Elle.",
-      "explanation": "1-я группа (-er): для Elle окончание -e → commence."
+      "explanation": "1-я группа (-er): для Elle окончание -e → commence.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q412",
@@ -8196,7 +8452,8 @@
       "correctAnswer": "commençons",
       "hint": "Обратите внимание на лицо (Nous) и окончание.",
       "explanation": "Глагол на -cer: для nous пишется ç → commençons.",
-      "sentence": "Nous ___ (commencer) la journée tôt."
+      "sentence": "Nous ___ (commencer) la journée tôt.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q413",
@@ -8211,7 +8468,8 @@
       "sentence": "Elles ___ (commencer) l'exercice numéro deux.",
       "correctAnswer": "commencent",
       "hint": "Спряжение глагола 1-й группы (-er) для Elles.",
-      "explanation": "1-я группа (-er): для Elles окончание -ent → commencent."
+      "explanation": "1-я группа (-er): для Elles окончание -ent → commencent.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q414",
@@ -8232,7 +8490,8 @@
       "correctAnswer": "voyage",
       "hint": "Обратите внимание на лицо (Je) и окончание.",
       "explanation": "1-я группа (-er): для Je окончание -e → voyage.",
-      "sentence": "Je ___ (voyager) en bus régional."
+      "sentence": "Je ___ (voyager) en bus régional.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q415",
@@ -8247,7 +8506,8 @@
       "sentence": "Tu ___ (voyager) souvent pour le travail.",
       "correctAnswer": "voyages",
       "hint": "Спряжение глагола 1-й группы (-er) для Tu.",
-      "explanation": "1-я группа (-er): для Tu окончание -es → voyages."
+      "explanation": "1-я группа (-er): для Tu окончание -es → voyages.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q416",
@@ -8268,7 +8528,8 @@
       "correctAnswer": "voyageons",
       "hint": "Обратите внимание на лицо (Nous) и окончание.",
       "explanation": "Глагол на -ger: для nous сохраняется e → voyageons.",
-      "sentence": "Nous ___ (voyager) avec un sac léger."
+      "sentence": "Nous ___ (voyager) avec un sac léger.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q417",
@@ -8283,7 +8544,8 @@
       "sentence": "Ils ___ (voyager) en Europe cet été.",
       "correctAnswer": "voyagent",
       "hint": "Спряжение глагола 1-й группы (-er) для Ils.",
-      "explanation": "1-я группа (-er): для Ils окончание -ent → voyagent."
+      "explanation": "1-я группа (-er): для Ils окончание -ent → voyagent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q418",
@@ -8304,7 +8566,8 @@
       "correctAnswer": "cherches",
       "hint": "Обратите внимание на лицо (Tu) и окончание.",
       "explanation": "1-я группа (-er): для Tu окончание -es → cherches.",
-      "sentence": "Tu ___ (chercher) mes clés partout."
+      "sentence": "Tu ___ (chercher) mes clés partout.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q419",
@@ -8319,7 +8582,8 @@
       "sentence": "Elle ___ (chercher) une boulangerie ouverte.",
       "correctAnswer": "cherche",
       "hint": "Спряжение глагола 1-й группы (-er) для Elle.",
-      "explanation": "1-я группа (-er): для Elle окончание -e → cherche."
+      "explanation": "1-я группа (-er): для Elle окончание -e → cherche.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q420",
@@ -8340,7 +8604,8 @@
       "correctAnswer": "cherchez",
       "hint": "Обратите внимание на лицо (Vous) и окончание.",
       "explanation": "1-я группа (-er): для Vous окончание -ez → cherchez.",
-      "sentence": "Vous ___ (chercher) un hôtel pas cher."
+      "sentence": "Vous ___ (chercher) un hôtel pas cher.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q421",
@@ -8355,7 +8620,8 @@
       "sentence": "Elles ___ (chercher) un bon dictionnaire.",
       "correctAnswer": "cherchent",
       "hint": "Спряжение глагола 1-й группы (-er) для Elles.",
-      "explanation": "1-я группа (-er): для Elles окончание -ent → cherchent."
+      "explanation": "1-я группа (-er): для Elles окончание -ent → cherchent.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q422",
@@ -8376,7 +8642,8 @@
       "correctAnswer": "joue",
       "hint": "Обратите внимание на лицо (Il) и окончание.",
       "explanation": "1-я группа (-er): для Il окончание -e → joue.",
-      "sentence": "Il ___ (jouer) au tennis le dimanche."
+      "sentence": "Il ___ (jouer) au tennis le dimanche.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q423",
@@ -8391,7 +8658,8 @@
       "sentence": "Nous ___ (jouer) de la guitare le soir.",
       "correctAnswer": "jouons",
       "hint": "Спряжение глагола 1-й группы (-er) для Nous.",
-      "explanation": "1-я группа (-er): для Nous окончание -ons → jouons."
+      "explanation": "1-я группа (-er): для Nous окончание -ons → jouons.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q424",
@@ -8412,7 +8680,8 @@
       "correctAnswer": "jouez",
       "hint": "Обратите внимание на лицо (Vous) и окончание.",
       "explanation": "1-я группа (-er): для Vous окончание -ez → jouez.",
-      "sentence": "Vous ___ (jouer) aux échecs après dîner."
+      "sentence": "Vous ___ (jouer) aux échecs après dîner.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q425",
@@ -8427,7 +8696,8 @@
       "sentence": "Ils ___ (jouer) dans le parc voisin.",
       "correctAnswer": "jouent",
       "hint": "Спряжение глагола 1-й группы (-er) для Ils.",
-      "explanation": "1-я группа (-er): для Ils окончание -ent → jouent."
+      "explanation": "1-я группа (-er): для Ils окончание -ent → jouent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q426",
@@ -8448,7 +8718,8 @@
       "correctAnswer": "étudie",
       "hint": "Обратите внимание на лицо (Je) и окончание.",
       "explanation": "1-я группа (-er): для Je окончание -e → étudie.",
-      "sentence": "J'___ (étudier) la grammaire française."
+      "sentence": "J'___ (étudier) la grammaire française.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q427",
@@ -8463,7 +8734,8 @@
       "sentence": "Elle ___ (étudier) à la médiathèque.",
       "correctAnswer": "étudie",
       "hint": "Спряжение глагола 1-й группы (-er) для Elle.",
-      "explanation": "1-я группа (-er): для Elle окончание -e → étudie."
+      "explanation": "1-я группа (-er): для Elle окончание -e → étudie.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q428",
@@ -8484,7 +8756,8 @@
       "correctAnswer": "étudions",
       "hint": "Обратите внимание на лицо (Nous) и окончание.",
       "explanation": "1-я группа (-er): для Nous окончание -ons → étudions.",
-      "sentence": "Nous ___ (étudier) tous les soirs."
+      "sentence": "Nous ___ (étudier) tous les soirs.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q429",
@@ -8499,7 +8772,8 @@
       "sentence": "Elles ___ (étudier) l'art contemporain.",
       "correctAnswer": "étudient",
       "hint": "Спряжение глагола 1-й группы (-er) для Elles.",
-      "explanation": "1-я группа (-er): для Elles окончание -ent → étudient."
+      "explanation": "1-я группа (-er): для Elles окончание -ent → étudient.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q430",
@@ -8520,7 +8794,8 @@
       "correctAnswer": "donne",
       "hint": "Обратите внимание на лицо (Je) и окончание.",
       "explanation": "1-я группа (-er): для Je окончание -e → donne.",
-      "sentence": "Je ___ (donner) mon numéro à Julie."
+      "sentence": "Je ___ (donner) mon numéro à Julie.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q431",
@@ -8535,7 +8810,8 @@
       "sentence": "Tu ___ (donner) un bon conseil.",
       "correctAnswer": "donnes",
       "hint": "Спряжение глагола 1-й группы (-er) для Tu.",
-      "explanation": "1-я группа (-er): для Tu окончание -es → donnes."
+      "explanation": "1-я группа (-er): для Tu окончание -es → donnes.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q432",
@@ -8556,7 +8832,8 @@
       "correctAnswer": "donnons",
       "hint": "Обратите внимание на лицо (Nous) и окончание.",
       "explanation": "1-я группа (-er): для Nous окончание -ons → donnons.",
-      "sentence": "Nous ___ (donner) les tickets au contrôleur."
+      "sentence": "Nous ___ (donner) les tickets au contrôleur.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q433",
@@ -8571,7 +8848,8 @@
       "sentence": "Ils ___ (donner) le menu aux clients.",
       "correctAnswer": "donnent",
       "hint": "Спряжение глагола 1-й группы (-er) для Ils.",
-      "explanation": "1-я группа (-er): для Ils окончание -ent → donnent."
+      "explanation": "1-я группа (-er): для Ils окончание -ent → donnent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q434",
@@ -8592,7 +8870,8 @@
       "correctAnswer": "fermes",
       "hint": "Обратите внимание на лицо (Tu) и окончание.",
       "explanation": "1-я группа (-er): для Tu окончание -es → fermes.",
-      "sentence": "Tu ___ (fermer) la porte à clé."
+      "sentence": "Tu ___ (fermer) la porte à clé.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q435",
@@ -8607,7 +8886,8 @@
       "sentence": "Elle ___ (fermer) le magasin à vingt heures.",
       "correctAnswer": "ferme",
       "hint": "Спряжение глагола 1-й группы (-er) для Elle.",
-      "explanation": "1-я группа (-er): для Elle окончание -e → ferme."
+      "explanation": "1-я группа (-er): для Elle окончание -e → ferme.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q436",
@@ -8628,7 +8908,8 @@
       "correctAnswer": "fermez",
       "hint": "Обратите внимание на лицо (Vous) и окончание.",
       "explanation": "1-я группа (-er): для Vous окончание -ez → fermez.",
-      "sentence": "Vous ___ (fermer) les fenêtres avant la pluie."
+      "sentence": "Vous ___ (fermer) les fenêtres avant la pluie.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q437",
@@ -8643,7 +8924,8 @@
       "sentence": "Elles ___ (fermer) mon ordinateur tard.",
       "correctAnswer": "ferment",
       "hint": "Спряжение глагола 1-й группы (-er) для Elles.",
-      "explanation": "1-я группа (-er): для Elles окончание -ent → ferment."
+      "explanation": "1-я группа (-er): для Elles окончание -ent → ferment.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q438",
@@ -8664,7 +8946,8 @@
       "correctAnswer": "visite",
       "hint": "Обратите внимание на лицо (Il) и окончание.",
       "explanation": "1-я группа (-er): для Il окончание -e → visite.",
-      "sentence": "Il ___ (visiter) la cathédrale de Reims."
+      "sentence": "Il ___ (visiter) la cathédrale de Reims.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q439",
@@ -8679,7 +8962,8 @@
       "sentence": "Nous ___ (visiter) le château de Chambord.",
       "correctAnswer": "visitons",
       "hint": "Спряжение глагола 1-й группы (-er) для Nous.",
-      "explanation": "1-я группа (-er): для Nous окончание -ons → visitons."
+      "explanation": "1-я группа (-er): для Nous окончание -ons → visitons.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q440",
@@ -8700,7 +8984,8 @@
       "correctAnswer": "visitez",
       "hint": "Обратите внимание на лицо (Vous) и окончание.",
       "explanation": "1-я группа (-er): для Vous окончание -ez → visitez.",
-      "sentence": "Vous ___ (visiter) les vieux quartiers."
+      "sentence": "Vous ___ (visiter) les vieux quartiers.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q441",
@@ -8715,7 +9000,8 @@
       "sentence": "Ils ___ (visiter) des musées gratuits.",
       "correctAnswer": "visitent",
       "hint": "Спряжение глагола 1-й группы (-er) для Ils.",
-      "explanation": "1-я группа (-er): для Ils окончание -ent → visitent."
+      "explanation": "1-я группа (-er): для Ils окончание -ent → visitent.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q442",
@@ -8736,7 +9022,8 @@
       "correctAnswer": "prépare",
       "hint": "Обратите внимание на лицо (Je) и окончание.",
       "explanation": "1-я группа (-er): для Je окончание -e → prépare.",
-      "sentence": "Je ___ (préparer) le petit-déjeuner."
+      "sentence": "Je ___ (préparer) le petit-déjeuner.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q443",
@@ -8751,7 +9038,8 @@
       "sentence": "Elle ___ (préparer) une valise pour Lyon.",
       "correctAnswer": "prépare",
       "hint": "Спряжение глагола 1-й группы (-er) для Elle.",
-      "explanation": "1-я группа (-er): для Elle окончание -e → prépare."
+      "explanation": "1-я группа (-er): для Elle окончание -e → prépare.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q444",
@@ -8772,7 +9060,8 @@
       "correctAnswer": "préparons",
       "hint": "Обратите внимание на лицо (Nous) и окончание.",
       "explanation": "1-я группа (-er): для Nous окончание -ons → préparons.",
-      "sentence": "Nous ___ (préparer) le repas de fête."
+      "sentence": "Nous ___ (préparer) le repas de fête.",
+      "ruleId": "fr-present-er"
     },
     {
       "id": "fr-q445",
@@ -8787,7 +9076,8 @@
       "sentence": "Elles ___ (préparer) un exposé clair.",
       "correctAnswer": "préparent",
       "hint": "Спряжение глагола 1-й группы (-er) для Elles.",
-      "explanation": "1-я группа (-er): для Elles окончание -ent → préparent."
+      "explanation": "1-я группа (-er): для Elles окончание -ent → préparent.",
+      "ruleId": "fr-present-core-verbs"
     },
     {
       "id": "fr-q446",
@@ -8808,7 +9098,8 @@
       "correctAnswer": "mon",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "frère (м.р. ед.ч.) → mon.",
-      "sentence": "C'est ___ frère, il s'appelle Thomas."
+      "sentence": "C'est ___ frère, il s'appelle Thomas.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q447",
@@ -8829,7 +9120,8 @@
       "correctAnswer": "ma",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "sœur (ж.р. ед.ч.) → ma.",
-      "sentence": "Voici ___ sœur, elle habite à Nantes."
+      "sentence": "Voici ___ sœur, elle habite à Nantes.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q448",
@@ -8850,7 +9142,8 @@
       "correctAnswer": "mes",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "clés (мн.ч.) → mes.",
-      "sentence": "Je cherche ___ clés dans la cuisine."
+      "sentence": "Je cherche ___ clés dans la cuisine.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q449",
@@ -8871,7 +9164,8 @@
       "correctAnswer": "ton",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "sac (м.р. ед.ч.) → ton.",
-      "sentence": "Où est ___ sac à dos ?"
+      "sentence": "Où est ___ sac à dos ?",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q450",
@@ -8892,7 +9186,8 @@
       "correctAnswer": "ta",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "carte (ж.р. ед.ч.) → ta.",
-      "sentence": "Tu as pris ___ carte bancaire ?"
+      "sentence": "Tu as pris ___ carte bancaire ?",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q451",
@@ -8913,7 +9208,8 @@
       "correctAnswer": "tes",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "lunettes (мн.ч.) → tes.",
-      "sentence": "N'oublie pas ___ lunettes de soleil !"
+      "sentence": "N'oublie pas ___ lunettes de soleil !",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q452",
@@ -8934,7 +9230,8 @@
       "correctAnswer": "sa",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "valise (ж.р. ед.ч.) → sa.",
-      "sentence": "Paul prépare ___ valise pour demain."
+      "sentence": "Paul prépare ___ valise pour demain.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q453",
@@ -8955,7 +9252,8 @@
       "correctAnswer": "son",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "journal (м.р. ед.ч.) → son.",
-      "sentence": "Julie lit ___ journal préféré."
+      "sentence": "Julie lit ___ journal préféré.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q454",
@@ -8976,7 +9274,8 @@
       "correctAnswer": "ses",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "chaussures (мн.ч.) → ses.",
-      "sentence": "Il range ___ chaussures dans l'entrée."
+      "sentence": "Il range ___ chaussures dans l'entrée.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q455",
@@ -8997,7 +9296,8 @@
       "correctAnswer": "mon",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "amie начинается с гласной → mon amie.",
-      "sentence": "C'est ___ amie italienne, Laura."
+      "sentence": "C'est ___ amie italienne, Laura.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q456",
@@ -9018,7 +9318,8 @@
       "correctAnswer": "ton",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "école начинается с гласной → ton école.",
-      "sentence": "Tu aimes ___ école de langue ?"
+      "sentence": "Tu aimes ___ école de langue ?",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q457",
@@ -9039,7 +9340,8 @@
       "correctAnswer": "son",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "entreprise (ж.р. на гласную) → son entreprise.",
-      "sentence": "Marc adore ___ entreprise actuelle."
+      "sentence": "Marc adore ___ entreprise actuelle.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q458",
@@ -9060,7 +9362,8 @@
       "correctAnswer": "son",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "histoire (ж.р., немое h) → son histoire.",
-      "sentence": "Elle nous raconte ___ histoire d'enfance."
+      "sentence": "Elle nous raconte ___ histoire d'enfance.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q459",
@@ -9081,7 +9384,8 @@
       "correctAnswer": "votre",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "adresse (ед.ч., вы) → votre.",
-      "sentence": "Notez ___ adresse ici, s'il vous plaît."
+      "sentence": "Notez ___ adresse ici, s'il vous plaît.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q460",
@@ -9102,7 +9406,8 @@
       "correctAnswer": "vos",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "billets (мн.ч., вы) → vos.",
-      "sentence": "Montrez-moi ___ billets, s'il vous plaît."
+      "sentence": "Montrez-moi ___ billets, s'il vous plaît.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q461",
@@ -9123,7 +9428,8 @@
       "correctAnswer": "notre",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "quartier (ед.ч., мы) → notre.",
-      "sentence": "Nous aimons beaucoup ___ quartier."
+      "sentence": "Nous aimons beaucoup ___ quartier.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q462",
@@ -9144,7 +9450,8 @@
       "correctAnswer": "nos",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "voisins (мн.ч., мы) → nos.",
-      "sentence": "Nous invitons ___ voisins au barbecue."
+      "sentence": "Nous invitons ___ voisins au barbecue.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q463",
@@ -9165,7 +9472,8 @@
       "correctAnswer": "leur",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "chambre (ед.ч., они) → leur.",
-      "sentence": "Les enfants rangent ___ chambre."
+      "sentence": "Les enfants rangent ___ chambre.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q464",
@@ -9186,7 +9494,8 @@
       "correctAnswer": "leurs",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "voitures (мн.ч., они) → leurs.",
-      "sentence": "Ils lavent ___ voitures le week-end."
+      "sentence": "Ils lavent ___ voitures le week-end.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q465",
@@ -9207,7 +9516,8 @@
       "correctAnswer": "mon",
       "hint": "Согласуйте с родом и числом самого предмета.",
       "explanation": "idée (ж.р. на гласную) → mon idée.",
-      "sentence": "C'est ___ idée pour le projet d'été."
+      "sentence": "C'est ___ idée pour le projet d'été.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q466",
@@ -9222,7 +9532,8 @@
       "sentence": "J'apporte ___ passeport à l'aéroport. (мой)",
       "correctAnswer": "mon",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "passeport (м.р. ед.ч.) → mon."
+      "explanation": "passeport (м.р. ед.ч.) → mon.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q467",
@@ -9237,7 +9548,8 @@
       "sentence": "Je prends ___ veste grise. (моя)",
       "correctAnswer": "ma",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "veste (ж.р. ед.ч.) → ma."
+      "explanation": "veste (ж.р. ед.ч.) → ma.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q468",
@@ -9252,7 +9564,8 @@
       "sentence": "Je fais ___ devoirs maintenant. (мои)",
       "correctAnswer": "mes",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "devoirs (мн.ч.) → mes."
+      "explanation": "devoirs (мн.ч.) → mes.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q469",
@@ -9267,7 +9580,8 @@
       "sentence": "Tu connais ___ adresse e-mail ? (твой/твоя)",
       "correctAnswer": "ton",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "adresse начинается с гласной → ton adresse."
+      "explanation": "adresse начинается с гласной → ton adresse.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q470",
@@ -9282,7 +9596,8 @@
       "sentence": "Tu as perdu ___ téléphone ? (твой)",
       "correctAnswer": "ton",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "téléphone (м.р. ед.ч.) → ton."
+      "explanation": "téléphone (м.р. ед.ч.) → ton.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q471",
@@ -9297,7 +9612,8 @@
       "sentence": "Tu ranges ___ affaires ? (твои)",
       "correctAnswer": "tes",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "affaires (мн.ч.) → tes."
+      "explanation": "affaires (мн.ч.) → tes.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q472",
@@ -9312,7 +9628,8 @@
       "sentence": "Marie appelle ___ père chaque soir. (её)",
       "correctAnswer": "son",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "père (м.р. ед.ч.) → son."
+      "explanation": "père (м.р. ед.ч.) → son.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q473",
@@ -9327,7 +9644,8 @@
       "sentence": "Lucas vend ___ bicyclette bleue. (его)",
       "correctAnswer": "sa",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "bicyclette (ж.р. ед.ч.) → sa."
+      "explanation": "bicyclette (ж.р. ед.ч.) → sa.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q474",
@@ -9342,7 +9660,8 @@
       "sentence": "Elle aide ___ cousins samedi. (её)",
       "correctAnswer": "ses",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "cousins (мн.ч.) → ses."
+      "explanation": "cousins (мн.ч.) → ses.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q475",
@@ -9357,7 +9676,8 @@
       "sentence": "Nous préparons ___ café ensemble. (наш)",
       "correctAnswer": "notre",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "café (ед.ч.) → notre."
+      "explanation": "café (ед.ч.) → notre.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q476",
@@ -9372,7 +9692,8 @@
       "sentence": "Nous prenons ___ parapluies. (наши)",
       "correctAnswer": "nos",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "parapluies (мн.ч.) → nos."
+      "explanation": "parapluies (мн.ч.) → nos.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q477",
@@ -9387,7 +9708,8 @@
       "sentence": "Vous aimez ___ nouveau bureau ? (ваш)",
       "correctAnswer": "votre",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "bureau (ед.ч.) → votre."
+      "explanation": "bureau (ед.ч.) → votre.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q478",
@@ -9402,7 +9724,8 @@
       "sentence": "Vous oubliez ___ gants sur le banc. (ваши)",
       "correctAnswer": "vos",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "gants (мн.ч.) → vos."
+      "explanation": "gants (мн.ч.) → vos.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q479",
@@ -9417,7 +9740,8 @@
       "sentence": "Ils aiment ___ professeur de maths. (их)",
       "correctAnswer": "leur",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "professeur (ед.ч.) → leur."
+      "explanation": "professeur (ед.ч.) → leur.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q480",
@@ -9432,7 +9756,8 @@
       "sentence": "Elles cherchent ___ clés partout. (их)",
       "correctAnswer": "leurs",
       "hint": "Помните про правило гласной для ж.р. (mon/ton/son).",
-      "explanation": "clés (мн.ч.) → leurs."
+      "explanation": "clés (мн.ч.) → leurs.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q481",
@@ -9453,7 +9778,8 @@
       "correctAnswer": "vais",
       "hint": "Подлежащее — Je.",
       "explanation": "Futur Proche: Je vais + inf.",
-      "sentence": "Je ___ prendre le métro ce soir."
+      "sentence": "Je ___ prendre le métro ce soir.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q482",
@@ -9474,7 +9800,8 @@
       "correctAnswer": "vas",
       "hint": "Подлежащее — Tu.",
       "explanation": "Futur Proche: Tu vas + inf.",
-      "sentence": "Tu ___ acheter des baguettes demain."
+      "sentence": "Tu ___ acheter des baguettes demain.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q483",
@@ -9495,7 +9822,8 @@
       "correctAnswer": "va",
       "hint": "Подлежащее — Il.",
       "explanation": "Futur Proche: Il va + inf.",
-      "sentence": "Il ___ regarder le film tout à l'heure."
+      "sentence": "Il ___ regarder le film tout à l'heure.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q484",
@@ -9516,7 +9844,8 @@
       "correctAnswer": "va",
       "hint": "Подлежащее — Elle.",
       "explanation": "Futur Proche: Elle va + inf.",
-      "sentence": "Elle ___ préparer une tarte ce week-end."
+      "sentence": "Elle ___ préparer une tarte ce week-end.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q485",
@@ -9537,7 +9866,8 @@
       "correctAnswer": "allons",
       "hint": "Подлежащее — Nous.",
       "explanation": "Futur Proche: Nous allons + inf.",
-      "sentence": "Nous ___ partir en vacances lundi."
+      "sentence": "Nous ___ partir en vacances lundi.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q486",
@@ -9558,7 +9888,8 @@
       "correctAnswer": "allez",
       "hint": "Подлежащее — Vous.",
       "explanation": "Futur Proche: Vous allez + inf.",
-      "sentence": "Vous ___ visiter Bordeaux bientôt."
+      "sentence": "Vous ___ visiter Bordeaux bientôt.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q487",
@@ -9579,7 +9910,8 @@
       "correctAnswer": "vont",
       "hint": "Подлежащее — Ils.",
       "explanation": "Futur Proche: Ils vont + inf.",
-      "sentence": "Ils ___ manger au restaurant ce soir."
+      "sentence": "Ils ___ manger au restaurant ce soir.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q488",
@@ -9600,7 +9932,8 @@
       "correctAnswer": "vont",
       "hint": "Подлежащее — Elles.",
       "explanation": "Futur Proche: Elles vont + inf.",
-      "sentence": "Elles ___ étudier pour l'examen demain."
+      "sentence": "Elles ___ étudier pour l'examen demain.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q489",
@@ -9621,7 +9954,8 @@
       "correctAnswer": "va",
       "hint": "Подлежащее — On.",
       "explanation": "Futur Proche: On va + inf.",
-      "sentence": "On ___ boire un café après la pause."
+      "sentence": "On ___ boire un café après la pause.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q490",
@@ -9642,7 +9976,8 @@
       "correctAnswer": "vais",
       "hint": "Подлежащее — Je.",
       "explanation": "Futur Proche: Je vais + inf.",
-      "sentence": "Je ___ téléphoner à ma grand-mère ce soir."
+      "sentence": "Je ___ téléphoner à ma grand-mère ce soir.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q491",
@@ -9663,7 +9998,8 @@
       "correctAnswer": "vas",
       "hint": "Подлежащее — Tu.",
       "explanation": "Futur Proche: Tu vas + inf.",
-      "sentence": "Tu ___ finir ce livre cette semaine."
+      "sentence": "Tu ___ finir ce livre cette semaine.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q492",
@@ -9684,7 +10020,8 @@
       "correctAnswer": "va",
       "hint": "Подлежащее — Il.",
       "explanation": "Futur Proche: Il va + inf.",
-      "sentence": "Il ___ pleuvoir cet après-midi."
+      "sentence": "Il ___ pleuvoir cet après-midi.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q493",
@@ -9705,7 +10042,8 @@
       "correctAnswer": "allons",
       "hint": "Подлежащее — Nous.",
       "explanation": "Futur Proche: Nous allons + inf.",
-      "sentence": "Nous ___ réserver deux billets tout de suite."
+      "sentence": "Nous ___ réserver deux billets tout de suite.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q494",
@@ -9726,7 +10064,8 @@
       "correctAnswer": "allez",
       "hint": "Подлежащее — Vous.",
       "explanation": "Futur Proche: Vous allez + inf.",
-      "sentence": "Vous ___ rencontrer le directeur demain."
+      "sentence": "Vous ___ rencontrer le directeur demain.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q495",
@@ -9747,7 +10086,8 @@
       "correctAnswer": "vont",
       "hint": "Подлежащее — Ils.",
       "explanation": "Futur Proche: Ils vont + inf.",
-      "sentence": "Ils ___ déménager à Lyon en septembre."
+      "sentence": "Ils ___ déménager à Lyon en septembre.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q496",
@@ -9762,7 +10102,8 @@
       "sentence": "Je ___ faire du sport demain matin.",
       "correctAnswer": "vais",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Je vais + inf."
+      "explanation": "Je vais + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q497",
@@ -9777,7 +10118,8 @@
       "sentence": "Tu ___ dormir tôt ce soir.",
       "correctAnswer": "vas",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Tu vas + inf."
+      "explanation": "Tu vas + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q498",
@@ -9792,7 +10134,8 @@
       "sentence": "Elle ___ envoyer le message bientôt.",
       "correctAnswer": "va",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Elle va + inf."
+      "explanation": "Elle va + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q499",
@@ -9807,7 +10150,8 @@
       "sentence": "On ___ prendre le bus numéro 12.",
       "correctAnswer": "va",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "On va + inf."
+      "explanation": "On va + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q500",
@@ -9822,7 +10166,8 @@
       "sentence": "Nous ___ cuisiner des pâtes ensemble.",
       "correctAnswer": "allons",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Nous allons + inf."
+      "explanation": "Nous allons + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q501",
@@ -9837,7 +10182,8 @@
       "sentence": "Vous ___ ouvrir le magasin à neuf heures.",
       "correctAnswer": "allez",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Vous allez + inf."
+      "explanation": "Vous allez + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q502",
@@ -9852,7 +10198,8 @@
       "sentence": "Elles ___ prendre le train de huit heures.",
       "correctAnswer": "vont",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Elles vont + inf."
+      "explanation": "Elles vont + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q503",
@@ -9867,7 +10214,8 @@
       "sentence": "Il ___ changer de travail ce mois-ci.",
       "correctAnswer": "va",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Il va + inf."
+      "explanation": "Il va + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q504",
@@ -9882,7 +10230,8 @@
       "sentence": "Je ___ écouter ce disque ce soir.",
       "correctAnswer": "vais",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Je vais + inf."
+      "explanation": "Je vais + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q505",
@@ -9897,7 +10246,8 @@
       "sentence": "Tu ___ apprendre cette chanson vite.",
       "correctAnswer": "vas",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Tu vas + inf."
+      "explanation": "Tu vas + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q506",
@@ -9912,7 +10262,8 @@
       "sentence": "Nous ___ nettoyer l'appartement samedi.",
       "correctAnswer": "allons",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Nous allons + inf."
+      "explanation": "Nous allons + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q507",
@@ -9927,7 +10278,8 @@
       "sentence": "Ils ___ jouer au football dans le parc.",
       "correctAnswer": "vont",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Ils vont + inf."
+      "explanation": "Ils vont + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q508",
@@ -9942,7 +10294,8 @@
       "sentence": "Elle ___ choisir une robe rouge.",
       "correctAnswer": "va",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Elle va + inf."
+      "explanation": "Elle va + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q509",
@@ -9957,7 +10310,8 @@
       "sentence": "Vous ___ commander une salade fraîche.",
       "correctAnswer": "allez",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Vous allez + inf."
+      "explanation": "Vous allez + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q510",
@@ -9972,7 +10326,8 @@
       "sentence": "Je ___ écrire une carte postale de Nice.",
       "correctAnswer": "vais",
       "hint": "Futur Proche = aller (в Présent) + инфинитив.",
-      "explanation": "Je vais + inf."
+      "explanation": "Je vais + inf.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q511",
@@ -9993,7 +10348,8 @@
       "correctAnswer": "ai",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "manger спрягается с avoir (j'ai mangé).",
-      "sentence": "Hier, j'___ mangé dans un petit bistrot."
+      "sentence": "Hier, j'___ mangé dans un petit bistrot.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q512",
@@ -10014,7 +10370,8 @@
       "correctAnswer": "est",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "arriver — глагол движения с être.",
-      "sentence": "Elle ___ arrivée à la gare à dix heures."
+      "sentence": "Elle ___ arrivée à la gare à dix heures.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q513",
@@ -10035,7 +10392,8 @@
       "correctAnswer": "avons",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "visiter спрягается с avoir.",
-      "sentence": "Nous ___ visité le château hier matin."
+      "sentence": "Nous ___ visité le château hier matin.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q514",
@@ -10056,7 +10414,8 @@
       "correctAnswer": "sont",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "aller спрягается с être (ils sont allés).",
-      "sentence": "Ils ___ allés au cinéma vendredi."
+      "sentence": "Ils ___ allés au cinéma vendredi.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q515",
@@ -10077,7 +10436,8 @@
       "correctAnswer": "as",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "finir → tu as fini.",
-      "sentence": "Tu ___ fini ton déjeuner ?"
+      "sentence": "Tu ___ fini ton déjeuner ?",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q516",
@@ -10098,7 +10458,8 @@
       "correctAnswer": "partie",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "С être согласование ж.р.: partie.",
-      "sentence": "Marie est ___ (partir) en Espagne lundi."
+      "sentence": "Marie est ___ (partir) en Espagne lundi.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q517",
@@ -10119,7 +10480,8 @@
       "correctAnswer": "venus",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "С être согласование м.р. мн.ч.: venus.",
-      "sentence": "Paul et Marc sont ___ (venir) en bus."
+      "sentence": "Paul et Marc sont ___ (venir) en bus.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q518",
@@ -10140,7 +10502,8 @@
       "correctAnswer": "restées",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "С être согласование ж.р. мн.ч.: restées.",
-      "sentence": "Elles sont ___ (rester) chez elles."
+      "sentence": "Elles sont ___ (rester) chez elles.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q519",
@@ -10161,7 +10524,8 @@
       "correctAnswer": "pris",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от prendre — pris.",
-      "sentence": "J'ai ___ (prendre) un jus d'orange."
+      "sentence": "J'ai ___ (prendre) un jus d'orange.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q520",
@@ -10182,7 +10546,8 @@
       "correctAnswer": "fait",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от faire — fait.",
-      "sentence": "Elle a ___ (faire) un très bon gâteau."
+      "sentence": "Elle a ___ (faire) un très bon gâteau.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q521",
@@ -10203,7 +10568,8 @@
       "correctAnswer": "bu",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от boire — bu.",
-      "sentence": "Nous avons ___ (boire) de l'eau gazeuse."
+      "sentence": "Nous avons ___ (boire) de l'eau gazeuse.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q522",
@@ -10224,7 +10590,8 @@
       "correctAnswer": "lu",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от lire — lu.",
-      "sentence": "Tu as ___ (lire) ce message ?"
+      "sentence": "Tu as ___ (lire) ce message ?",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q523",
@@ -10245,7 +10612,8 @@
       "correctAnswer": "vu",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от voir — vu.",
-      "sentence": "Il a ___ (voir) un chien dans la rue."
+      "sentence": "Il a ___ (voir) un chien dans la rue.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q524",
@@ -10266,7 +10634,8 @@
       "correctAnswer": "écrit",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от écrire — écrit.",
-      "sentence": "Vous avez ___ (écrire) une belle lettre."
+      "sentence": "Vous avez ___ (écrire) une belle lettre.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q525",
@@ -10287,7 +10656,8 @@
       "correctAnswer": "dit",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от dire — dit.",
-      "sentence": "Ils ont ___ (dire) bonjour à tous."
+      "sentence": "Ils ont ___ (dire) bonjour à tous.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q526",
@@ -10308,7 +10678,8 @@
       "correctAnswer": "mis",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от mettre — mis.",
-      "sentence": "Elle a ___ (mettre) son manteau gris."
+      "sentence": "Elle a ___ (mettre) son manteau gris.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q527",
@@ -10329,7 +10700,8 @@
       "correctAnswer": "eu",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от avoir — eu.",
-      "sentence": "J'ai ___ (avoir) une journée très chargée."
+      "sentence": "J'ai ___ (avoir) une journée très chargée.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q528",
@@ -10350,7 +10722,8 @@
       "correctAnswer": "été",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "Participe passé от être — été.",
-      "sentence": "Nous avons ___ (être) très contents."
+      "sentence": "Nous avons ___ (être) très contents.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q529",
@@ -10371,7 +10744,8 @@
       "correctAnswer": "descendu",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "descendre (без прямого доп.) → être.",
-      "sentence": "Il est ___ (descendre) au deuxième arrêt."
+      "sentence": "Il est ___ (descendre) au deuxième arrêt.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q530",
@@ -10392,7 +10766,8 @@
       "correctAnswer": "entrées",
       "hint": "Проверьте вспомогательный глагол (avoir/être) и причастие.",
       "explanation": "entrer с être, ж.р. мн.ч. → entrées.",
-      "sentence": "Elles sont ___ (entrer) dans la boutique."
+      "sentence": "Elles sont ___ (entrer) dans la boutique.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q531",
@@ -10407,7 +10782,8 @@
       "sentence": "Hier soir, nous ___ (regarder, только aux.) un film.",
       "correctAnswer": "avons",
       "hint": "Помните про согласование с être.",
-      "explanation": "regarder → avons regardé."
+      "explanation": "regarder → avons regardé.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q532",
@@ -10422,7 +10798,8 @@
       "sentence": "Samedi, elle ___ (aller, только aux.) à la plage.",
       "correctAnswer": "est",
       "hint": "Помните про согласование с être.",
-      "explanation": "aller → est allée."
+      "explanation": "aller → est allée.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q533",
@@ -10437,7 +10814,8 @@
       "sentence": "J'___ (parler, только aux.) avec le vendeur.",
       "correctAnswer": "ai",
       "hint": "Помните про согласование с être.",
-      "explanation": "parler → ai parlé."
+      "explanation": "parler → ai parlé.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q534",
@@ -10452,7 +10830,8 @@
       "sentence": "Ils ___ (naître, только aux.) à Marseille.",
       "correctAnswer": "sont",
       "hint": "Помните про согласование с être.",
-      "explanation": "naître всегда спрягается с être."
+      "explanation": "naître всегда спрягается с être.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q535",
@@ -10467,7 +10846,8 @@
       "sentence": "Tu ___ (écouter, только aux.) la radio ?",
       "correctAnswer": "as",
       "hint": "Помните про согласование с être.",
-      "explanation": "écouter → as écouté."
+      "explanation": "écouter → as écouté.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q536",
@@ -10482,7 +10862,8 @@
       "sentence": "Claire est ___ (tomber) dans le jardin.",
       "correctAnswer": "tombée",
       "hint": "Помните про согласование с être.",
-      "explanation": "tomber с être, ж.р. → tombée."
+      "explanation": "tomber с être, ж.р. → tombée.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q537",
@@ -10497,7 +10878,8 @@
       "sentence": "Lucas est ___ (sortir) avec son chien.",
       "correctAnswer": "sorti",
       "hint": "Помните про согласование с être.",
-      "explanation": "sortir с être, м.р. → sorti."
+      "explanation": "sortir с être, м.р. → sorti.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q538",
@@ -10512,7 +10894,8 @@
       "sentence": "Nous sommes ___ (monter) au cinquième étage.",
       "correctAnswer": "montés",
       "hint": "Помните про согласование с être.",
-      "explanation": "monter с être, мн.ч. → montés."
+      "explanation": "monter с être, мн.ч. → montés.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q539",
@@ -10527,7 +10910,8 @@
       "sentence": "J'ai ___ (dormir) huit heures cette nuit.",
       "correctAnswer": "dormi",
       "hint": "Помните про согласование с être.",
-      "explanation": "dormir → dormi."
+      "explanation": "dormir → dormi.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q540",
@@ -10542,7 +10926,8 @@
       "sentence": "Elle a ___ (choisir) une jupe verte.",
       "correctAnswer": "choisi",
       "hint": "Помните про согласование с être.",
-      "explanation": "choisir → choisi."
+      "explanation": "choisir → choisi.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q541",
@@ -10557,7 +10942,8 @@
       "sentence": "Tu as ___ (attendre) longtemps ?",
       "correctAnswer": "attendu",
       "hint": "Помните про согласование с être.",
-      "explanation": "attendre → attendu."
+      "explanation": "attendre → attendu.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q542",
@@ -10572,7 +10958,8 @@
       "sentence": "Nous avons ___ (vendre) l'ancien vélo.",
       "correctAnswer": "vendu",
       "hint": "Помните про согласование с être.",
-      "explanation": "vendre → vendu."
+      "explanation": "vendre → vendu.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q543",
@@ -10587,7 +10974,8 @@
       "sentence": "Il a ___ (comprendre) la règle facilement.",
       "correctAnswer": "compris",
       "hint": "Помните про согласование с être.",
-      "explanation": "comprendre → compris."
+      "explanation": "comprendre → compris.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q544",
@@ -10602,7 +10990,8 @@
       "sentence": "Vous avez ___ (ouvrir) la boîte ?",
       "correctAnswer": "ouvert",
       "hint": "Помните про согласование с être.",
-      "explanation": "ouvrir → ouvert."
+      "explanation": "ouvrir → ouvert.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q545",
@@ -10617,7 +11006,8 @@
       "sentence": "Elles ont ___ (pouvoir) arriver à l'heure.",
       "correctAnswer": "pu",
       "hint": "Помните про согласование с être.",
-      "explanation": "pouvoir → pu."
+      "explanation": "pouvoir → pu.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q546",
@@ -10638,7 +11028,8 @@
       "correctAnswer": "ne ... pas",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "Базовое отрицание: ne ... pas.",
-      "sentence": "Je ___ parle ___ italien."
+      "sentence": "Je ___ parle ___ italien.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q547",
@@ -10659,7 +11050,8 @@
       "correctAnswer": "ne ... jamais",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "«Никогда» → ne ... jamais.",
-      "sentence": "Il ___ va ___ à la piscine en hiver."
+      "sentence": "Il ___ va ___ à la piscine en hiver.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q548",
@@ -10680,7 +11072,8 @@
       "correctAnswer": "plus",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "ne ... plus de = больше нет.",
-      "sentence": "Nous n'avons ___ de café à la maison."
+      "sentence": "Nous n'avons ___ de café à la maison.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q549",
@@ -10701,7 +11094,8 @@
       "correctAnswer": "de",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "После ne... pas артикль un → de.",
-      "sentence": "Tu as un chien ? — Non, je n'ai pas ___ chien."
+      "sentence": "Tu as un chien ? — Non, je n'ai pas ___ chien.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q550",
@@ -10722,7 +11116,8 @@
       "correctAnswer": "de",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "После отрицания частичный du → de.",
-      "sentence": "Elle ne mange pas ___ poisson."
+      "sentence": "Elle ne mange pas ___ poisson.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q551",
@@ -10743,7 +11138,8 @@
       "correctAnswer": "de",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "После отрицания des → de.",
-      "sentence": "Il n'achète pas ___ pommes aujourd'hui."
+      "sentence": "Il n'achète pas ___ pommes aujourd'hui.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q552",
@@ -10764,7 +11160,8 @@
       "correctAnswer": "un",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "С глаголом être артикль un НЕ меняется на de.",
-      "sentence": "Ce n'est pas ___ problème grave."
+      "sentence": "Ce n'est pas ___ problème grave.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q553",
@@ -10785,7 +11182,8 @@
       "correctAnswer": "rien",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "«Ничего не смотрит» → ne ... rien.",
-      "sentence": "Il ne regarde ___ le matin."
+      "sentence": "Il ne regarde ___ le matin.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q554",
@@ -10806,7 +11204,8 @@
       "correctAnswer": "personne",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "«Никого не знаю» → ne ... personne.",
-      "sentence": "Je ne connais ___ dans cette ville."
+      "sentence": "Je ne connais ___ dans cette ville.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q555",
@@ -10827,7 +11226,8 @@
       "correctAnswer": "n' ... plus",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "Элизия перед гласной: n'habite plus.",
-      "sentence": "Elle ___ habite ___ à Paris."
+      "sentence": "Elle ___ habite ___ à Paris.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q556",
@@ -10848,7 +11248,8 @@
       "correctAnswer": "ne ... de",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "ne ... pas de + сущ.",
-      "sentence": "Tu prends du sucre ? — Non, je ___ prends pas ___ sucre."
+      "sentence": "Tu prends du sucre ? — Non, je ___ prends pas ___ sucre.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q557",
@@ -10869,7 +11270,8 @@
       "correctAnswer": "ne",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "Отрицание в Futur Proche обнимает aller.",
-      "sentence": "Je ___ vais pas travailler demain."
+      "sentence": "Je ___ vais pas travailler demain.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q558",
@@ -10890,7 +11292,8 @@
       "correctAnswer": "n'",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "Элизия ne → n' перед avons.",
-      "sentence": "Nous ___ avons pas vu le film."
+      "sentence": "Nous ___ avons pas vu le film.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q559",
@@ -10911,7 +11314,8 @@
       "correctAnswer": "n'",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "Элизия n' перед est.",
-      "sentence": "Il ___ est jamais en retard."
+      "sentence": "Il ___ est jamais en retard.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q560",
@@ -10932,7 +11336,8 @@
       "correctAnswer": "ni ... ni",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "ni ... ni = ни ... ни.",
-      "sentence": "Elle ne veut ___ de thé ___ de café."
+      "sentence": "Elle ne veut ___ de thé ___ de café.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q561",
@@ -10953,7 +11358,8 @@
       "correctAnswer": "d'",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "Перед гласной de → d'.",
-      "sentence": "Je n'ai pas ___ ordinateur portable."
+      "sentence": "Je n'ai pas ___ ordinateur portable.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q562",
@@ -10974,7 +11380,8 @@
       "correctAnswer": "aucun",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "aucun + м.р. ед.ч. (никакого шума).",
-      "sentence": "Il n'y a ___ bruit dans ce parc."
+      "sentence": "Il n'y a ___ bruit dans ce parc.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q563",
@@ -10995,7 +11402,8 @@
       "correctAnswer": "ne",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "Перед согласной пишется ne.",
-      "sentence": "Non merci, je ___ bois pas d'alcool."
+      "sentence": "Non merci, je ___ bois pas d'alcool.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q564",
@@ -11016,7 +11424,8 @@
       "correctAnswer": "jamais",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "Краткий ответ «никогда» — jamais.",
-      "sentence": "Tu travailles le dimanche ? — Non, ___ !"
+      "sentence": "Tu travailles le dimanche ? — Non, ___ !",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q565",
@@ -11037,7 +11446,8 @@
       "correctAnswer": "de",
       "hint": "Следите за элизией (ne → n') и заменой артикля на de/d'.",
       "explanation": "После ne... pas артикль des → de.",
-      "sentence": "Est-ce qu'il a des frères ? — Non, il n'a pas ___ frères."
+      "sentence": "Est-ce qu'il a des frères ? — Non, il n'a pas ___ frères.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q566",
@@ -11056,7 +11466,8 @@
         "j'ai vingt-deux ans"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "Возраст выражается через avoir: J'ai 22 ans."
+      "explanation": "Возраст выражается через avoir: J'ai 22 ans.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q567",
@@ -11128,7 +11539,8 @@
         "mon école"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "Перед женским существительным на гласную → mon."
+      "explanation": "Перед женским существительным на гласную → mon.",
+      "ruleId": "fr-gender-number"
     },
     {
       "id": "fr-q571",
@@ -11164,7 +11576,8 @@
         "du parc"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "Слияние: de + le = du."
+      "explanation": "Слияние: de + le = du.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q573",
@@ -11182,7 +11595,8 @@
         "est-ce qu'il"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "Элизия: que + il → qu'il."
+      "explanation": "Элизия: que + il → qu'il.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q574",
@@ -11200,7 +11614,8 @@
         "une sœur"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "sœur — женского рода → une sœur."
+      "explanation": "sœur — женского рода → une sœur.",
+      "ruleId": "fr-gender-number"
     },
     {
       "id": "fr-q575",
@@ -11254,7 +11669,8 @@
         "je ne vais pas"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "В Futur Proche ne... pas обнимает aller."
+      "explanation": "В Futur Proche ne... pas обнимает aller.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q578",
@@ -11272,7 +11688,8 @@
         "est allée"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "С être нужно согласование ж.р.: allée."
+      "explanation": "С être нужно согласование ж.р.: allée.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q579",
@@ -11290,7 +11707,8 @@
         "du"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "Управление: près de + le = près du."
+      "explanation": "Управление: près de + le = près du.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q580",
@@ -11309,7 +11727,8 @@
         "pas de vélo"
       ],
       "hint": "Проверьте артикль, род, спряжение или слияние.",
-      "explanation": "После ne... pas артикль un → de."
+      "explanation": "После ne... pas артикль un → de.",
+      "ruleId": "fr-articles"
     },
     {
       "id": "fr-q581",
@@ -11330,7 +11749,8 @@
       "correctAnswer": "Où",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "Вопрос о месте → Où (где).",
-      "sentence": "___ habitez-vous ? — À Bordeaux."
+      "sentence": "___ habitez-vous ? — À Bordeaux.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q582",
@@ -11351,7 +11771,8 @@
       "correctAnswer": "Quand",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "Вопрос о времени → Quand (когда).",
-      "sentence": "___ arrive le train ? — À quatorze heures."
+      "sentence": "___ arrive le train ? — À quatorze heures.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q583",
@@ -11372,7 +11793,8 @@
       "correctAnswer": "Pourquoi",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "Ответ parce que → вопрос Pourquoi.",
-      "sentence": "___ étudiez-vous le français ? — Parce que j'adore la culture."
+      "sentence": "___ étudiez-vous le français ? — Parce que j'adore la culture.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q584",
@@ -11393,7 +11815,8 @@
       "correctAnswer": "Comment",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "Вопрос о состоянии → Comment ça va ?",
-      "sentence": "___ ça va aujourd'hui ?"
+      "sentence": "___ ça va aujourd'hui ?",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q585",
@@ -11414,7 +11837,8 @@
       "correctAnswer": "Combien",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "Вопрос о цене/количестве → Combien.",
-      "sentence": "___ coûte ce pull bleu ?"
+      "sentence": "___ coûte ce pull bleu ?",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q586",
@@ -11435,7 +11859,8 @@
       "correctAnswer": "Qui",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "Вопрос о человеке → Qui (кого/кто).",
-      "sentence": "___ est-ce que tu appelles ? — Mon frère."
+      "sentence": "___ est-ce que tu appelles ? — Mon frère.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q587",
@@ -11456,7 +11881,8 @@
       "correctAnswer": "Qu'",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "Перед гласной que → Qu' (Qu'est-ce que).",
-      "sentence": "___ est-ce que tu veux manger ?"
+      "sentence": "___ est-ce que tu veux manger ?",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q588",
@@ -11477,7 +11903,8 @@
       "correctAnswer": "Quelle",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "heure — ж.р. ед.ч. → Quelle.",
-      "sentence": "___ heure est-il ?"
+      "sentence": "___ heure est-il ?",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q589",
@@ -11498,7 +11925,8 @@
       "correctAnswer": "Quel",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "numéro — м.р. ед.ч. → Quel.",
-      "sentence": "___ est ton numéro de téléphone ?"
+      "sentence": "___ est ton numéro de téléphone ?",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q590",
@@ -11519,7 +11947,8 @@
       "correctAnswer": "Quels",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "sports — м.р. мн.ч. → Quels.",
-      "sentence": "___ sports aimez-vous pratiquer ?"
+      "sentence": "___ sports aimez-vous pratiquer ?",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q591",
@@ -11540,7 +11969,8 @@
       "correctAnswer": "Quelles",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "langues — ж.р. мн.ч. → Quelles.",
-      "sentence": "___ langues parles-tu ?"
+      "sentence": "___ langues parles-tu ?",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q592",
@@ -11561,7 +11991,8 @@
       "correctAnswer": "Est",
       "hint": "Определите, о чем спрашивают (место, время, причина, род/число).",
       "explanation": "Универсальный оборот вопроса: Est-ce que.",
-      "sentence": "___-ce que vous prenez le métro ?"
+      "sentence": "___-ce que vous prenez le métro ?",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q593",
@@ -11576,7 +12007,8 @@
       "sentence": "Est-ce ___ tu travailles lundi ?",
       "correctAnswer": "que",
       "hint": "Учитывайте род существительного и элизию.",
-      "explanation": "Перед согласной (tu) пишется que."
+      "explanation": "Перед согласной (tu) пишется que.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q594",
@@ -11591,7 +12023,8 @@
       "sentence": "Est-ce ___ elle parle espagnol ?",
       "correctAnswer": "qu'",
       "hint": "Учитывайте род существительного и элизию.",
-      "explanation": "Перед гласной (elle) → qu'."
+      "explanation": "Перед гласной (elle) → qu'.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q595",
@@ -11606,7 +12039,8 @@
       "sentence": "___ de personnes viennent ce soir ?",
       "correctAnswer": "Combien",
       "hint": "Учитывайте род существительного и элизию.",
-      "explanation": "Combien de + сущ. (сколько человек)."
+      "explanation": "Combien de + сущ. (сколько человек).",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q596",
@@ -11621,7 +12055,8 @@
       "sentence": "De ___ ville venez-vous ?",
       "correctAnswer": "quelle",
       "hint": "Учитывайте род существительного и элизию.",
-      "explanation": "ville — ж.р. ед.ч. → quelle."
+      "explanation": "ville — ж.р. ед.ч. → quelle.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q597",
@@ -11636,7 +12071,8 @@
       "sentence": "À ___ heure ouvre la banque ?",
       "correctAnswer": "quelle",
       "hint": "Учитывайте род существительного и элизию.",
-      "explanation": "heure — ж.р. ед.ч. → quelle."
+      "explanation": "heure — ж.р. ед.ч. → quelle.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q598",
@@ -11651,7 +12087,8 @@
       "sentence": "___ jour sommes-nous aujourd'hui ?",
       "correctAnswer": "Quel",
       "hint": "Учитывайте род существительного и элизию.",
-      "explanation": "jour — м.р. ед.ч. → Quel."
+      "explanation": "jour — м.р. ед.ч. → Quel.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q599",
@@ -11666,7 +12103,8 @@
       "sentence": "Tu pars ___ vacances ? — En août.",
       "correctAnswer": "quand en",
       "hint": "Учитывайте род существительного и элизию.",
-      "explanation": "Вопрос о времени → quand en."
+      "explanation": "Вопрос о времени → quand en.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q600",
@@ -11681,7 +12119,8 @@
       "sentence": "___ est le mot de passe du wi-fi ?",
       "correctAnswer": "Quel",
       "hint": "Учитывайте род существительного и элизию.",
-      "explanation": "mot — м.р. ед.ч. → Quel."
+      "explanation": "mot — м.р. ед.ч. → Quel.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q601",
@@ -11702,7 +12141,8 @@
       "correctAnswer": "à",
       "hint": "Проверьте страну/город, транспорт или маркер времени.",
       "explanation": "С городами всегда предлог à.",
-      "sentence": "J'habite ___ Paris depuis deux ans."
+      "sentence": "J'habite ___ Paris depuis deux ans.",
+      "ruleId": "fr-gender-number"
     },
     {
       "id": "fr-q602",
@@ -11912,7 +12352,8 @@
       "correctAnswer": "depuis",
       "hint": "Проверьте страну/город, транспорт или маркер времени.",
       "explanation": "Действие продолжается до сих пор → depuis.",
-      "sentence": "Je travaille ici ___ 2022."
+      "sentence": "Je travaille ici ___ 2022.",
+      "ruleId": "fr-gender-number"
     },
     {
       "id": "fr-q612",
@@ -13053,7 +13494,8 @@
       ],
       "correctAnswer": "Tu habites près du parc ?",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Интонационный вопрос."
+      "explanation": "Интонационный вопрос.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q673",
@@ -13074,7 +13516,8 @@
       ],
       "correctAnswer": "Elle aime le chocolat chaud.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Прилагательное цвета/свойства после сущ."
+      "explanation": "Прилагательное цвета/свойства после сущ.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q674",
@@ -13118,7 +13561,8 @@
       ],
       "correctAnswer": "Est-ce que vous parlez anglais ?",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Est-ce que + S + V + O."
+      "explanation": "Est-ce que + S + V + O.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q676",
@@ -13140,7 +13584,8 @@
       ],
       "correctAnswer": "Je ne mange pas de viande.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "ne... pas + de."
+      "explanation": "ne... pas + de.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q677",
@@ -13162,7 +13607,8 @@
       ],
       "correctAnswer": "Il n'a pas le temps aujourd'hui.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "n'a pas le temps."
+      "explanation": "n'a pas le temps.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q678",
@@ -13184,7 +13630,8 @@
       ],
       "correctAnswer": "Je vais acheter du pain frais.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Futur Proche."
+      "explanation": "Futur Proche.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q679",
@@ -13206,7 +13653,8 @@
       ],
       "correctAnswer": "Demain, nous allons visiter le musée.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Время в начале + Futur Proche."
+      "explanation": "Время в начале + Futur Proche.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q680",
@@ -13228,7 +13676,8 @@
       ],
       "correctAnswer": "Hier, j'ai pris le train tôt.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Passé Composé с avoir."
+      "explanation": "Passé Composé с avoir.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q681",
@@ -13250,7 +13699,8 @@
       ],
       "correctAnswer": "Marie est arrivée en retard hier.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Passé Composé с être + ж.р."
+      "explanation": "Passé Composé с être + ж.р.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q682",
@@ -13274,7 +13724,8 @@
       ],
       "correctAnswer": "Où est la boulangerie la plus proche ?",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Вопрос о месте."
+      "explanation": "Вопрос о месте.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q683",
@@ -13296,7 +13747,8 @@
       ],
       "correctAnswer": "C'est une petite ville très calme.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "petite перед сущ., calme после."
+      "explanation": "petite перед сущ., calme после.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q684",
@@ -13319,7 +13771,8 @@
       ],
       "correctAnswer": "Combien coûte un billet de métro ?",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Вопрос о цене."
+      "explanation": "Вопрос о цене.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q685",
@@ -13364,7 +13817,8 @@
       ],
       "correctAnswer": "Ils travaillent ensemble tous les jours.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Частотность в конце."
+      "explanation": "Частотность в конце.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q687",
@@ -13410,7 +13864,8 @@
       ],
       "correctAnswer": "Nous ne voulons pas prendre le taxi.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Отрицание перед инфинитивом."
+      "explanation": "Отрицание перед инфинитивом.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q689",
@@ -13433,7 +13888,8 @@
       ],
       "correctAnswer": "Est-ce qu'il fait beau à Lyon ?",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Вопрос о погоде."
+      "explanation": "Вопрос о погоде.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q690",
@@ -13479,7 +13935,8 @@
       ],
       "correctAnswer": "Quand est-ce que le cours commence ?",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Quand est-ce que + S + V."
+      "explanation": "Quand est-ce que + S + V.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q692",
@@ -13548,7 +14005,8 @@
       ],
       "correctAnswer": "Paul lit son journal devant la fenêtre.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Притяжательное + предлог места."
+      "explanation": "Притяжательное + предлог места.",
+      "ruleId": "fr-possessives"
     },
     {
       "id": "fr-q695",
@@ -13571,7 +14029,8 @@
       ],
       "correctAnswer": "Nous sommes restés à la maison dimanche.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Passé Composé с être."
+      "explanation": "Passé Composé с être.",
+      "ruleId": "fr-passe-compose"
     },
     {
       "id": "fr-q696",
@@ -13594,7 +14053,8 @@
       ],
       "correctAnswer": "Pourquoi est-ce que tu es fatigué ?",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Вопрос с pourquoi."
+      "explanation": "Вопрос с pourquoi.",
+      "ruleId": "fr-questions"
     },
     {
       "id": "fr-q697",
@@ -13618,7 +14078,8 @@
       ],
       "correctAnswer": "Il y a deux chaises dans la chambre.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Конструкция il y a."
+      "explanation": "Конструкция il y a.",
+      "ruleId": "fr-pronoms-cod-coi"
     },
     {
       "id": "fr-q698",
@@ -13641,7 +14102,8 @@
       ],
       "correctAnswer": "Elle va mettre sa nouvelle robe bleue.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Futur Proche + порядок прилагательных."
+      "explanation": "Futur Proche + порядок прилагательных.",
+      "ruleId": "fr-futur-proche"
     },
     {
       "id": "fr-q699",
@@ -13666,7 +14128,8 @@
       ],
       "correctAnswer": "Je ne vais pas regarder la télé ce soir.",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Отрицательный Futur Proche."
+      "explanation": "Отрицательный Futur Proche.",
+      "ruleId": "fr-negation"
     },
     {
       "id": "fr-q700",
@@ -13689,7 +14152,743 @@
       ],
       "correctAnswer": "Tu veux venir chez moi samedi ?",
       "hint": "Проверьте порядок слов, отрицание и прилагательные.",
-      "explanation": "Приглашение с chez moi."
+      "explanation": "Приглашение с chez moi.",
+      "ruleId": "fr-questions"
+    },
+    {
+      "id": "fr-topic-001",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Tenses · Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Imparfait:",
+      "sentence": "Quand j'étais petit, je ___ chez ma grand-mère.",
+      "options": [
+        "habitais",
+        "ai habité",
+        "habite",
+        "habiterai"
+      ],
+      "correctAnswer": "habitais",
+      "explanation": "Привычка или длительное состояние в прошлом → Imparfait.",
+      "ruleId": "fr-imparfait"
+    },
+    {
+      "id": "fr-topic-002",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Tenses · Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Imparfait:",
+      "sentence": "Il ___ beau quand nous sommes sortis.",
+      "options": [
+        "faisait",
+        "a fait",
+        "fait",
+        "fera"
+      ],
+      "correctAnswer": "faisait",
+      "explanation": "Описание погоды (фон) в прошлом → Imparfait.",
+      "ruleId": "fr-imparfait"
+    },
+    {
+      "id": "fr-topic-003",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Tenses · Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Imparfait:",
+      "sentence": "Tous les étés, nous ___ au bord de la mer.",
+      "options": [
+        "allions",
+        "sommes allés",
+        "allons",
+        "irons"
+      ],
+      "correctAnswer": "allions",
+      "explanation": "Повторяющееся действие (tous les étés) → Imparfait.",
+      "ruleId": "fr-imparfait"
+    },
+    {
+      "id": "fr-topic-004",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Tenses · Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Imparfait:",
+      "sentence": "Avant, elle ___ beaucoup de romans policiers.",
+      "options": [
+        "lisait",
+        "a lu",
+        "lit",
+        "lira"
+      ],
+      "correctAnswer": "lisait",
+      "explanation": "Регулярная привычка в прошлом → Imparfait.",
+      "ruleId": "fr-imparfait"
+    },
+    {
+      "id": "fr-topic-005",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Tenses · Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Imparfait:",
+      "sentence": "À cette époque, ils ___ un petit appartement.",
+      "options": [
+        "avaient",
+        "ont eu",
+        "ont",
+        "auront"
+      ],
+      "correctAnswer": "avaient",
+      "explanation": "Состояние/владение в прошлом → Imparfait (avoir → av-).",
+      "ruleId": "fr-imparfait"
+    },
+    {
+      "id": "fr-topic-006",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Tenses · Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Imparfait:",
+      "sentence": "Tu ___ souvent de la musique en étudiant.",
+      "options": [
+        "écoutais",
+        "as écouté",
+        "écoutes",
+        "écouteras"
+      ],
+      "correctAnswer": "écoutais",
+      "explanation": "Повторяющееся действие с souvent → Imparfait.",
+      "ruleId": "fr-imparfait"
+    },
+    {
+      "id": "fr-topic-007",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Tenses · Imparfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Imparfait:",
+      "sentence": "Il ___ déjà nuit quand le train est arrivé.",
+      "options": [
+        "était",
+        "a été",
+        "est",
+        "sera"
+      ],
+      "correctAnswer": "était",
+      "explanation": "Фон повествования (была уже ночь) → Imparfait от être (ét-).",
+      "ruleId": "fr-imparfait"
+    },
+    {
+      "id": "fr-topic-008",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Plus-que-parfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Plus-que-parfait:",
+      "sentence": "J'ai mangé le gâteau qu'elle ___.",
+      "options": [
+        "avait préparé",
+        "a préparé",
+        "préparait",
+        "préparera"
+      ],
+      "correctAnswer": "avait préparé",
+      "explanation": "Действие произошло раньше другого в прошлом → Plus-que-parfait.",
+      "ruleId": "fr-plus-que-parfait"
+    },
+    {
+      "id": "fr-topic-009",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Plus-que-parfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Plus-que-parfait:",
+      "sentence": "Quand je suis arrivé, le bus ___ déjà parti.",
+      "options": [
+        "était",
+        "est",
+        "avait",
+        "sera"
+      ],
+      "correctAnswer": "était",
+      "explanation": "partir спрягается с être → était déjà parti.",
+      "ruleId": "fr-plus-que-parfait"
+    },
+    {
+      "id": "fr-topic-010",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Plus-que-parfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Plus-que-parfait:",
+      "sentence": "Il a dit qu'il ___ son téléphone.",
+      "options": [
+        "avait perdu",
+        "a perdu",
+        "perdait",
+        "perdra"
+      ],
+      "correctAnswer": "avait perdu",
+      "explanation": "Предшествующее действие в косвенной речи → Plus-que-parfait.",
+      "ruleId": "fr-plus-que-parfait"
+    },
+    {
+      "id": "fr-topic-011",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Plus-que-parfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Plus-que-parfait:",
+      "sentence": "Nous ___ déjà vu ce film avant hier.",
+      "options": [
+        "avions",
+        "avons",
+        "étions",
+        "serions"
+      ],
+      "correctAnswer": "avions",
+      "explanation": "Plus-que-parfait для nous с avoir → avions vu.",
+      "ruleId": "fr-plus-que-parfait"
+    },
+    {
+      "id": "fr-topic-012",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Plus-que-parfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Plus-que-parfait:",
+      "sentence": "Elle était fatiguée parce qu'elle ___ toute la journée.",
+      "options": [
+        "avait marché",
+        "a marché",
+        "marchait",
+        "marchera"
+      ],
+      "correctAnswer": "avait marché",
+      "explanation": "Причина усталости в прошлом → Plus-que-parfait.",
+      "ruleId": "fr-plus-que-parfait"
+    },
+    {
+      "id": "fr-topic-013",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Plus-que-parfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Plus-que-parfait:",
+      "sentence": "Tu m'as rendu le livre que je t'___ prêté.",
+      "options": [
+        "avais",
+        "ai",
+        "étais",
+        "aurai"
+      ],
+      "correctAnswer": "avais",
+      "explanation": "Одолжил раньше, чем вернул → Plus-que-parfait (j'avais prêté).",
+      "ruleId": "fr-plus-que-parfait"
+    },
+    {
+      "id": "fr-topic-014",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Plus-que-parfait",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Plus-que-parfait:",
+      "sentence": "Ils ___ arrivés avant le début du concert.",
+      "options": [
+        "étaient",
+        "sont",
+        "avaient",
+        "seront"
+      ],
+      "correctAnswer": "étaient",
+      "explanation": "arriver в Plus-que-parfait с être → étaient arrivés.",
+      "ruleId": "fr-plus-que-parfait"
+    },
+    {
+      "id": "fr-topic-015",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Futur Simple",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Futur Simple:",
+      "sentence": "Demain, nous ___ tôt pour la gare.",
+      "options": [
+        "partirons",
+        "partions",
+        "partons",
+        "sommes partis"
+      ],
+      "correctAnswer": "partirons",
+      "explanation": "Futur Simple: инфинитив + -ons → partirons.",
+      "ruleId": "fr-futur-simple"
+    },
+    {
+      "id": "fr-topic-016",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Futur Simple",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Futur Simple:",
+      "sentence": "Un jour, il ___ un grand architecte.",
+      "options": [
+        "sera",
+        "est",
+        "était",
+        "a été"
+      ],
+      "correctAnswer": "sera",
+      "explanation": "Неправильная основа être в Futur Simple: ser- → sera.",
+      "ruleId": "fr-futur-simple"
+    },
+    {
+      "id": "fr-topic-017",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Futur Simple",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Futur Simple:",
+      "sentence": "Tu ___ certainement plus de temps la semaine prochaine.",
+      "options": [
+        "auras",
+        "as",
+        "avais",
+        "es"
+      ],
+      "correctAnswer": "auras",
+      "explanation": "Основа avoir в Futur Simple: aur- → auras.",
+      "ruleId": "fr-futur-simple"
+    },
+    {
+      "id": "fr-topic-018",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Tenses · Futur Simple",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Futur Simple:",
+      "sentence": "Quand je serai à Lyon, je ___ te voir.",
+      "options": [
+        "viendrai",
+        "viens",
+        "venais",
+        "suis venu"
+      ],
+      "correctAnswer": "viendrai",
+      "explanation": "После quand о будущем ставится Futur Simple; основа venir → viendr-.",
+      "ruleId": "fr-futur-simple"
+    },
+    {
+      "id": "fr-topic-019",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A1",
+      "category": "Grammar · Genre et Nombre",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму множественного числа:",
+      "sentence": "J'ai acheté deux ___ rouges.",
+      "options": [
+        "journaux",
+        "journals",
+        "journales",
+        "journaus"
+      ],
+      "correctAnswer": "journaux",
+      "explanation": "Существительные на -al обычно образуют множественное на -aux.",
+      "ruleId": "fr-gender-number"
+    },
+    {
+      "id": "fr-topic-020",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A1",
+      "category": "Grammar · Genre et Nombre",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму прилагательного:",
+      "sentence": "C'est une histoire très ___.",
+      "options": [
+        "intéressante",
+        "intéressant",
+        "intéressants",
+        "intéressantes"
+      ],
+      "correctAnswer": "intéressante",
+      "explanation": "une histoire — женский род ед. число → intéressante.",
+      "ruleId": "fr-gender-number"
+    },
+    {
+      "id": "fr-topic-021",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A1",
+      "category": "Grammar · Genre et Nombre",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильный вариант рода:",
+      "sentence": "Le mot « maison » est ___.",
+      "options": [
+        "féminin",
+        "masculin",
+        "pluriel",
+        "neutre"
+      ],
+      "correctAnswer": "féminin",
+      "explanation": "Во французском языке нет среднего рода: la maison — женский род.",
+      "ruleId": "fr-gender-number"
+    },
+    {
+      "id": "fr-topic-022",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A1",
+      "category": "Grammar · Genre et Nombre",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму множественного числа:",
+      "sentence": "Les ___ jouent dans le parc.",
+      "options": [
+        "enfants",
+        "enfant",
+        "enfantes",
+        "enfan"
+      ],
+      "correctAnswer": "enfants",
+      "explanation": "Стандартное множественное число добавляет -s.",
+      "ruleId": "fr-gender-number"
+    },
+    {
+      "id": "fr-topic-023",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Grammar · Genre et Nombre",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму прилагательного:",
+      "sentence": "Elles sont ___ de leur résultat.",
+      "options": [
+        "contentes",
+        "content",
+        "contente",
+        "contents"
+      ],
+      "correctAnswer": "contentes",
+      "explanation": "elles — женский род мн. число → contentes.",
+      "ruleId": "fr-gender-number"
+    },
+    {
+      "id": "fr-topic-024",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A1",
+      "category": "Grammar · Genre et Nombre",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму множественного числа:",
+      "sentence": "Il a pris trois ___ ce matin.",
+      "options": [
+        "bus",
+        "buss",
+        "bux",
+        "buses"
+      ],
+      "correctAnswer": "bus",
+      "explanation": "Слова, оканчивающиеся на -s/-x/-z, не меняются во множественном числе.",
+      "ruleId": "fr-gender-number"
+    },
+    {
+      "id": "fr-topic-025",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Grammar · Genre et Nombre",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму прилагательного:",
+      "sentence": "Ce sont de ___ idées pour le projet.",
+      "options": [
+        "bonnes",
+        "bons",
+        "bonne",
+        "bon"
+      ],
+      "correctAnswer": "bonnes",
+      "explanation": "idées — женский род мн. число → bonnes.",
+      "ruleId": "fr-gender-number"
+    },
+    {
+      "id": "fr-topic-026",
+      "language": "FR",
+      "trackIds": [
+        "delf-a1a2"
+      ],
+      "level": "A2",
+      "category": "Grammar · Genre et Nombre",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму множественного числа:",
+      "sentence": "Nous visitons plusieurs ___ célèbres.",
+      "options": [
+        "châteaux",
+        "château",
+        "châteaus",
+        "châtes"
+      ],
+      "correctAnswer": "châteaux",
+      "explanation": "Слова на -eau принимают -x во множественном числе.",
+      "ruleId": "fr-gender-number"
+    },
+    {
+      "id": "fr-topic-027",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronoms",
+      "type": "multiple-choice",
+      "prompt": "Замените выделенное дополнение правильным местоимением:",
+      "sentence": "Je parle souvent à Paul. → Je ___ parle souvent.",
+      "options": [
+        "lui",
+        "le",
+        "la",
+        "leur"
+      ],
+      "correctAnswer": "lui",
+      "explanation": "parler à + лицо (ед. ч.) = COI → lui.",
+      "ruleId": "fr-pronoms-cod-coi"
+    },
+    {
+      "id": "fr-topic-028",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Pronoms",
+      "type": "multiple-choice",
+      "prompt": "Замените выделенное дополнение правильным местоимением:",
+      "sentence": "Elle écrit une lettre à ses parents. → Elle ___ écrit.",
+      "options": [
+        "leur",
+        "les",
+        "lui",
+        "eux"
+      ],
+      "correctAnswer": "leur",
+      "explanation": "écrire à + лица (мн. ч.) = COI → leur.",
+      "ruleId": "fr-pronoms-cod-coi"
+    },
+    {
+      "id": "fr-topic-029",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Conditionnel:",
+      "sentence": "À ta place, je ___ le train.",
+      "options": [
+        "prendrais",
+        "prendrai",
+        "prends",
+        "ai pris"
+      ],
+      "correctAnswer": "prendrais",
+      "explanation": "Гипотетический совет → Conditionnel Présent (-ais).",
+      "ruleId": "fr-conditionnel-present"
+    },
+    {
+      "id": "fr-topic-030",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Conditionnel:",
+      "sentence": "Si j'avais plus de temps, je ___ davantage.",
+      "options": [
+        "lirais",
+        "lirai",
+        "lis",
+        "ai lu"
+      ],
+      "correctAnswer": "lirais",
+      "explanation": "Конструкция si + Imparfait → Conditionnel Présent.",
+      "ruleId": "fr-conditionnel-present"
+    },
+    {
+      "id": "fr-topic-031",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите вежливую форму глагола vouloir:",
+      "sentence": "___-vous me passer le sel, s'il vous plaît ?",
+      "options": [
+        "Pourriez",
+        "Pouvez",
+        "Pourrez",
+        "Pouviez"
+      ],
+      "correctAnswer": "Pourriez",
+      "explanation": "Вежливая просьба → Conditionnel Présent (pourriez-vous).",
+      "ruleId": "fr-conditionnel-present"
+    },
+    {
+      "id": "fr-topic-032",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Conditionnel:",
+      "sentence": "Nous ___ volontiers avec vous, mais nous travaillons.",
+      "options": [
+        "viendrions",
+        "viendrons",
+        "venons",
+        "sommes venus"
+      ],
+      "correctAnswer": "viendrions",
+      "explanation": "Основа Futur simple (viendr-) + окончания Imparfait (-ions).",
+      "ruleId": "fr-conditionnel-present"
+    },
+    {
+      "id": "fr-topic-033",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Conditionnel:",
+      "sentence": "Il a dit qu'il ___ vers huit heures.",
+      "options": [
+        "arriverait",
+        "arrivera",
+        "arrive",
+        "est arrivé"
+      ],
+      "correctAnswer": "arriverait",
+      "explanation": "Согласование времён в прошлом (futur dans le passé) → Conditionnel.",
+      "ruleId": "fr-conditionnel-present"
+    },
+    {
+      "id": "fr-topic-034",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму Conditionnel:",
+      "sentence": "S'il faisait beau, on ___ à la plage.",
+      "options": [
+        "irait",
+        "ira",
+        "va",
+        "allait"
+      ],
+      "correctAnswer": "irait",
+      "explanation": "si + Imparfait → Conditionnel Présent (aller → irait).",
+      "ruleId": "fr-conditionnel-present"
+    },
+    {
+      "id": "fr-topic-035",
+      "language": "FR",
+      "trackIds": [
+        "delf"
+      ],
+      "level": "B1",
+      "category": "Grammar · Conditionnel",
+      "type": "multiple-choice",
+      "prompt": "Выберите правильную форму для совета:",
+      "sentence": "Tu ___ parler plus calmement au directeur.",
+      "options": [
+        "devrais",
+        "devras",
+        "dois",
+        "devais"
+      ],
+      "correctAnswer": "devrais",
+      "explanation": "Мягкий совет → devoir в Conditionnel Présent (tu devrais).",
+      "ruleId": "fr-conditionnel-present"
     }
   ]
 }
